@@ -1,0 +1,5202 @@
+{
+  "有氧": {
+    "全身": {
+      "有器械": [
+        {
+          "id": "jump-rope",
+          "name": "跳绳",
+          "muscle": "小腿肌群、前臂肌群",
+          "gear": "跳绳",
+          "level": "进阶",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "用手腕转绳，小腿轻轻发力让双脚离地。",
+          "steps": [
+            "绳子放在脚后，双肘靠近身体两侧。",
+            "手腕向前摇绳，绳子快到脚尖时轻跳。",
+            "前脚掌轻落，膝盖微屈，接着跳下一次。"
+          ],
+          "avoid": "跳到刚好能过绳即可，别用整条手臂大幅甩绳。",
+          "character": "小八",
+          "image": "/moves/jump-rope.webp",
+          "poster": "/posters/jump-rope.webp",
+          "source": "https://www.acefitness.org/resources/everyone/blog/5408/calorie-burning-jump-rope-workout/"
+        },
+        {
+          "id": "elliptical",
+          "name": "椭圆机",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "椭圆机",
+          "level": "入门",
+          "dose": "5 分钟",
+          "seconds": 300,
+          "cue": "双脚贴稳踏板，臀腿交替蹬伸，双臂配合推拉。",
+          "steps": [
+            "握稳固定把手，双脚依次站上踏板。",
+            "站直身体，低阻力慢踩，再握住活动把手。",
+            "随步伐自然推拉把手，结束前逐渐减速。"
+          ],
+          "avoid": "不要趴在把手上，等踏板完全停稳再下机。",
+          "character": "乌萨奇",
+          "image": "/moves/elliptical.webp",
+          "poster": "/posters/elliptical.webp",
+          "source": "https://www.health.harvard.edu/exercise-and-fitness/why-you-should-try-ellipticals"
+        },
+        {
+          "id": "row-erg",
+          "name": "划船机",
+          "muscle": "股四头肌、背阔肌",
+          "gear": "划船机",
+          "level": "进阶",
+          "dose": "2 分钟",
+          "seconds": 120,
+          "cue": "先蹬腿，再打开髋，最后屈肘拉手柄。",
+          "steps": [
+            "固定双脚，屈膝前滑至小腿近竖直。",
+            "双腿推开脚踏，身体稍后倾再拉至下肋。",
+            "先伸手，髋部前折，最后屈膝回滑。"
+          ],
+          "avoid": "别弓背猛拉，回程手先越过膝盖。",
+          "character": "吉伊卡哇",
+          "image": "/moves/row-erg.webp",
+          "poster": "/posters/row-erg.webp",
+          "source": "https://www.concept2.com/training/rowing-technique"
+        },
+        {
+          "id": "air-bike",
+          "name": "风阻单车",
+          "muscle": "股四头肌、背阔肌",
+          "gear": "风阻单车",
+          "level": "入门",
+          "dose": "2 分钟",
+          "seconds": 120,
+          "cue": "两腿轮流下踩，双臂配合推拉把手。",
+          "steps": [
+            "调整座椅，踩到底时膝部保持微屈。",
+            "双脚连续踩圈，双手握活动把手。",
+            "一臂前推另一臂后拉，平稳呼吸。"
+          ],
+          "avoid": "身体开始左右摇摆时降低踏频。",
+          "character": "吉伊卡哇",
+          "image": "/moves/air-bike.webp",
+          "poster": "/posters/air-bike.webp",
+          "source": "https://www.equinox.com/articles/2018/11/air-bike-workout"
+        },
+        {
+          "id": "ski-erg",
+          "name": "滑雪机",
+          "muscle": "背阔肌、腹直肌",
+          "gear": "滑雪机",
+          "level": "进阶",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "先收腹屈髋压绳，再伸肘向后下方推。",
+          "steps": [
+            "双脚与肩同宽，屈肘把手略高于眼。",
+            "身体向前折，微屈膝把手拉向大腿。",
+            "髋膝伸展站起，手臂放松回到高处。"
+          ],
+          "avoid": "别只靠手臂拉绳或向下深蹲。",
+          "character": "吉伊卡哇",
+          "image": "/moves/ski-erg.webp",
+          "poster": "/posters/ski-erg.webp",
+          "source": "https://www.concept2.com/training/skierg-technique"
+        },
+        {
+          "id": "nordic-walk",
+          "name": "北欧式健走",
+          "muscle": "肱三头肌、臀大肌",
+          "gear": "健走杖",
+          "level": "入门",
+          "dose": "3 分钟",
+          "seconds": 180,
+          "cue": "手臂自然前后摆，借双杖向后推地。",
+          "steps": [
+            "轻握双杖，杖尖朝后贴近身体。",
+            "迈左脚时右杖触地，手臂向后推。",
+            "双臂轮流前后摆，脚步自然跟进。"
+          ],
+          "avoid": "别把杖直插在前脚前方挡住步伐。",
+          "character": "小八",
+          "image": "/moves/nordic-walk.webp",
+          "poster": "/posters/nordic-walk.webp",
+          "source": "https://www.health.harvard.edu/exercise-and-fitness/take-a-nordic-walk"
+        },
+        {
+          "id": "kayaking",
+          "name": "休闲皮划艇",
+          "muscle": "腹斜肌、背阔肌",
+          "gear": "艇、桨、救生衣",
+          "level": "进阶",
+          "dose": "3 分钟",
+          "seconds": 180,
+          "cue": "转动躯干带桨向后，双臂顺势一推一拉。",
+          "steps": [
+            "穿好救生衣，在平静水域结伴练习。",
+            "转体将一侧桨叶在脚旁完全入水。",
+            "转回躯干，桨到髋旁出水，换边划。"
+          ],
+          "avoid": "不熟悉救援和水域时请跟教练练习。",
+          "character": "小八",
+          "image": "/moves/kayaking.webp",
+          "poster": "/posters/kayaking.webp",
+          "source": "https://www.rei.com/learn/expert-advice/kayak-strokes.html"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "jumping-jack",
+          "name": "开合跳",
+          "muscle": "臀中肌、小腿肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "双脚轻蹬地，落地时屈髋屈膝缓冲。",
+          "steps": [
+            "双脚并拢站稳，双臂自然垂在体侧。",
+            "轻跳分开双脚，同时从两侧举起双臂。",
+            "再次轻跳并脚，放下双臂，连续开合。"
+          ],
+          "avoid": "落地时膝盖朝向脚尖，避免双膝内扣。",
+          "character": "小八",
+          "image": "/moves/jumping-jack.webp",
+          "poster": "/posters/jumping-jack.webp",
+          "source": "https://www.kentmedwaymentalhealth.nhs.uk/media/2611/km1237-physiotherapy-cardio-exercise-booklet.pdf#page=3"
+        },
+        {
+          "id": "step-jack",
+          "name": "交替侧点开合",
+          "muscle": "臀中肌、三角肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "侧抬腿与举臂同步，支撑腿稳住髋部。",
+          "steps": [
+            "双脚并拢，双手垂在身侧。",
+            "右脚侧点，双臂从两侧举高。",
+            "收脚落臂，再换左脚侧点。"
+          ],
+          "avoid": "始终留一脚着地，举手时别挺腰。",
+          "character": "小八",
+          "image": "/moves/step-jack.webp",
+          "poster": "/posters/step-jack.webp",
+          "source": "https://spotebi.com/exercise-guide/modified-jumping-jacks/"
+        },
+        {
+          "id": "standing-knee-pull",
+          "name": "交替提膝下拉",
+          "muscle": "髂腰肌、腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "提膝时收紧腹部，两肘同时向下拉。",
+          "steps": [
+            "双脚宽于髋，双手举过头顶。",
+            "左膝向上提，双手下拉到膝前。",
+            "左脚落地并举手，换右膝。"
+          ],
+          "avoid": "别低头弯腰去够膝盖。",
+          "character": "吉伊卡哇",
+          "image": "/moves/standing-knee-pull.webp",
+          "poster": "/posters/standing-knee-pull.webp",
+          "source": "https://www.nourishmovelove.com/10-minute-low-impact-hiit-cardio-workout/"
+        },
+        {
+          "id": "high-knees",
+          "name": "高抬腿跑",
+          "muscle": "髂腰肌、小腿肌群",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "支撑脚迅速蹬地，另一侧大腿向前上提。",
+          "steps": [
+            "身体立直，两臂屈肘。",
+            "右膝提向腰高，左臂前摆。",
+            "前脚掌轻落，左右连续交替。"
+          ],
+          "avoid": "抬膝高度以躯干能直立为限。",
+          "character": "小八",
+          "image": "/moves/high-knees.webp",
+          "poster": "/posters/high-knees.webp",
+          "source": "https://spotebi.com/exercise-guide/high-knees/"
+        },
+        {
+          "id": "skater-hop",
+          "name": "滑冰跳",
+          "muscle": "臀中肌、股四头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "外侧腿蹬地横跳，落地腿屈髋缓冲。",
+          "steps": [
+            "单腿微屈承重，胸口稍向前。",
+            "向对侧跳，摆臂并让后腿斜后摆。",
+            "单脚稳稳接地，再向另一侧蹬出。"
+          ],
+          "avoid": "先求落稳，再加大横跳距离。",
+          "character": "小八",
+          "image": "/moves/skater-hop.webp",
+          "poster": "/posters/skater-hop.webp",
+          "source": "https://spotebi.com/exercise-guide/skaters/"
+        },
+        {
+          "id": "shadow-boxing",
+          "name": "空击拳",
+          "muscle": "三角肌、腹斜肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "后脚转动带动髋肩出拳，手臂快速收回。",
+          "steps": [
+            "前后站立，双拳护在下颌两侧。",
+            "前手出直拳收回，后脚蹬转送后拳。",
+            "后拳收回防守位，重复直拳组合。"
+          ],
+          "avoid": "肘部接近伸直就收拳，不猛锁关节。",
+          "character": "乌萨奇",
+          "image": "/moves/shadow-boxing.webp",
+          "poster": "/posters/shadow-boxing.webp",
+          "source": "https://www.acefitness.org/resources/everyone/blog/5472/boxing-inspired-workout/"
+        },
+        {
+          "id": "dance-kicks",
+          "name": "有氧踢腿操",
+          "muscle": "髂腰肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "从髋部抬腿，异侧手臂主动向前伸。",
+          "steps": [
+            "站直，双臂放松，双膝微屈。",
+            "右腿向前轻踢，左手伸向右脚。",
+            "控制落腿，再换左腿和右手。"
+          ],
+          "avoid": "无需碰到脚尖，别靠甩腿追求高度。",
+          "character": "乌萨奇",
+          "image": "/moves/dance-kicks.webp",
+          "poster": "/posters/dance-kicks.webp",
+          "source": "https://spotebi.com/exercise-guide/high-kicks/"
+        },
+        {
+          "id": "freestyle-swim",
+          "name": "自由泳",
+          "muscle": "背阔肌、髋屈肌群",
+          "gear": "泳池",
+          "level": "进阶",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "前臂抱水向后推，髋部带动双腿小幅打水。",
+          "steps": [
+            "在有救生员的泳池中俯漂伸展。",
+            "交替划臂向后推水，双腿连续打水。",
+            "随转肩侧头吸气，脸入水时缓慢呼气。"
+          ],
+          "avoid": "有救生员在场也要结伴，换气时别抬头。",
+          "character": "乌萨奇",
+          "image": "/moves/freestyle-swim.webp",
+          "poster": "/posters/freestyle-swim.webp",
+          "source": "https://www.swimming.org/justswim/tips-for-getting-front-crawl-right/"
+        },
+        {
+          "id": "breaststroke",
+          "name": "蛙泳",
+          "muscle": "内收肌群、背阔肌",
+          "gear": "泳池",
+          "level": "进阶",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "双脚向外翻，向后蹬水并拢双腿。",
+          "steps": [
+            "俯漂伸直，双手向外划再内收吸气。",
+            "双手前伸，收腿屈膝，把脚掌翻向外。",
+            "向后蹬夹，身体伸直滑行并呼气。"
+          ],
+          "avoid": "在有救生员的泳池结伴练习，别强拧膝盖。",
+          "character": "小八",
+          "image": "/moves/breaststroke.webp",
+          "poster": "/posters/breaststroke.webp",
+          "source": "https://www.swimming.org/justswim/tips-getting-breaststroke-right/"
+        },
+        {
+          "id": "backstroke",
+          "name": "仰泳",
+          "muscle": "背阔肌、髋屈肌群",
+          "gear": "泳池",
+          "level": "进阶",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "转肩带动两臂轮流划水，髋部连续打腿。",
+          "steps": [
+            "在有救生员的泳道仰漂，耳朵入水。",
+            "一臂从肩上方移过，小指先入水。",
+            "水下屈肘推向髋旁，两腿交替打水。"
+          ],
+          "avoid": "有救生员在场也要结伴，留意池边距离。",
+          "character": "吉伊卡哇",
+          "image": "/moves/backstroke.webp",
+          "poster": "/posters/backstroke.webp",
+          "source": "https://www.swimming.org/masters/improving-your-backstroke-technique/"
+        },
+        {
+          "id": "water-jog",
+          "name": "水中慢跑",
+          "muscle": "髂腰肌、臀大肌",
+          "gear": "泳池",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "脚掌轻推池底，交替抬膝对抗水阻。",
+          "steps": [
+            "选有救生员、双脚可站稳的浅水区。",
+            "挺胸站直，屈肘，先从走路开始。",
+            "交替提膝摆臂，慢慢过渡到小跑。"
+          ],
+          "avoid": "结伴练习，别跑进深水区，池底滑时停下。",
+          "character": "小八",
+          "image": "/moves/water-jog.webp",
+          "poster": "/posters/water-jog.webp",
+          "source": "https://health.clevelandclinic.org/water-aerobics"
+        },
+        {
+          "id": "aquatic-jacks",
+          "name": "水中开合",
+          "muscle": "臀中肌、三角肌",
+          "gear": "泳池",
+          "level": "入门",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "双腿向外打开，手臂推水再向内收。",
+          "steps": [
+            "在能站稳的齐胸浅水中并脚站立。",
+            "双脚轻跳分开，双臂抬至水面。",
+            "双脚跳回并拢，同时把双手压到身侧。"
+          ],
+          "avoid": "在有救生员的泳池结伴练习，留好间距。",
+          "character": "乌萨奇",
+          "image": "/moves/aquatic-jacks.webp",
+          "poster": "/posters/aquatic-jacks.webp",
+          "source": "https://health.clevelandclinic.org/water-aerobics"
+        },
+        {
+          "id": "mountain-climber",
+          "name": "登山跑",
+          "muscle": "腹肌、髋屈肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "双手推地稳住肩，腹部收紧，交替向前提膝。",
+          "steps": [
+            "双手在肩下，脚尖撑地成高位平板。",
+            "一膝向胸口带，另一条腿向后伸。",
+            "换脚连续交替，保持顺畅呼吸。"
+          ],
+          "avoid": "保持髋部平稳，动作变形就减速。",
+          "character": "小八",
+          "image": "/moves/mountain-climber.webp",
+          "poster": "/posters/mountain-climber.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/"
+        },
+        {
+          "id": "dance-cardio",
+          "name": "有氧舞蹈",
+          "muscle": "臀中肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "2 分钟",
+          "seconds": 120,
+          "cue": "跟节拍左右移重心，用支撑脚推地换边。",
+          "steps": [
+            "清出空地，双膝放松，先跟拍踏步。",
+            "向侧方迈步，并脚点地，双臂随节奏摆。",
+            "左右交替，熟悉后再加入前后步。"
+          ],
+          "avoid": "转向时让双脚跟着转，别拧着膝盖。",
+          "character": "小八",
+          "image": "/moves/dance-cardio.webp",
+          "poster": "/posters/dance-cardio.webp",
+          "source": "https://www.betterhealth.vic.gov.au/health/HealthyLiving/dancing-preventing-injury"
+        },
+        {
+          "id": "step-burpee",
+          "name": "无跳跃波比",
+          "muscle": "臀大肌、核心肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "手掌推地稳住躯干，收脚后用臀腿站直。",
+          "steps": [
+            "屈髋屈膝下蹲，双手在脚前撑地。",
+            "双脚依次后迈，稳住高位平板。",
+            "依次收脚，起身向上伸手，交替领步。"
+          ],
+          "avoid": "逐脚迈步，不跳起，撑地时避免腰部塌陷。",
+          "character": "吉伊卡哇",
+          "image": "/moves/step-burpee.webp",
+          "poster": "/posters/step-burpee.webp",
+          "source": "https://www.puregym.com/blog/10-low-impact-hiit-exercises-and-workouts-that-won-t-hurt-your-knees-or-back/"
+        }
+      ]
+    },
+    "腿部": {
+      "有器械": [
+        {
+          "id": "cycling",
+          "name": "动感单车",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "动感单车",
+          "level": "入门",
+          "dose": "5 分钟",
+          "seconds": 300,
+          "cue": "大腿和臀部交替发力，把踏板平稳踩下去。",
+          "steps": [
+            "调好座高，踩到最低点时膝盖仍微屈。",
+            "固定双脚，手肘微屈，双手轻握车把。",
+            "从低阻力开始，左右脚均匀踩出圆圈。"
+          ],
+          "avoid": "若骨盆左右晃动，先减速停稳，重新检查座高。",
+          "character": "吉伊卡哇",
+          "image": "/moves/cycling.webp",
+          "poster": "/posters/cycling.webp",
+          "source": "https://www.hss.edu/health-library/move-better/set-up-exercise-bike"
+        },
+        {
+          "id": "step-aerobics",
+          "name": "有氧踏板操",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "有氧踏板",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "前脚全掌踩实踏板，伸髋伸膝抬起身体。",
+          "steps": [
+            "选低而稳的踏板，正对中间站好。",
+            "右脚踏上，蹬起身体并提左膝。",
+            "左脚先下，右脚跟下，交换领步脚。"
+          ],
+          "avoid": "别只踩板边，下板时脚离板不要太远。",
+          "character": "乌萨奇",
+          "image": "/moves/step-aerobics.webp",
+          "poster": "/posters/step-aerobics.webp",
+          "source": "https://www.ifafitness.com/moves/stepknee.htm"
+        },
+        {
+          "id": "stair-climber",
+          "name": "登阶机",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "登阶机",
+          "level": "入门",
+          "dose": "2 分钟",
+          "seconds": 120,
+          "cue": "上方脚踩实台阶，臀腿伸展推高身体。",
+          "steps": [
+            "上机扶稳，选择较慢速度。",
+            "左右脚交替踩上一级台阶。",
+            "目视前方，保持连续均匀的步频。"
+          ],
+          "avoid": "别趴在扶手上借力，先不跨级。",
+          "character": "小八",
+          "image": "/moves/stair-climber.webp",
+          "poster": "/posters/stair-climber.webp",
+          "source": "https://www.acefitness.org/resources/everyone/blog/4829/try-this-fat-blasting-step-mill-interval-workout/"
+        },
+        {
+          "id": "incline-walk",
+          "name": "跑步机爬坡",
+          "muscle": "臀大肌、小腿肌群",
+          "gear": "跑步机",
+          "level": "入门",
+          "dose": "3 分钟",
+          "seconds": 180,
+          "cue": "踩稳后向身后推跑带，臀腿带动上坡。",
+          "steps": [
+            "扣好安全夹，在平坡低速起步。",
+            "逐渐升到舒适坡度，配合摆臂。",
+            "保持短步，结束前先降坡再减速。"
+          ],
+          "avoid": "若必须拉住扶手，降低坡度或速度。",
+          "character": "乌萨奇",
+          "image": "/moves/incline-walk.webp",
+          "poster": "/posters/incline-walk.webp",
+          "source": "https://www.onepeloton.com/blog/incline-treadmill-walking"
+        },
+        {
+          "id": "outdoor-bike",
+          "name": "户外骑行",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "自行车、头盔",
+          "level": "入门",
+          "dose": "5 分钟",
+          "seconds": 300,
+          "cue": "轮流向下踩踏，保持臀部稳定不晃。",
+          "steps": [
+            "戴头盔，检查刹车和胎压。",
+            "选平坦安全路线，轻挡起步。",
+            "双肘微屈，目视前路，均匀踩踏。"
+          ],
+          "avoid": "遵守交通规则，转弯前提前减速。",
+          "character": "乌萨奇",
+          "image": "/moves/outdoor-bike.webp",
+          "poster": "/posters/outdoor-bike.webp",
+          "source": "https://www.rei.com/learn/expert-advice/road-biking-for-beginners.html"
+        },
+        {
+          "id": "roller-skating",
+          "name": "轮滑穿行",
+          "muscle": "臀中肌、股四头肌",
+          "gear": "轮滑鞋、护具",
+          "level": "进阶",
+          "dose": "2 分钟",
+          "seconds": 120,
+          "cue": "一脚向侧后方蹬，重心转到滑行脚。",
+          "steps": [
+            "戴好头盔护具，在平地先学会刹车。",
+            "屈髋屈膝，一脚向外蹬地。",
+            "将蹬地脚收回髋下，再换脚滑行。"
+          ],
+          "avoid": "不熟悉制动前不要进入坡道。",
+          "character": "乌萨奇",
+          "image": "/moves/roller-skating.webp",
+          "poster": "/posters/roller-skating.webp",
+          "source": "https://www.rollerblade.com/usa/en/time-to-learn"
+        },
+        {
+          "id": "badminton-steps",
+          "name": "羽毛球步法",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "羽毛球拍",
+          "level": "进阶",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "蹬地移向落点，用跨步腿制动再蹬回。",
+          "steps": [
+            "持拍微蹲，从场地中间小步启动。",
+            "向前场并步移动，持拍侧脚跨出。",
+            "脚跟过渡到全掌，推地退回中间。"
+          ],
+          "avoid": "前脚和膝盖朝同一方向，别扭膝。",
+          "character": "乌萨奇",
+          "image": "/moves/badminton-steps.webp",
+          "poster": "/posters/badminton-steps.webp",
+          "source": "https://badminton.gr/wp-content/uploads/2025/11/Shuttle-Time-Manual.pdf#page=49"
+        },
+        {
+          "id": "stair-walk",
+          "name": "爬楼梯",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "楼梯",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "前脚踩稳台阶，伸髋伸膝带身体上移。",
+          "steps": [
+            "选明亮干燥的楼梯，靠扶手侧起步。",
+            "一级一级上，膝盖顺着脚尖方向。",
+            "平稳换脚，返程时扶栏慢慢下。"
+          ],
+          "avoid": "看清落脚点，不跨级抢速度。",
+          "character": "乌萨奇",
+          "image": "/moves/stair-walk.webp",
+          "poster": "/posters/stair-walk.webp",
+          "source": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/getting-active/create-a-circuit-home-workout"
+        },
+        {
+          "id": "treadmill-jog",
+          "name": "跑步机慢跑",
+          "muscle": "臀大肌、小腿肌群",
+          "gear": "跑步机",
+          "level": "入门",
+          "dose": "3 分钟",
+          "seconds": 180,
+          "cue": "落脚靠近身体下方，臀腿交替向后蹬。",
+          "steps": [
+            "夹好安全扣，低速步行熟悉履带。",
+            "逐渐加速至慢跑，短步自然摆臂。",
+            "降速走一会儿，履带完全停下再下机。"
+          ],
+          "avoid": "看向前方，避免跳上或跳离运动的履带。",
+          "character": "吉伊卡哇",
+          "image": "/moves/treadmill-jog.webp",
+          "poster": "/posters/treadmill-jog.webp",
+          "source": "https://health.clevelandclinic.org/how-to-get-the-best-cariovascular-workout-on-a-treadmill"
+        },
+        {
+          "id": "chair-march",
+          "name": "坐姿踏步",
+          "muscle": "髋屈肌、股四头肌",
+          "gear": "稳固座椅",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "坐稳骨盆，交替抬离脚掌，感受大腿根发力。",
+          "steps": [
+            "坐在无轮稳固椅上，双脚平放。",
+            "身体坐直，可扶椅侧，抬起一边膝盖。",
+            "放回脚掌再换边，保持自然呼吸。"
+          ],
+          "avoid": "保持躯干直立，不靠后仰抬腿。",
+          "character": "乌萨奇",
+          "image": "/moves/chair-march.webp",
+          "poster": "/posters/chair-march.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/sitting-exercises/"
+        },
+        {
+          "id": "pool-kick",
+          "name": "扶板打腿",
+          "muscle": "髋屈肌、臀大肌",
+          "gear": "泳池、浮板",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "从髋部带动整条腿，放松脚踝小幅打水。",
+          "steps": [
+            "选有救生员的浅水区，双手扶板前伸。",
+            "俯浮，头颈放松，双腿从髋交替摆动。",
+            "膝盖自然微屈，保持换气，再收腿站稳。"
+          ],
+          "avoid": "结伴练习，需有游泳基础，浮板不能救生。",
+          "character": "小八",
+          "image": "/moves/pool-kick.webp",
+          "poster": "/posters/pool-kick.webp",
+          "source": "https://www.swimming.org/justswim/tips-for-getting-front-crawl-right/"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "brisk-walk",
+          "name": "快走",
+          "muscle": "臀大肌、小腿肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "5 分钟",
+          "seconds": 300,
+          "cue": "脚跟轻落，再用前脚掌向后蹬地，带动身体前进。",
+          "steps": [
+            "目视前方，放松肩膀，手肘微屈。",
+            "从脚跟滚动到前脚掌，两臂自然前后摆。",
+            "加快步频，保持能说话但难唱歌的速度。"
+          ],
+          "avoid": "别为了走快而刻意向前跨大步。",
+          "character": "吉伊卡哇",
+          "image": "/moves/brisk-walk.webp",
+          "poster": "/posters/brisk-walk.webp",
+          "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/walking/art-20046261"
+        },
+        {
+          "id": "jog",
+          "name": "小步慢跑",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "脚在身体下方轻落，用臀腿向后蹬地。",
+          "steps": [
+            "抬头看向前方，放松肩颈，双臂屈肘。",
+            "用小步交替落地，手臂自然前后摆动。",
+            "保持轻松的节奏，气喘时改成快走。"
+          ],
+          "avoid": "别把脚伸得太靠前，以免每一步都像在刹车。",
+          "character": "乌萨奇",
+          "image": "/moves/jog.webp",
+          "poster": "/posters/jog.webp",
+          "source": "https://www.hss.edu/health-library/move-better/proper-running-form"
+        },
+        {
+          "id": "march-in-place",
+          "name": "原地踏步",
+          "muscle": "髂腰肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "交替提起大腿，异侧手臂顺势前摆。",
+          "steps": [
+            "双脚与髋同宽，肘部自然弯曲。",
+            "左脚提起时，右臂向前摆。",
+            "左脚轻落，换另一侧，保持节奏。"
+          ],
+          "avoid": "别用力跺脚或后仰抬膝。",
+          "character": "乌萨奇",
+          "image": "/moves/march-in-place.webp",
+          "poster": "/posters/march-in-place.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/"
+        },
+        {
+          "id": "side-step-touch",
+          "name": "侧并步",
+          "muscle": "臀中肌、内收肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "支撑脚向侧面蹬地，另一脚跟着轻点。",
+          "steps": [
+            "微屈双膝，脚尖朝前。",
+            "右脚向右一步，左脚并拢点地。",
+            "左脚再向左迈，右脚跟回点地。"
+          ],
+          "avoid": "别让双脚相撞，膝盖对准脚尖。",
+          "character": "吉伊卡哇",
+          "image": "/moves/side-step-touch.webp",
+          "poster": "/posters/side-step-touch.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/balance-exercises/"
+        },
+        {
+          "id": "heel-dig",
+          "name": "前点脚跟",
+          "muscle": "胫骨前肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "前脚勾起脚尖，后腿微屈承重。",
+          "steps": [
+            "双膝放松，屈肘站稳。",
+            "右脚跟向前轻点，脚尖翘起。",
+            "收回右脚，换左脚，手臂配合摆动。"
+          ],
+          "avoid": "别把重心压到前伸的脚跟上。",
+          "character": "乌萨奇",
+          "image": "/moves/heel-dig.webp",
+          "poster": "/posters/heel-dig.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/"
+        },
+        {
+          "id": "butt-kicks",
+          "name": "后踢腿跑",
+          "muscle": "腘绳肌、小腿肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "大腿朝下，屈膝将脚跟向臀部带起。",
+          "steps": [
+            "挺胸站稳，屈肘准备摆臂。",
+            "右脚跟轻快向后上方抬起。",
+            "右脚落回髋下，左脚接着后踢。"
+          ],
+          "avoid": "别靠弓腰或大腿后甩去碰臀部。",
+          "character": "小八",
+          "image": "/moves/butt-kicks.webp",
+          "poster": "/posters/butt-kicks.webp",
+          "source": "https://spotebi.com/exercise-guide/butt-kicks/"
+        },
+        {
+          "id": "grapevine",
+          "name": "侧交叉步",
+          "muscle": "臀中肌、内收肌群",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "侧脚推地转移重心，后脚小步交叉。",
+          "steps": [
+            "朝前站稳，预留两侧空间。",
+            "右脚向右跨，左脚从后交叉。",
+            "再向右跨步并点脚，换方向。"
+          ],
+          "avoid": "别扭膝，先慢走熟悉交叉顺序。",
+          "character": "吉伊卡哇",
+          "image": "/moves/grapevine.webp",
+          "poster": "/posters/grapevine.webp",
+          "source": "https://www.ifafitness.com/moves/grapevine.htm"
+        },
+        {
+          "id": "v-step",
+          "name": "V字步",
+          "muscle": "臀中肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "斜前方踩实再收回，重心跟着脚走。",
+          "steps": [
+            "双脚并拢，膝盖放松。",
+            "右脚向右前迈，左脚向左前迈。",
+            "右脚先退回中心，再收左脚，换边。"
+          ],
+          "avoid": "别跨得太宽，退步前留好空位。",
+          "character": "小八",
+          "image": "/moves/v-step.webp",
+          "poster": "/posters/v-step.webp",
+          "source": "https://cbseacademic.nic.in/web_material/Circulars/2018/Health%20and%20Physical%20Education%20%28HPE%29%20IX-XII.pdf#page=42"
+        },
+        {
+          "id": "mambo-step",
+          "name": "曼波步",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "45 秒",
+          "seconds": 45,
+          "cue": "靠前后脚轮流推地带动重心移动。",
+          "steps": [
+            "双脚与髋同宽，膝盖微屈。",
+            "右脚向前踏实，重心移向右脚。",
+            "重心回左脚，右脚后点，重复后换边。"
+          ],
+          "avoid": "迈小步，别让前膝向内倒。",
+          "character": "乌萨奇",
+          "image": "/moves/mambo-step.webp",
+          "poster": "/posters/mambo-step.webp",
+          "source": "https://cbseacademic.nic.in/web_material/Circulars/2018/Health%20and%20Physical%20Education%20%28HPE%29%20IX-XII.pdf#page=42"
+        },
+        {
+          "id": "line-hop",
+          "name": "左右跳线",
+          "muscle": "小腿肌群、股四头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "双脚一起推地，靠踝膝弹性吸收落地力。",
+          "steps": [
+            "在地面找条平直的线，双脚靠拢。",
+            "屈膝轻跳过线，两脚同时着地。",
+            "屈膝缓冲后连续横跳回来。"
+          ],
+          "avoid": "别在凸起的绳子或湿滑处跳。",
+          "character": "吉伊卡哇",
+          "image": "/moves/line-hop.webp",
+          "poster": "/posters/line-hop.webp",
+          "source": "https://spotebi.com/exercise-guide/side-to-side-hops/"
+        },
+        {
+          "id": "quick-feet",
+          "name": "小碎步跑",
+          "muscle": "小腿肌群、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "髋膝微屈，双脚轮流短促蹬地。",
+          "steps": [
+            "双脚略宽于髋，身体稍前倾。",
+            "屈肘摆臂，双脚交替快速离地。",
+            "维持小步幅，按稳定节奏换脚。"
+          ],
+          "avoid": "别跳得太高或憋气抢速度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/quick-feet.webp",
+          "poster": "/posters/quick-feet.webp",
+          "source": "https://spotebi.com/exercise-guide/quick-feet/"
+        },
+        {
+          "id": "hiking",
+          "name": "徒步爬山",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "5 分钟",
+          "seconds": 300,
+          "cue": "脚掌找到稳固落点，臀腿伸展向上推。",
+          "steps": [
+            "结伴选择合适路线，备好饮水。",
+            "上坡缩短步幅，踩稳再移重心。",
+            "下坡微屈双膝，小步控制速度。"
+          ],
+          "avoid": "留意天气和路况，别在松石上抢步。",
+          "character": "吉伊卡哇",
+          "image": "/moves/hiking.webp",
+          "poster": "/posters/hiking.webp",
+          "source": "https://www.rei.com/learn/expert-advice/hiking-for-beginners.html"
+        },
+        {
+          "id": "run-in-place",
+          "name": "原地慢跑",
+          "muscle": "小腿肌群、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "1 分钟",
+          "seconds": 60,
+          "cue": "双脚交替轻蹬地，脚离地一点就够。",
+          "steps": [
+            "在平整防滑处站好，双肘自然弯曲。",
+            "原地轻跑，手臂前后摆动。",
+            "均匀呼吸，结束时改为原地走。"
+          ],
+          "avoid": "不要踮脚僵直落地，膝盖留出缓冲。",
+          "character": "吉伊卡哇",
+          "image": "/moves/run-in-place.webp",
+          "poster": "/posters/run-in-place.webp",
+          "source": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/getting-active/create-a-circuit-home-workout"
+        }
+      ]
+    }
+  },
+  "无氧": {
+    "全身": {
+      "有器械": [
+        {
+          "id": "sled-push",
+          "name": "推雪橇车",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "负重雪橇车",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "躯干保持稳定，双腿轮流向后用力蹬地。",
+          "steps": [
+            "清空直线路径，选轻负重，握紧把手。",
+            "背部平直，身体前倾，收紧腹部。",
+            "双脚交替有力推地，接近终点逐渐减速。"
+          ],
+          "avoid": "若必须弓背才能推动车，先减轻负重。",
+          "character": "吉伊卡哇",
+          "image": "/moves/sled-push.webp",
+          "poster": "/posters/sled-push.webp",
+          "source": "https://www.strengthlog.com/sled-push/"
+        },
+        {
+          "id": "ball-slam",
+          "name": "药球砸地",
+          "muscle": "背阔肌、腹直肌",
+          "gear": "无弹力砸球",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "收腹屈髋带动双臂，将球用力砸向地面。",
+          "steps": [
+            "双脚与肩同宽，双手持无弹力球。",
+            "站直举球过头，再向双脚稍前方砸下。",
+            "待球停稳后，屈髋屈膝捡球起身。"
+          ],
+          "avoid": "不用高回弹球，别低头迎着反弹的球。",
+          "character": "吉伊卡哇",
+          "image": "/moves/ball-slam.webp",
+          "poster": "/posters/ball-slam.webp",
+          "source": "https://www.strengthlog.com/ball-slams/"
+        },
+        {
+          "id": "battle-ropes",
+          "name": "战绳交替甩",
+          "muscle": "三角肌、腹斜肌",
+          "gear": "战绳",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "双脚踩稳，左右臂交替向下甩出连续波浪。",
+          "steps": [
+            "检查锚点，两手各握一端，微屈髋膝。",
+            "一手提起，另一手快速压低。",
+            "两臂连续交替，让波浪向固定端传递。"
+          ],
+          "avoid": "别靠腰背反复起伏甩绳，肩膀保持放松。",
+          "character": "小八",
+          "image": "/moves/battle-ropes.webp",
+          "poster": "/posters/battle-ropes.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/376/asynchronous-waves/"
+        },
+        {
+          "id": "sandbag-carry",
+          "name": "沙袋熊抱行走",
+          "muscle": "腹肌群、竖脊肌",
+          "gear": "训练沙袋",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "抱紧沙袋贴近躯干，腹背共同稳住身体。",
+          "steps": [
+            "屈髋屈膝靠近轻沙袋，双臂绕紧袋身。",
+            "双腿用力站直，将沙袋贴在胸腹前。",
+            "目视前方小步行走，屈髋屈膝放下。"
+          ],
+          "avoid": "袋子别遮住视线或压得无法正常呼吸。",
+          "character": "吉伊卡哇",
+          "image": "/moves/sandbag-carry.webp",
+          "poster": "/posters/sandbag-carry.webp",
+          "source": "https://barbend.com/sandbag-training/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "thruster",
+          "name": "哑铃深蹲推举",
+          "muscle": "股四头肌、三角肌",
+          "gear": "哑铃",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "臀腿蹬地起身，接着借上升势头推举。",
+          "steps": [
+            "两手托铃于肩前，双脚略宽于髋。",
+            "屈髋下蹲，膝盖朝脚尖方向打开。",
+            "起身伸髋后顺势推过头顶，慢放回肩。"
+          ],
+          "avoid": "别在蹲底就推铃，举过头时别挺腰。",
+          "character": "乌萨奇",
+          "image": "/moves/thruster.webp",
+          "poster": "/posters/thruster.webp",
+          "source": "https://www.crossfit.com/essentials/the-dumbbell-thruster"
+        },
+        {
+          "id": "farmer-carry",
+          "name": "哑铃农夫走",
+          "muscle": "前臂屈肌、腹斜肌",
+          "gear": "哑铃",
+          "level": "入门",
+          "dose": "30 秒",
+          "seconds": 30,
+          "cue": "两手稳握哑铃，收紧腹部防止身体侧摆。",
+          "steps": [
+            "双脚外侧各放一铃，屈髋屈膝握住。",
+            "双腿蹬地站直，两臂自然垂在体侧。",
+            "小步平稳向前，最后屈髋屈膝放下。"
+          ],
+          "avoid": "别耸肩摇摆，握力减弱就停下放铃。",
+          "character": "乌萨奇",
+          "image": "/moves/farmer-carry.webp",
+          "poster": "/posters/farmer-carry.webp",
+          "source": "https://www.strengthlog.com/dumbbell-exercises-for-beginners/"
+        },
+        {
+          "id": "dumbbell-snatch",
+          "name": "单臂哑铃抓举",
+          "muscle": "臀大肌、三角肌",
+          "gear": "哑铃",
+          "level": "进阶",
+          "dose": "每侧 3 次",
+          "seconds": 40,
+          "cue": "蹬地伸髋加速，哑铃贴近身体向上走。",
+          "steps": [
+            "单铃放双脚之间，屈髋屈膝单手握牢。",
+            "蹬地伸髋，提肘带铃上行后屈膝下潜。",
+            "直臂接铃站稳，再控铃落地，完成后换侧。"
+          ],
+          "avoid": "动作复杂，先跟教练用轻铃学习。",
+          "character": "吉伊卡哇",
+          "image": "/moves/dumbbell-snatch.webp",
+          "poster": "/posters/dumbbell-snatch.webp",
+          "source": "https://www.crossfit.com/essentials/the-dumbbell-power-snatch"
+        },
+        {
+          "id": "dumbbell-clean",
+          "name": "哑铃高翻",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "哑铃",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "臀腿快速伸展带动哑铃，屈膝翻肘接住。",
+          "steps": [
+            "两脚外侧各放一铃，背部平直俯身握牢。",
+            "双腿蹬地，过膝后伸髋加速提铃。",
+            "浅蹲翻肘，肩前接铃后站起，再慢放。"
+          ],
+          "avoid": "先用轻铃学接铃，避免硬用手臂弯举。",
+          "character": "乌萨奇",
+          "image": "/moves/dumbbell-clean.webp",
+          "poster": "/posters/dumbbell-clean.webp",
+          "source": "https://www.crossfit.com/essentials/the-dumbbell-power-clean"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "burpee",
+          "name": "波比跳",
+          "muscle": "股四头肌、胸大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "4 次",
+          "seconds": 30,
+          "cue": "推地收脚后迅速伸髋伸膝，把身体向上送。",
+          "steps": [
+            "屈髋屈膝，手掌撑地，双脚后跳成俯撑。",
+            "屈肘降至接近地面，推起后双脚收回。",
+            "蹬地跳起并举手，屈膝轻落回站姿。"
+          ],
+          "avoid": "俯撑时不要塌腰，动作失控就停止。",
+          "character": "吉伊卡哇",
+          "image": "/moves/burpee.webp",
+          "poster": "/posters/burpee.webp",
+          "source": "https://www.crossfit.com/essentials/the-burpee"
+        },
+        {
+          "id": "bear-crawl",
+          "name": "熊爬",
+          "muscle": "腹横肌、三角肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "双手推稳地面，腹部发力控制骨盆转动。",
+          "steps": [
+            "四点跪姿，双手在肩下，脚尖撑地。",
+            "抬膝离地少许，右手左脚同时迈一小步。",
+            "换左手右脚，保持背平交替前行。"
+          ],
+          "avoid": "步子不要过大，避免臀部左右摇摆。",
+          "character": "吉伊卡哇",
+          "image": "/moves/bear-crawl.webp",
+          "poster": "/posters/bear-crawl.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/150/bear-crawl/"
+        }
+      ]
+    },
+    "胸部": {
+      "有器械": [
+        {
+          "id": "chest-press",
+          "name": "坐姿推胸",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "坐姿推胸机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "背部贴稳靠垫，用胸肌和手臂把手柄推远。",
+          "steps": [
+            "调好座椅，让把手略低于肩，双脚踩稳。",
+            "手腕与前臂对齐，呼气向前推至手臂接近伸直。",
+            "吸气缓慢回放，双肘回到身体两侧。"
+          ],
+          "avoid": "手肘不要退到躯干后方，推起时也别锁死。",
+          "character": "小八",
+          "image": "/moves/chest-press.webp",
+          "poster": "/posters/chest-press.webp",
+          "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/chest-press/vid-20084687"
+        },
+        {
+          "id": "bench-press",
+          "name": "杠铃卧推",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "杠铃、卧推架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "肩胛贴稳凳面，胸肌发力将杠铃向上推。",
+          "steps": [
+            "设好保护杠，脚踩实，握距略宽于肩。",
+            "拇指绕杠握紧，出杠后慢降至胸骨附近。",
+            "呼气推回肩的正上方，做完稳稳回架。"
+          ],
+          "avoid": "别让杠铃砸胸反弹，练大重量时请人保护。",
+          "character": "乌萨奇",
+          "image": "/moves/bench-press.webp",
+          "poster": "/posters/bench-press.webp",
+          "source": "https://www.strengthlog.com/bench-press/"
+        },
+        {
+          "id": "incline-bench",
+          "name": "上斜杠铃卧推",
+          "muscle": "胸大肌上束、三角肌前束",
+          "gear": "杠铃、上斜卧推架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "上胸发力推杠，让手腕始终在手肘上方。",
+          "steps": [
+            "凳背调至约三十度，设好保护杠，握紧杠铃。",
+            "双肩贴凳，移出杠铃，慢降到上胸前。",
+            "呼气向上推回肩膀正上方，结束后回架。"
+          ],
+          "avoid": "别往脖子上放杠，也别靠抬臀把重量顶起。",
+          "character": "小八",
+          "image": "/moves/incline-bench.webp",
+          "poster": "/posters/incline-bench.webp",
+          "source": "https://www.muscleandstrength.com/exercises/incline-bench-press.html"
+        },
+        {
+          "id": "decline-bench",
+          "name": "下斜杠铃卧推",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "杠铃、下斜卧推架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "双腿固定好，胸部发力把杠铃推离下胸。",
+          "steps": [
+            "脚踝扣稳挡垫，肩背贴凳，请同伴递杠。",
+            "双手握稳，屈肘向下胸方向缓慢落杠。",
+            "呼气推起，做完由同伴协助回架。"
+          ],
+          "avoid": "全程请人保护，出现头晕或不适立即停练。",
+          "character": "小八",
+          "image": "/moves/decline-bench.webp",
+          "poster": "/posters/decline-bench.webp",
+          "source": "https://www.muscleandstrength.com/exercises/decline-bench-press.html"
+        },
+        {
+          "id": "dumbbell-bench",
+          "name": "哑铃平板卧推",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "一对哑铃、平凳",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "两手向上推的同时，让上臂向胸前靠拢。",
+          "steps": [
+            "平躺凳上，双脚踩地，持铃于胸口上方。",
+            "肩胛贴凳，慢慢屈肘，哑铃落到胸两侧。",
+            "保持前臂竖直，呼气把哑铃推回胸上方。"
+          ],
+          "avoid": "保持手腕平直，顶端不必让两只哑铃相撞。",
+          "character": "小八",
+          "image": "/moves/dumbbell-bench.webp",
+          "poster": "/posters/dumbbell-bench.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-bench-press.html"
+        },
+        {
+          "id": "incline-dumbbell",
+          "name": "上斜哑铃卧推",
+          "muscle": "胸大肌上束、三角肌前束",
+          "gear": "一对哑铃、上斜凳",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "稳住肩背，想象用上胸把两只哑铃推高。",
+          "steps": [
+            "凳背升至约三十度，头背贴凳，脚踩实。",
+            "铃在上胸两侧，手腕对准手肘，向上推。",
+            "两臂接近伸直后，吸气缓慢下放。"
+          ],
+          "avoid": "别耸肩迎向哑铃，腰部保持自然弧度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/incline-dumbbell.webp",
+          "poster": "/posters/incline-dumbbell.webp",
+          "source": "https://www.strengthlog.com/dumbbell-incline-press/"
+        },
+        {
+          "id": "dumbbell-fly",
+          "name": "哑铃飞鸟",
+          "muscle": "胸大肌",
+          "gear": "一对哑铃、平凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "手肘保持微屈，胸肌发力像环抱一样合臂。",
+          "steps": [
+            "仰卧平凳，掌心相对，哑铃置于胸上方。",
+            "双臂沿弧线打开，到胸前微微拉伸为止。",
+            "呼气沿原弧线合拢，停在胸口正上方。"
+          ],
+          "avoid": "先用轻重量，上臂不要低于躯干。",
+          "character": "吉伊卡哇",
+          "image": "/moves/dumbbell-fly.webp",
+          "poster": "/posters/dumbbell-fly.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/"
+        },
+        {
+          "id": "pec-deck",
+          "name": "蝴蝶机夹胸",
+          "muscle": "胸大肌",
+          "gear": "蝴蝶机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "背部贴住靠垫，胸部发力用双肘夹拢软垫。",
+          "steps": [
+            "让上臂略低于肩，双肘弯曲，前臂靠垫。",
+            "胸口抬起，双臂向身体中间画弧合拢。",
+            "胸肌收紧时停一下，吸气控制双臂打开。"
+          ],
+          "avoid": "别让肩膀向前卷，回放时别被拉得过深。",
+          "character": "乌萨奇",
+          "image": "/moves/pec-deck.webp",
+          "poster": "/posters/pec-deck.webp",
+          "source": "https://www.muscleandstrength.com/exercises/pec-dec.html"
+        },
+        {
+          "id": "cable-fly",
+          "name": "龙门架夹胸",
+          "muscle": "胸大肌、三角肌前束",
+          "gear": "龙门架、双手柄",
+          "level": "进阶",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "双肘角度不变，用胸肌带动双臂向前合拢。",
+          "steps": [
+            "滑轮调到胸高，前后脚站稳，身体稍前倾。",
+            "双肘微弯，双手从两侧沿弧线在胸前会合。",
+            "停顿感受胸部收紧，缓慢回到身体两侧。"
+          ],
+          "avoid": "别屈伸手肘把夹胸做成推胸，身体不要晃。",
+          "character": "乌萨奇",
+          "image": "/moves/cable-fly.webp",
+          "poster": "/posters/cable-fly.webp",
+          "source": "https://www.muscleandstrength.com/exercises/cable-crossovers-%28mid-chest%29.html"
+        },
+        {
+          "id": "low-cable-fly",
+          "name": "低位绳索夹胸",
+          "muscle": "胸大肌上束、三角肌前束",
+          "gear": "龙门架、双手柄",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "上胸发力，让双手从髋旁斜向上方靠拢。",
+          "steps": [
+            "两侧滑轮调低，握住手柄，向前错步站立。",
+            "手肘微弯，从身体两侧向前上方画弧。",
+            "双手到上胸高度时停住，沿原路慢放。"
+          ],
+          "avoid": "动作幅度以肩部舒适为限，避免后仰提肩。",
+          "character": "吉伊卡哇",
+          "image": "/moves/low-cable-fly.webp",
+          "poster": "/posters/low-cable-fly.webp",
+          "source": "https://www.strengthlog.com/upper-chest-exercises/"
+        },
+        {
+          "id": "band-chest-press",
+          "name": "弹力带推胸",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "双拳向前推出，让胸和上臂后侧一起发力。",
+          "steps": [
+            "检查弹力带，绕过上背，从腋下握住两端。",
+            "站稳，双手从胸侧向前推，手腕保持平直。",
+            "双臂接近伸直时稍停，控制双拳慢慢收回。"
+          ],
+          "avoid": "别让带子滑到颈部，回收时避免突然松手。",
+          "character": "乌萨奇",
+          "image": "/moves/band-chest-press.webp",
+          "poster": "/posters/band-chest-press.webp",
+          "source": "https://www.bhf.org.uk/informationsupport/heart-matters-magazine/activity/resistance-bands"
+        },
+        {
+          "id": "chest-dip",
+          "name": "前倾双杠臂屈伸",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "双杠",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "躯干略向前倾，胸部和上臂后侧合力撑起。",
+          "steps": [
+            "双手握稳平行杠，双臂支撑，双脚离地。",
+            "屈肘慢降，肩部舒适时上臂接近水平。",
+            "保持轻微前倾，双手向下压杠撑回高位。"
+          ],
+          "avoid": "不要过度下沉或靠摆腿起身，肩痛就停。",
+          "character": "小八",
+          "image": "/moves/chest-dip.webp",
+          "poster": "/posters/chest-dip.webp",
+          "source": "https://cdn.muscleandstrength.com/exercises/chest-dip.html"
+        },
+        {
+          "id": "incline-push-up",
+          "name": "上斜俯卧撑",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "固定长凳",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双掌向下推凳，腹部绷紧让全身一起抬起。",
+          "steps": [
+            "手撑稳固凳面，双脚后撤，头到脚成直线。",
+            "肘尖斜向后，屈臂让胸口靠近凳沿。",
+            "胸臂发力推离凳面，保持髋部与身体对齐。"
+          ],
+          "avoid": "不要使用会滑动或倾倒的椅子。",
+          "character": "小八",
+          "image": "/moves/incline-push-up.webp",
+          "poster": "/posters/incline-push-up.webp",
+          "source": "https://www.muscleandstrength.com/exercises/incline-push-ups.html"
+        },
+        {
+          "id": "decline-push-up",
+          "name": "下斜俯卧撑",
+          "muscle": "胸大肌上束、三角肌前束",
+          "gear": "固定低凳",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "脚尖压稳凳面，胸肩发力把地面推远。",
+          "steps": [
+            "双手撑地，脚尖依次放上稳固低凳。",
+            "腹臀收紧，屈肘让胸口缓慢降向地面。",
+            "掌根推地，伸肘带动胸口和髋一起上升。"
+          ],
+          "avoid": "别让腰部下沉，若失去控制就把脚放回地面。",
+          "character": "小八",
+          "image": "/moves/decline-push-up.webp",
+          "poster": "/posters/decline-push-up.webp",
+          "source": "https://www.muscleandstrength.com/exercises/decline-push-up"
+        },
+        {
+          "id": "smith-bench",
+          "name": "史密斯卧推",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "史密斯机、卧推凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "肩背贴凳，胸肌发力沿导轨推起杠杆。",
+          "steps": [
+            "调整凳位和安全挡，让杠杆落在胸前。",
+            "双脚踩地，双手握牢解锁，缓慢下放。",
+            "呼气推起，最后确认挂钩锁好再松手。"
+          ],
+          "avoid": "先空杆试轨迹，避免杠杆落在颈部。",
+          "character": "吉伊卡哇",
+          "image": "/moves/smith-bench.webp",
+          "poster": "/posters/smith-bench.webp",
+          "source": "https://www.strengthlog.com/smith-machine-bench-press/"
+        },
+        {
+          "id": "standing-cable-press",
+          "name": "站姿绳索推胸",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "龙门架",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "双脚稳住躯干，胸肌发力向前推合两个手柄。",
+          "steps": [
+            "把滑轮调至胸高，背向器械握柄站稳。",
+            "双脚前后错开，两手从胸侧向前推。",
+            "双臂接近伸直时稍停，再慢慢收回。"
+          ],
+          "avoid": "不要挺腰推重，回程肘部别过度后伸。",
+          "character": "吉伊卡哇",
+          "image": "/moves/standing-cable-press.webp",
+          "poster": "/posters/standing-cable-press.webp",
+          "source": "https://www.muscleandstrength.com/exercises/cable-chest-press.html"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "floor-press",
+          "name": "哑铃地板卧推",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "手腕对准手肘，用胸部和上臂后侧向上推。",
+          "steps": [
+            "屈膝仰卧，双脚踩地，双手握哑铃在胸口两侧。",
+            "前臂竖直，呼气将哑铃推至胸口正上方。",
+            "吸气慢放，直到上臂轻触地面。"
+          ],
+          "avoid": "上臂轻触地面就停，不要用手肘撞地反弹。",
+          "character": "乌萨奇",
+          "image": "/moves/floor-press.webp",
+          "poster": "/posters/floor-press.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-floor-press.html"
+        },
+        {
+          "id": "squeeze-press",
+          "name": "哑铃夹胸推举",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "两只哑铃始终互相抵住，边往内夹边往上推。",
+          "steps": [
+            "屈膝仰卧，掌心相对，两只哑铃在胸前贴合。",
+            "双肘靠近躯干，将哑铃一起推到胸口上方。",
+            "保持向内挤压，慢慢屈肘至上臂轻触地面。"
+          ],
+          "avoid": "选能稳握的轻哑铃，别把哑铃推到脸上方。",
+          "character": "吉伊卡哇",
+          "image": "/moves/squeeze-press.webp",
+          "poster": "/posters/squeeze-press.webp",
+          "source": "https://forceworkout.com/exercises/dumbbell-squeeze-floor-press/"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "push-up",
+          "name": "俯卧撑",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "腹臀收紧，双手推开地面，让胸和髋一起升起。",
+          "steps": [
+            "双手略宽于肩，脚尖撑地，头到脚跟成直线。",
+            "屈肘向斜后方，胸口缓慢靠近地面。",
+            "呼气，用双掌推地，身体整体回到起点。"
+          ],
+          "avoid": "避免塌腰或只抬起胸口，力竭前就停下。",
+          "character": "小八",
+          "image": "/moves/push-up.webp",
+          "poster": "/posters/push-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/"
+        },
+        {
+          "id": "wall-push-up",
+          "name": "靠墙俯卧撑",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "墙面",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "身体像一块直板，双掌推墙让胸口离墙。",
+          "steps": [
+            "面向墙站立，双手与胸同高，略宽于肩。",
+            "双脚站稳，屈肘让胸口缓慢靠近墙面。",
+            "呼气伸肘推墙，让肩髋一起回到起点。"
+          ],
+          "avoid": "别只伸脖子靠墙，吃力时把脚往墙边移。",
+          "character": "吉伊卡哇",
+          "image": "/moves/wall-push-up.webp",
+          "poster": "/posters/wall-push-up.webp",
+          "source": "https://www.strengthlog.com/push-up-against-wall/"
+        },
+        {
+          "id": "knee-push-up",
+          "name": "跪姿俯卧撑",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "腹部保持收紧，胸和髋同时靠近地面再推起。",
+          "steps": [
+            "双膝着地，双手略宽于肩，肩髋膝成直线。",
+            "手肘向后外侧弯曲，胸口慢慢靠近地面。",
+            "呼气双掌压地，推回直臂跪撑。"
+          ],
+          "avoid": "臀部不要坐向脚跟，保持肩膀在双手上方。",
+          "character": "小八",
+          "image": "/moves/knee-push-up.webp",
+          "poster": "/posters/knee-push-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/13/bent-knee-push-up/"
+        },
+        {
+          "id": "hand-release-push-up",
+          "name": "离手俯卧撑",
+          "muscle": "胸大肌、肱三头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "双手重新贴地后收紧腹臀，全身同步推起。",
+          "steps": [
+            "从直臂俯撑开始，屈肘慢放直到胸腹着地。",
+            "双掌短暂离地，放回胸口两侧并踩稳脚尖。",
+            "呼气推地，胸和髋同时离地，回到高位。"
+          ],
+          "avoid": "先稳定躯干再推起，别像波浪一样逐段起身。",
+          "character": "乌萨奇",
+          "image": "/moves/hand-release-push-up.webp",
+          "poster": "/posters/hand-release-push-up.webp",
+          "source": "https://theprehabguys.com/vimeo-video/hand-release-push-up/"
+        },
+        {
+          "id": "wide-push-up",
+          "name": "宽距俯卧撑",
+          "muscle": "胸大肌、三角肌前束",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "双手向下推地，想象把两掌往胸口下方合拢。",
+          "steps": [
+            "脚尖撑地，手掌比常规俯卧撑稍宽。",
+            "肘尖斜向后，保持身体平直，屈臂下降。",
+            "到胸部有拉伸感时停下，呼气推回高位。"
+          ],
+          "avoid": "双手不用放到最宽，别让肘尖直指两侧。",
+          "character": "吉伊卡哇",
+          "image": "/moves/wide-push-up.webp",
+          "poster": "/posters/wide-push-up.webp",
+          "source": "https://cdn.muscleandstrength.com/exercises/wide-grip-push-ups.html"
+        }
+      ]
+    },
+    "背部": {
+      "有器械": [
+        {
+          "id": "lat-pulldown",
+          "name": "高位下拉",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "高位下拉机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "双肘向下靠近肋骨，感受腋下到背侧收紧。",
+          "steps": [
+            "压腿垫固定大腿，双手略宽于肩握杆。",
+            "胸口抬起，呼气将横杆拉向上胸前方。",
+            "双肘不能继续下移时停顿，再缓慢送回。"
+          ],
+          "avoid": "横杆始终在身体前方，避免拉到颈后或猛然后仰。",
+          "character": "吉伊卡哇",
+          "image": "/moves/lat-pulldown.webp",
+          "poster": "/posters/lat-pulldown.webp",
+          "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/lat-pull-down/vid-20084683"
+        },
+        {
+          "id": "pull-up",
+          "name": "引体向上",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "单杠",
+          "level": "进阶",
+          "dose": "3 次",
+          "seconds": 20,
+          "cue": "把双肘向下拉向肋骨，带动胸口靠近横杠。",
+          "steps": [
+            "掌心朝前，握距略宽于肩，握稳后悬垂。",
+            "收紧腹部，屈肘上拉至下巴自然高于杠。",
+            "缓慢伸肘，控制身体落回悬垂位。"
+          ],
+          "avoid": "不要蹬腿或仰头够杠，做不到时用辅助器械。",
+          "character": "小八",
+          "image": "/moves/pull-up.webp",
+          "poster": "/posters/pull-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/"
+        },
+        {
+          "id": "chin-up",
+          "name": "反手引体向上",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "单杠",
+          "level": "进阶",
+          "dose": "4 次",
+          "seconds": 20,
+          "cue": "背部带动双肘下沉，上臂前侧配合屈肘。",
+          "steps": [
+            "掌心朝自己，双手约与肩同宽，握稳悬垂。",
+            "稳住双腿，双肘贴近身体，把胸口拉向杠。",
+            "下巴自然过杠后，慢慢伸直双臂。"
+          ],
+          "avoid": "保持手腕平直，别把下巴搭在杠上休息。",
+          "character": "吉伊卡哇",
+          "image": "/moves/chin-up.webp",
+          "poster": "/posters/chin-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/190/chin-ups/"
+        },
+        {
+          "id": "assisted-pull-up",
+          "name": "器械辅助引体",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "辅助引体机",
+          "level": "入门",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "利用支撑垫的助力，双肘下拉带动胸口上升。",
+          "steps": [
+            "选足够助力，握稳把手，双膝依次上垫。",
+            "随垫缓降至手臂伸展，再屈肘向上拉起。",
+            "控制下降，结束时踩稳踏板再离开跪垫。"
+          ],
+          "avoid": "握牢把手上下机，当心跪垫卸力后快速回升。",
+          "character": "乌萨奇",
+          "image": "/moves/assisted-pull-up.webp",
+          "poster": "/posters/assisted-pull-up.webp",
+          "source": "https://www.strengthlog.com/assisted-pull-up/"
+        },
+        {
+          "id": "band-pull-up",
+          "name": "弹力带辅助引体",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "单杠、环形弹力带",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "让带子辅助起步，再用背部带动双肘下拉。",
+          "steps": [
+            "检查带子并套牢单杠，握稳后将一膝入环。",
+            "保持膝盖弯曲，稳住身体，上拉到下巴过杠。",
+            "缓慢回落，完成后站稳，再小心退出带圈。"
+          ],
+          "avoid": "别突然伸腿或松手，防止弹力带脱出回弹。",
+          "character": "乌萨奇",
+          "image": "/moves/band-pull-up.webp",
+          "poster": "/posters/band-pull-up.webp",
+          "source": "https://www.acefitness.org/resources/pros/expert-articles/5565/4-moves-to-help-you-master-the-pull-up/"
+        },
+        {
+          "id": "negative-pull-up",
+          "name": "离心引体向上",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "单杠、稳固踏箱",
+          "level": "进阶",
+          "dose": "3 次",
+          "seconds": 20,
+          "cue": "背部持续用力减速，让身体匀速下降。",
+          "steps": [
+            "踩稳踏箱，正握横杠，让下巴高于横杠。",
+            "双脚离箱，用三至五秒缓慢伸肘下落。",
+            "手臂伸展后踩回箱上，重新回到最高点。"
+          ],
+          "avoid": "若一离箱就快速坠落，先改练辅助引体。",
+          "character": "小八",
+          "image": "/moves/negative-pull-up.webp",
+          "poster": "/posters/negative-pull-up.webp",
+          "source": "https://kernwerk.com/en/exercises/pull/negative-pull-up"
+        },
+        {
+          "id": "scapular-pull-up",
+          "name": "肩胛引体",
+          "muscle": "斜方肌下束、背阔肌",
+          "gear": "单杠",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "双臂伸直，肩膀远离耳朵，让身体稍稍升高。",
+          "steps": [
+            "正握单杠悬垂，腹部收紧，双腿静止。",
+            "保持肘部伸直，肩胛向下收，身体微升。",
+            "高位稍停，再缓慢放松回到起始位置。"
+          ],
+          "avoid": "动作幅度很小，别靠屈肘或挺腰抬高身体。",
+          "character": "小八",
+          "image": "/moves/scapular-pull-up.webp",
+          "poster": "/posters/scapular-pull-up.webp",
+          "source": "https://legionathletics.com/scapular-pull-ups/"
+        },
+        {
+          "id": "inverted-row",
+          "name": "反向划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "固定低杠",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "用背部带动肘向后拉，把胸口拉向横杠。",
+          "steps": [
+            "仰面握住固定低杠，脚跟着地，身体成直线。",
+            "收紧腹臀，双肘向后，胸口靠近杠。",
+            "肩胛靠拢后稍停，再慢慢伸直手臂。"
+          ],
+          "avoid": "先确认横杠牢固，吃力时调高杠位。",
+          "character": "小八",
+          "image": "/moves/inverted-row.webp",
+          "poster": "/posters/inverted-row.webp",
+          "source": "https://www.strengthlog.com/inverted-row/"
+        },
+        {
+          "id": "barbell-row",
+          "name": "杠铃俯身划船",
+          "muscle": "背阔肌、斜方肌中束",
+          "gear": "杠铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "背部保持平直，双肘向后拉，杠铃贴近腹部。",
+          "steps": [
+            "正握杠铃站好，屈膝推髋向后，躯干前倾。",
+            "收紧腹部，双肘向后，把杠拉向上腹。",
+            "控制下放至双臂自然垂直，保持躯干角度。"
+          ],
+          "avoid": "别用起身的惯性甩杠，腰背弯曲时减重。",
+          "character": "乌萨奇",
+          "image": "/moves/barbell-row.webp",
+          "poster": "/posters/barbell-row.webp",
+          "source": "https://www.muscleandstrength.com/exercises/bent-over-barbell-row.html"
+        },
+        {
+          "id": "pendlay-row",
+          "name": "潘德雷划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "杠铃、标准直径杠铃片",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "每次从地面静止起拉，双肘迅速向后发力。",
+          "steps": [
+            "杠铃靠近小腿，俯身正握，背部接近水平。",
+            "绷紧腹部，稳住髋部，将杠拉向下胸。",
+            "有控制地放回地面，待杠完全停稳再拉。"
+          ],
+          "avoid": "若无法保持背部平直，先改练支撑式划船。",
+          "character": "吉伊卡哇",
+          "image": "/moves/pendlay-row.webp",
+          "poster": "/posters/pendlay-row.webp",
+          "source": "https://www.muscleandstrength.com/node/49032"
+        },
+        {
+          "id": "t-bar-row",
+          "name": "T杠划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "地雷管、杠铃、V形把手",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双脚站稳，背部夹紧，把杠的一端拉向腹部。",
+          "steps": [
+            "杠尾固定入座，跨杠站立，握稳杠下把手。",
+            "屈髋俯身，背部平直，双肘向后拉。",
+            "把手接近上腹时停顿，再沿弧线下放。"
+          ],
+          "avoid": "避免大幅起身借力，练习前确认底座牢固。",
+          "character": "小八",
+          "image": "/moves/t-bar-row.webp",
+          "poster": "/posters/t-bar-row.webp",
+          "source": "https://www.puregym.com/exercises/back/rows/landmine-row/"
+        },
+        {
+          "id": "seated-row",
+          "name": "坐姿绳索划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "低位划船机、V把手",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "躯干保持直立，双肘贴近肋骨向后拉。",
+          "steps": [
+            "脚掌踩稳踏板，膝盖微屈，双手握住把手。",
+            "胸口抬起，把手拉向腹部，肩胛逐渐靠拢。",
+            "缓慢伸直双臂，让肩胛骨自然前移。"
+          ],
+          "avoid": "别借大幅前后摇摆来拉动配重。",
+          "character": "吉伊卡哇",
+          "image": "/moves/seated-row.webp",
+          "poster": "/posters/seated-row.webp",
+          "source": "https://www.muscleandstrength.com/exercises/seated-row.html"
+        },
+        {
+          "id": "machine-row",
+          "name": "坐姿器械划船",
+          "muscle": "菱形肌、背阔肌",
+          "gear": "坐姿划船机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "胸口贴稳支撑垫，肩胛向后靠拢带动手柄。",
+          "steps": [
+            "调好座位与胸垫，让把手在胸口附近。",
+            "双脚踩稳，双肘向后，把手拉向肋骨。",
+            "上背收紧后，慢慢放回，配重不要碰撞。"
+          ],
+          "avoid": "别抬头前探，也不要让胸部离开垫子借力。",
+          "character": "小八",
+          "image": "/moves/machine-row.webp",
+          "poster": "/posters/machine-row.webp",
+          "source": "https://www.muscleandstrength.com/exercises/machine-row.html"
+        },
+        {
+          "id": "chest-supported-row",
+          "name": "上斜凳俯卧划船",
+          "muscle": "菱形肌、背阔肌",
+          "gear": "一对哑铃、上斜凳",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "胸口贴稳斜凳，双肘沿身体两侧拉向髋部。",
+          "steps": [
+            "凳背调到约四十五度，俯卧贴凳，脚踩实。",
+            "双手持铃自然垂下，再屈肘拉向腰侧。",
+            "上背收紧稍停，伸肘回到手臂下垂。"
+          ],
+          "avoid": "头颈和背部保持一直线，别挺胸离开凳面。",
+          "character": "小八",
+          "image": "/moves/chest-supported-row.webp",
+          "poster": "/posters/chest-supported-row.webp",
+          "source": "https://www.strengthlog.com/chest-supported-dumbbell-row/"
+        },
+        {
+          "id": "band-row",
+          "name": "坐姿弹力带划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "保持坐姿挺直，肩胛后收，双肘拉向身后。",
+          "steps": [
+            "坐地，双膝微屈，完好的弹力带绕牢脚心。",
+            "脚尖朝上，握住带子两端，拉向腰侧。",
+            "保持躯干稳定，缓慢伸肘，留一点张力。"
+          ],
+          "avoid": "别把带子套在脚尖上，以免滑脱弹向面部。",
+          "character": "吉伊卡哇",
+          "image": "/moves/band-row.webp",
+          "poster": "/posters/band-row.webp",
+          "source": "https://www.healthline.com/health/seated-row"
+        },
+        {
+          "id": "straight-pulldown",
+          "name": "直臂下拉",
+          "muscle": "背阔肌、三角肌后束",
+          "gear": "绳索机、直杆",
+          "level": "进阶",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "手肘角度固定，从腋下发力把上臂拉向身侧。",
+          "steps": [
+            "高位滑轮接直杆，正握后退半步，微俯身。",
+            "双肘微屈，双臂画弧将杆压向大腿前侧。",
+            "背部收紧，慢慢上送到肩部舒适的高度。"
+          ],
+          "avoid": "别把手肘反复弯伸，避免变成肱三头肌下压。",
+          "character": "吉伊卡哇",
+          "image": "/moves/straight-pulldown.webp",
+          "poster": "/posters/straight-pulldown.webp",
+          "source": "https://www.muscleandstrength.com/exercises/straight-arm-lat-pull-down.html"
+        },
+        {
+          "id": "band-pulldown",
+          "name": "弹力带高位下拉",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "弹力带、高位锚点",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "胸口朝前，双肘下拉，感受背部两侧收紧。",
+          "steps": [
+            "检查带子并固定在高处，跪稳，握住两端。",
+            "上臂沿身体两侧向下拉，双手靠近肩膀。",
+            "停顿后缓慢伸臂，保持弹力带略有张力。"
+          ],
+          "avoid": "先轻拉确认锚点牢固，别靠后仰拉长带子。",
+          "character": "吉伊卡哇",
+          "image": "/moves/band-pulldown.webp",
+          "poster": "/posters/band-pulldown.webp",
+          "source": "https://tigerfitness.com/blogs/exercise-database/banded-lat-pulldown"
+        },
+        {
+          "id": "close-pulldown",
+          "name": "窄握高位下拉",
+          "muscle": "背阔肌、肱二头肌",
+          "gear": "高位下拉机、V形把手",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双掌相对，肘贴近身体往下拉向腰侧。",
+          "steps": [
+            "固定压腿垫，双手握住窄把手，脚踩稳。",
+            "胸口朝上，躯干略后倾，沿胸前向下拉。",
+            "双肘靠近体侧时停住，慢慢将把手送回。"
+          ],
+          "avoid": "别把手柄猛拉到腹部或借摆动完成下拉。",
+          "character": "乌萨奇",
+          "image": "/moves/close-pulldown.webp",
+          "poster": "/posters/close-pulldown.webp",
+          "source": "https://sweat.com/exercises/v-bar-pulldown"
+        },
+        {
+          "id": "dumbbell-pullover",
+          "name": "哑铃直臂上拉",
+          "muscle": "背阔肌、胸大肌",
+          "gear": "单只哑铃、平凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "保持肘角度，用腋下到背侧的力量拉回哑铃。",
+          "steps": [
+            "仰卧平凳，双手握牢固定式哑铃于胸上方。",
+            "手肘微屈，哑铃慢慢向头后画弧，腰不拱。",
+            "肩部有轻微拉伸感时，沿原弧线拉回胸前。"
+          ],
+          "avoid": "选轻哑铃，别追求下放深度而让肩部受压。",
+          "character": "小八",
+          "image": "/moves/dumbbell-pullover.webp",
+          "poster": "/posters/dumbbell-pullover.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-pullover.html"
+        },
+        {
+          "id": "back-extension",
+          "name": "罗马椅挺身",
+          "muscle": "竖脊肌、臀大肌",
+          "gear": "罗马椅",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "臀腿伸髋带起上身，背部持续用力保持平直。",
+          "steps": [
+            "固定脚踝，垫子顶端略低于髋，双臂交叉。",
+            "保持背部平直，从髋部折叠，慢慢俯身。",
+            "臀部收紧抬起躯干，到肩髋踝成直线。"
+          ],
+          "avoid": "回到身体成直线就停，别继续往后仰。",
+          "character": "吉伊卡哇",
+          "image": "/moves/back-extension.webp",
+          "poster": "/posters/back-extension.webp",
+          "source": "https://www.strengthlog.com/back-extension/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "dumbbell-row",
+          "name": "双臂哑铃俯身划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双肘贴近身体向后拉，肩胛骨向脊柱靠拢。",
+          "steps": [
+            "双膝微屈，从髋部前倾，背部平直，哑铃下垂。",
+            "稳住躯干，将双肘向后拉，哑铃靠近腰侧。",
+            "背部收紧后稍停，缓慢伸肘放下哑铃。"
+          ],
+          "avoid": "保持上身角度不变，避免耸肩或起身甩动哑铃。",
+          "character": "吉伊卡哇",
+          "image": "/moves/dumbbell-row.webp",
+          "poster": "/posters/dumbbell-row.webp",
+          "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/bent-over-row/vid-20084680"
+        },
+        {
+          "id": "single-dumbbell-row",
+          "name": "单臂哑铃划船",
+          "muscle": "背阔肌、菱形肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "用背部把手肘拉向髋旁，哑铃贴近身体。",
+          "steps": [
+            "前后脚站稳，俯身，一手撑在前侧大腿上。",
+            "另一手持铃下垂，屈肘拉向同侧腰旁。",
+            "肩胛向后收，慢慢放下，做完换侧。"
+          ],
+          "avoid": "两肩始终朝向地面，别扭腰将哑铃甩起来。",
+          "character": "乌萨奇",
+          "image": "/moves/single-dumbbell-row.webp",
+          "poster": "/posters/single-dumbbell-row.webp",
+          "source": "https://www.verywellfit.com/one-arm-dumbbell-row-3120040"
+        },
+        {
+          "id": "renegade-row",
+          "name": "俯撑哑铃划船",
+          "muscle": "背阔肌、腹斜肌",
+          "gear": "六角哑铃",
+          "level": "进阶",
+          "dose": "每侧 5 次",
+          "seconds": 45,
+          "cue": "支撑手压稳哑铃，背部拉起另一只，髋不转。",
+          "steps": [
+            "双手握防滚哑铃做高位平板，脚比肩宽。",
+            "收紧腹臀，一侧肘向后拉，哑铃提至腰侧。",
+            "轻轻放回地面，稳住重心后换边。"
+          ],
+          "avoid": "只用平底防滚的哑铃，骨盆别向上翻转。",
+          "character": "小八",
+          "image": "/moves/renegade-row.webp",
+          "poster": "/posters/renegade-row.webp",
+          "source": "https://www.muscleandstrength.com/exercises/renegade-row"
+        },
+        {
+          "id": "db-shrugs",
+          "name": "哑铃耸肩",
+          "muscle": "斜方肌上束",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "双臂自然垂下，用肩背上部向上提起双肩。",
+          "steps": [
+            "站直，双手各持一只哑铃放在体侧。",
+            "保持手肘伸展，双肩向耳朵方向提起。",
+            "顶端短暂停顿，再缓慢放回。"
+          ],
+          "avoid": "目视前方，避免绕肩或伸头。",
+          "character": "乌萨奇",
+          "image": "/moves/db-shrugs.webp",
+          "poster": "/posters/db-shrugs.webp",
+          "source": "https://www.strengthlog.com/dumbbell-shrug/"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "prone-y",
+          "name": "俯卧Y字上举",
+          "muscle": "斜方肌下束",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "4 次",
+          "seconds": 30,
+          "cue": "肩胛骨向后下方收，带动双臂轻轻离地。",
+          "steps": [
+            "俯卧，双臂斜向前伸成 Y 字，拇指朝上。",
+            "腹部收紧，视线向下，双臂抬离地面少许。",
+            "自然呼吸，保持约 5 秒，再缓慢放下。"
+          ],
+          "avoid": "不要抬头挺腰去追求高度，保持肩膀远离耳朵。",
+          "character": "小八",
+          "image": "/moves/prone-y.webp",
+          "poster": "/posters/prone-y.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/249/prone-scapular-shoulder-stabilization-series-i-y-t-w-o-formation/"
+        },
+        {
+          "id": "superman",
+          "name": "超人式",
+          "muscle": "竖脊肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "手脚向两端伸长，背部与臀部合力轻抬四肢。",
+          "steps": [
+            "俯卧，双臂向头顶方向伸直，视线向下。",
+            "轻轻收腹，手臂与腿同时离地少许。",
+            "保持两秒，自然呼吸，再慢慢落回地面。"
+          ],
+          "avoid": "不要猛抬头或压迫腰部，腰痛立即停止。",
+          "character": "小八",
+          "image": "/moves/superman.webp",
+          "poster": "/posters/superman.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/9/supermans/"
+        },
+        {
+          "id": "swimmer",
+          "name": "俯卧游泳式",
+          "muscle": "竖脊肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 35,
+          "cue": "一手向前伸，对侧脚向后延伸，背部微微发力。",
+          "steps": [
+            "俯卧伸展四肢，收紧小腹，额头朝向地面。",
+            "右手向前、左脚向后伸，两者轻抬离地。",
+            "慢慢放下，换左手和右脚，交替进行。"
+          ],
+          "avoid": "让骨盆稳定贴地，别为了抬高四肢扭腰。",
+          "character": "乌萨奇",
+          "image": "/moves/swimmer.webp",
+          "poster": "/posters/swimmer.webp",
+          "source": "https://www.leicspart.nhs.uk/wp-content/uploads/2024/08/608-Physio-based-pilates.pdf#page=13"
+        },
+        {
+          "id": "reverse-snow-angel",
+          "name": "俯卧雪天使",
+          "muscle": "斜方肌、三角肌后束",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "俯卧伸长手臂，上背发力带动双臂沿地面画弧。",
+          "steps": [
+            "俯卧，双臂向前伸，掌心朝下，轻轻收腹。",
+            "双臂微离地面，从侧面缓慢划向髋旁。",
+            "在体侧短暂停留，再沿原路回到头前。"
+          ],
+          "avoid": "肩膀发紧就缩小画弧范围，不要仰头借力。",
+          "character": "吉伊卡哇",
+          "image": "/moves/reverse-snow-angel.webp",
+          "poster": "/posters/reverse-snow-angel.webp",
+          "source": "https://www.fittr.com/exercise-video/reverse-snow-angels-2347/"
+        },
+        {
+          "id": "prone-w",
+          "name": "俯卧W字收肩",
+          "muscle": "斜方肌中下束、菱形肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "肩胛骨向后下方靠拢，带动弯曲的双臂离地。",
+          "steps": [
+            "俯卧，额头朝下，屈肘把双臂摆成 W 形。",
+            "收紧腹部，双肩远离耳朵，轻抬双臂。",
+            "停两秒，缓慢放松回到地面。"
+          ],
+          "avoid": "颈部保持放松，不靠抬头挺腰增加高度。",
+          "character": "乌萨奇",
+          "image": "/moves/prone-w.webp",
+          "poster": "/posters/prone-w.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/249/prone-scapular-shoulder-stabilization-series-i-y-t-w-o-formation/"
+        }
+      ]
+    },
+    "肩部": {
+      "有器械": [
+        {
+          "id": "shoulder-press",
+          "name": "器械推肩",
+          "muscle": "三角肌、肱三头肌",
+          "gear": "坐姿推肩机",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "背部贴稳靠垫，肩部发力带动上臂向上推。",
+          "steps": [
+            "座椅调到手柄约与肩同高，双脚踩实。",
+            "手腕与前臂对齐，呼气推至头顶上方。",
+            "手臂接近伸直时稍停，再缓慢放回肩侧。"
+          ],
+          "avoid": "腹部保持收紧，不要挺腰或把头向前探。",
+          "character": "乌萨奇",
+          "image": "/moves/shoulder-press.webp",
+          "poster": "/posters/shoulder-press.webp",
+          "source": "https://www.muscleandstrength.com/exercises/machine-shoulder-press"
+        },
+        {
+          "id": "overhead-press",
+          "name": "站姿杠铃推举",
+          "muscle": "三角肌前束、肱三头肌",
+          "gear": "杠铃、深蹲架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "收紧腹臀，肩臂发力，将杠铃贴近面部向上推。",
+          "steps": [
+            "从架上取杠至肩前，双手略宽于肩，脚踩稳。",
+            "下巴稍收，身体稳住，将杠铃向上推过额头。",
+            "头回到双臂之间，慢慢落杠至肩前再回架。"
+          ],
+          "avoid": "不要屈膝蹬地借力，避免腰部过度后仰。",
+          "character": "乌萨奇",
+          "image": "/moves/overhead-press.webp",
+          "poster": "/posters/overhead-press.webp",
+          "source": "https://www.strengthlog.com/overhead-press/"
+        },
+        {
+          "id": "seated-press",
+          "name": "坐姿哑铃推举",
+          "muscle": "三角肌、肱三头肌",
+          "gear": "一对哑铃、靠背凳",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "背部贴稳靠垫，从肩侧同时向上推起哑铃。",
+          "steps": [
+            "凳背调至接近直立，双脚踩地，坐稳。",
+            "双手持铃到肩侧，前臂竖直，呼气向上推。",
+            "在头顶上方停一下，再缓慢放回肩侧。"
+          ],
+          "avoid": "手腕不要向后折，肩部不适时缩小幅度。",
+          "character": "小八",
+          "image": "/moves/seated-press.webp",
+          "poster": "/posters/seated-press.webp",
+          "source": "https://www.strengthlog.com/seated-dumbbell-shoulder-press/"
+        },
+        {
+          "id": "landmine-press",
+          "name": "单臂地雷管推举",
+          "muscle": "三角肌前束、肱三头肌",
+          "gear": "地雷管、杠铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 50,
+          "cue": "肩臂沿斜向上的弧线推杠，身体稳稳朝前。",
+          "steps": [
+            "杠尾固定入座，单膝跪地，前脚踩实。",
+            "跪地侧手握杠端至肩前，向前上方推远。",
+            "手臂伸展后慢慢回到肩前，做完换侧。"
+          ],
+          "avoid": "别跟着杠铃转动身体，也不要弯腰前冲。",
+          "character": "吉伊卡哇",
+          "image": "/moves/landmine-press.webp",
+          "poster": "/posters/landmine-press.webp",
+          "source": "https://www.muscleandstrength.com/exercises/half-kneeling-landmine-press"
+        },
+        {
+          "id": "band-overhead",
+          "name": "弹力带推举",
+          "muscle": "三角肌、肱三头肌",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "手肘对准手腕下方，肩臂发力将双手向上推。",
+          "steps": [
+            "双脚踩牢带子中段，双手握两端到肩侧。",
+            "保持身体直立，沿头部两侧向上推手。",
+            "双臂接近伸直时稍停，慢慢放回肩侧。"
+          ],
+          "avoid": "先检查带子是否破损，双脚踩稳后再推。",
+          "character": "乌萨奇",
+          "image": "/moves/band-overhead.webp",
+          "poster": "/posters/band-overhead.webp",
+          "source": "https://www.muscleandstrength.com/exercises/banded-standing-shoulder-press"
+        },
+        {
+          "id": "plate-raise",
+          "name": "杠铃片前平举",
+          "muscle": "三角肌前束",
+          "gear": "杠铃片",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双手稳握盘缘，肩膀前侧带动杠铃片向前抬。",
+          "steps": [
+            "双手握牢轻杠铃片两侧，置于大腿前方。",
+            "手肘微屈，呼气向前举起，到肩高停下。",
+            "慢慢放低，盘缘接近大腿时再次抬起。"
+          ],
+          "avoid": "选能牢牢抓住的杠铃片，避免后仰借力。",
+          "character": "小八",
+          "image": "/moves/plate-raise.webp",
+          "poster": "/posters/plate-raise.webp",
+          "source": "https://www.strengthlog.com/plate-front-raise/"
+        },
+        {
+          "id": "cable-lateral",
+          "name": "单臂绳索侧平举",
+          "muscle": "三角肌中束",
+          "gear": "绳索机、单手柄",
+          "level": "进阶",
+          "dose": "每侧 8 次",
+          "seconds": 55,
+          "cue": "外侧肩膀发力，手肘领着手柄向身体侧面抬。",
+          "steps": [
+            "侧对低位滑轮，远端手在身体前握住手柄。",
+            "手肘微屈，向侧面抬臂至接近肩高。",
+            "控制手柄落回身前，做完换另一侧。"
+          ],
+          "avoid": "不要靠侧弯身体把手柄拉高。",
+          "character": "吉伊卡哇",
+          "image": "/moves/cable-lateral.webp",
+          "poster": "/posters/cable-lateral.webp",
+          "source": "https://www.strengthlog.com/cable-lateral-raise/"
+        },
+        {
+          "id": "band-lateral",
+          "name": "弹力带侧平举",
+          "muscle": "三角肌中束",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "双臂向两侧展开，肩外侧克服弹力平稳抬起。",
+          "steps": [
+            "脚踩带子中段，双手握两端，手肘微屈。",
+            "双臂向两侧稍偏前抬起，至接近肩高。",
+            "保持肩颈放松，慢慢回到身体两侧。"
+          ],
+          "avoid": "手臂越高阻力越大，若开始耸肩就换轻带。",
+          "character": "吉伊卡哇",
+          "image": "/moves/band-lateral.webp",
+          "poster": "/posters/band-lateral.webp",
+          "source": "https://www.strengthlog.com/resistance-band-lateral-raise/"
+        },
+        {
+          "id": "reverse-pec-deck",
+          "name": "反向蝴蝶机飞鸟",
+          "muscle": "三角肌后束、菱形肌",
+          "gear": "反向蝴蝶机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "胸口贴住靠垫，用肩后侧把手柄向两边打开。",
+          "steps": [
+            "面对靠垫坐下，调座高让把手约与肩平齐。",
+            "手肘微屈，双臂向外展开至上臂与身体平齐。",
+            "短暂停留，控制手柄缓慢回到胸前。"
+          ],
+          "avoid": "双臂不用过度后伸，避免抬胸离开靠垫。",
+          "character": "吉伊卡哇",
+          "image": "/moves/reverse-pec-deck.webp",
+          "poster": "/posters/reverse-pec-deck.webp",
+          "source": "https://www.muscleandstrength.com/node/48997"
+        },
+        {
+          "id": "cable-reverse-fly",
+          "name": "绳索反向飞鸟",
+          "muscle": "三角肌后束、斜方肌中束",
+          "gear": "龙门架、双手柄",
+          "level": "进阶",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "肩后侧向外发力，把交叉的绳索向两边拉开。",
+          "steps": [
+            "滑轮调到眼睛高度，两手分别握对侧手柄。",
+            "肘略弯，双臂向外略朝下拉至肩高。",
+            "身体保持直立，慢慢将双手送回身前。"
+          ],
+          "avoid": "不要耸肩或向后甩手，肩膀不适就减小幅度。",
+          "character": "乌萨奇",
+          "image": "/moves/cable-reverse-fly.webp",
+          "poster": "/posters/cable-reverse-fly.webp",
+          "source": "https://www.strengthlog.com/cable-shoulder-workout/"
+        },
+        {
+          "id": "face-pull",
+          "name": "绳索面拉",
+          "muscle": "三角肌后束、冈下肌",
+          "gear": "绳索机、双头绳",
+          "level": "进阶",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "手肘向外展开，肩膀外旋，把绳端拉到耳旁。",
+          "steps": [
+            "滑轮调到脸部高度，抓住绳端，后退站稳。",
+            "肘抬到肩膀附近，双手分开，将绳拉向面部。",
+            "前臂转向上方，稍停后慢慢伸臂送回。"
+          ],
+          "avoid": "用轻重量控制绳头，不要探头迎绳或猛拉。",
+          "character": "吉伊卡哇",
+          "image": "/moves/face-pull.webp",
+          "poster": "/posters/face-pull.webp",
+          "source": "https://www.strengthlog.com/face-pull/"
+        },
+        {
+          "id": "band-pull-apart",
+          "name": "弹力带水平拉开",
+          "muscle": "三角肌后束、菱形肌",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "上背和肩后侧同时收紧，把双手向两侧拉开。",
+          "steps": [
+            "双手与肩同宽握带，双臂向前伸至肩高。",
+            "手肘略弯，双手水平拉开，带子靠近上胸。",
+            "肩胛自然靠拢，再控制双手缓慢回位。"
+          ],
+          "avoid": "别向后挺腰，回放时不要让带子突然弹回。",
+          "character": "吉伊卡哇",
+          "image": "/moves/band-pull-apart.webp",
+          "poster": "/posters/band-pull-apart.webp",
+          "source": "https://www.muscleandstrength.com/exercises/band-pull-apart"
+        },
+        {
+          "id": "band-rotation",
+          "name": "弹力带肩外旋",
+          "muscle": "冈下肌、小圆肌",
+          "gear": "弹力带、固定锚点",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "手肘贴稳身侧，用肩后侧的力量把前臂转开。",
+          "steps": [
+            "带子固定在肘高，侧身用远端手握带。",
+            "屈肘成直角，前臂从腹前向外侧旋转。",
+            "手肘保持原位，控制回收，做完换边。"
+          ],
+          "avoid": "别带动腰背一起扭转，动作范围以肩部舒适为限。",
+          "character": "乌萨奇",
+          "image": "/moves/band-rotation.webp",
+          "poster": "/posters/band-rotation.webp",
+          "source": "https://theprehabguys.com/vimeo-video/shoulder-external-rotation-band/"
+        },
+        {
+          "id": "band-internal",
+          "name": "弹力带肩内旋",
+          "muscle": "肩胛下肌",
+          "gear": "弹力带、固定锚点",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 45,
+          "cue": "上臂轻贴身侧，让肩部内旋带动前臂靠近腹部。",
+          "steps": [
+            "把带子固定在肘高，训练侧靠近锚点。",
+            "屈肘约九十度，保持肘不动，前臂内转。",
+            "控制回到起点，做完一侧再换边。"
+          ],
+          "avoid": "不转动躯干借力，肩部不适就停止。",
+          "character": "小八",
+          "image": "/moves/band-internal.webp",
+          "poster": "/posters/band-internal.webp",
+          "source": "https://www.strengthlog.com/band-internal-shoulder-rotation/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "lateral-raise",
+          "name": "哑铃侧平举",
+          "muscle": "三角肌中束",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "肩膀外侧发力，手肘带着哑铃向两侧抬起。",
+          "steps": [
+            "双手各握一只轻哑铃，掌心相对，肘部微屈。",
+            "保持身体直立，双臂向两侧抬至接近肩高。",
+            "手腕保持平直，慢慢将哑铃放回身侧。"
+          ],
+          "avoid": "若需要耸肩或甩动身体才能抬起，换轻一点的哑铃。",
+          "character": "小八",
+          "image": "/moves/lateral-raise.webp",
+          "poster": "/posters/lateral-raise.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/26/lateral-raise/"
+        },
+        {
+          "id": "dumbbell-overhead",
+          "name": "站姿哑铃推举",
+          "muscle": "三角肌、肱三头肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "肩膀带动上臂上举，双肘在哑铃下方伸直。",
+          "steps": [
+            "双脚与髋同宽，握铃举至肩侧，肘稍向前。",
+            "收紧腹臀，呼气将两只哑铃推至头顶。",
+            "双臂接近伸直后，控制哑铃回到肩侧。"
+          ],
+          "avoid": "保持肋骨不外翻，别靠后仰推起重量。",
+          "character": "乌萨奇",
+          "image": "/moves/dumbbell-overhead.webp",
+          "poster": "/posters/dumbbell-overhead.webp",
+          "source": "https://www.muscleandstrength.com/exercises/standing-dumbbell-press.html"
+        },
+        {
+          "id": "arnold-press",
+          "name": "阿诺德推举",
+          "muscle": "三角肌前束、三角肌中束",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "肩部带动双臂向外展开，边转动边平稳上推。",
+          "steps": [
+            "站稳，屈肘持铃到下巴前，掌心朝向自己。",
+            "双肘向两侧打开，推过头顶，掌心逐渐朝前。",
+            "慢慢反向旋转，哑铃落回起始位置。"
+          ],
+          "avoid": "从轻重量开始，不要强行扭手腕来完成旋转。",
+          "character": "乌萨奇",
+          "image": "/moves/arnold-press.webp",
+          "poster": "/posters/arnold-press.webp",
+          "source": "https://www.strengthlog.com/arnold-press/"
+        },
+        {
+          "id": "front-raise",
+          "name": "哑铃前平举",
+          "muscle": "三角肌前束",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "肩膀前侧发力，让双臂沿身体前方画弧抬起。",
+          "steps": [
+            "站稳，掌心朝向大腿，双肘稍弯。",
+            "腹部收紧，将轻哑铃向前抬到与肩同高。",
+            "顶端稍停，缓慢下放至大腿前方。"
+          ],
+          "avoid": "别前后甩动身体，肩膀保持远离耳朵。",
+          "character": "乌萨奇",
+          "image": "/moves/front-raise.webp",
+          "poster": "/posters/front-raise.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/"
+        },
+        {
+          "id": "scaption",
+          "name": "哑铃斜前平举",
+          "muscle": "三角肌、冈上肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "拇指朝上，肩部带动双臂在斜前方平稳抬起。",
+          "steps": [
+            "直立握轻哑铃，掌心相对，手臂放松下垂。",
+            "从身体侧面向前约三十度，抬臂至肩高。",
+            "保持两秒，再沿原方向缓慢放下。"
+          ],
+          "avoid": "不用超过肩高，若肩膀有夹痛感就停下。",
+          "character": "乌萨奇",
+          "image": "/moves/scaption.webp",
+          "poster": "/posters/scaption.webp",
+          "source": "https://www.chalmersmd.med.utah.edu/pdfs/throwers-ten-updated.pdf#page=2"
+        },
+        {
+          "id": "reverse-fly",
+          "name": "哑铃俯身飞鸟",
+          "muscle": "三角肌后束、菱形肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "肩膀后侧带动双肘向外打开，手臂像展开翅膀。",
+          "steps": [
+            "屈膝推髋，背部平直，双手握铃自然垂下。",
+            "手肘微屈，双臂向两侧抬到接近躯干高度。",
+            "肩后侧收紧稍停，再慢慢合拢双臂。"
+          ],
+          "avoid": "别把手肘拉向腰部，否则会变成划船。",
+          "character": "乌萨奇",
+          "image": "/moves/reverse-fly.webp",
+          "poster": "/posters/reverse-fly.webp",
+          "source": "https://www.muscleandstrength.com/exercises/bent-over-dumbbell-reverse-fly.html"
+        },
+        {
+          "id": "side-rotation",
+          "name": "侧卧哑铃外旋",
+          "muscle": "冈下肌、小圆肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "上臂贴住肋骨，肩膀向外转，使前臂抬起。",
+          "steps": [
+            "侧卧，靠上的手持轻哑铃，肘弯成直角。",
+            "手肘贴在身侧，将前臂从腹前向上转。",
+            "转到肩部舒适处，缓慢放回，做完换侧。"
+          ],
+          "avoid": "别滚动身体来抬铃，手腕保持平直。",
+          "character": "吉伊卡哇",
+          "image": "/moves/side-rotation.webp",
+          "poster": "/posters/side-rotation.webp",
+          "source": "https://us.physitrack.com/home-exercise-video/external-rotation-in-side-lying-position-with-dumbbell"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "pike-push-up",
+          "name": "折刀俯卧撑",
+          "muscle": "三角肌前束、肱三头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "髋部抬高，双手用力推地，肩膀带动身体后上移。",
+          "steps": [
+            "双手撑地，双脚向前移，身体成倒V形。",
+            "手肘斜向后弯，头部缓慢降向双手前方。",
+            "头不触地，推直手臂，髋保持在高位。"
+          ],
+          "avoid": "不要用头顶支撑体重，控制不住时先落膝。",
+          "character": "吉伊卡哇",
+          "image": "/moves/pike-push-up.webp",
+          "poster": "/posters/pike-push-up.webp",
+          "source": "https://www.puregym.com/exercises/chest/press-up/pike-push-ups/"
+        },
+        {
+          "id": "wall-slide",
+          "name": "靠墙滑臂",
+          "muscle": "前锯肌、斜方肌下束",
+          "gear": "墙面",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "前臂沿墙上滑，让肩胛骨顺着肋骨向上转。",
+          "steps": [
+            "背靠墙，双脚略向前，屈肘将双臂摆成W形。",
+            "肋骨保持稳定，手背朝墙，慢慢向上滑。",
+            "在舒适的高度暂停，再缓慢滑回起点。"
+          ],
+          "avoid": "不要靠拱腰增加高度，肘和手不必强压墙面。",
+          "character": "小八",
+          "image": "/moves/wall-slide.webp",
+          "poster": "/posters/wall-slide.webp",
+          "source": "https://www.healthline.com/health/fitness/wall-angels"
+        },
+        {
+          "id": "scapular-push-up",
+          "name": "肩胛俯卧撑",
+          "muscle": "前锯肌、菱形肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "保持手臂伸直，主动推地让两块肩胛骨分开。",
+          "steps": [
+            "双手在肩下方撑地，腹臀收紧成高位平板。",
+            "肘部伸直，肩胛缓慢靠拢，胸口轻微下降。",
+            "双掌压地推开肩胛骨，让上背微微升高。"
+          ],
+          "avoid": "不要屈肘或塌腰，支撑吃力时改用跪姿。",
+          "character": "小八",
+          "image": "/moves/scapular-push-up.webp",
+          "poster": "/posters/scapular-push-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/blog/6350/exercises-to-counteract-too-much-sitting/"
+        },
+        {
+          "id": "prone-t",
+          "name": "俯卧T字上举",
+          "muscle": "三角肌后束、斜方肌中束",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "5 次",
+          "seconds": 35,
+          "cue": "肩后侧与上背一起发力，双臂轻轻向上抬起。",
+          "steps": [
+            "俯卧，双臂伸向两侧成T形，拇指朝上。",
+            "额头朝地，肩胛向后收，双臂离地少许。",
+            "自然呼吸保持约五秒，再慢慢放下双臂。"
+          ],
+          "avoid": "别抬头挺腰去增加高度，肩膀保持远离耳朵。",
+          "character": "小八",
+          "image": "/moves/prone-t.webp",
+          "poster": "/posters/prone-t.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/249/prone-scapular-shoulder-stabilization-series-i-y-t-w-o-formation/"
+        }
+      ]
+    },
+    "手臂": {
+      "有器械": [
+        {
+          "id": "triceps-pushdown",
+          "name": "绳索下压",
+          "muscle": "肱三头肌",
+          "gear": "绳索机、双头绳",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "上臂贴近身体，用上臂后侧发力伸直手肘。",
+          "steps": [
+            "双头绳接到高位滑轮，面对器械，双手握绳。",
+            "略微前倾，固定双肘，向下压绳至大腿两侧。",
+            "手臂接近伸直时停一下，再慢慢屈肘还原。"
+          ],
+          "avoid": "别用身体重量往下压，保持手肘在身侧。",
+          "character": "吉伊卡哇",
+          "image": "/moves/triceps-pushdown.webp",
+          "poster": "/posters/triceps-pushdown.webp",
+          "source": "https://www.muscleandstrength.com/exercises/rope-tricep-extension.html"
+        },
+        {
+          "id": "barbell-curl",
+          "name": "杠铃弯举",
+          "muscle": "肱二头肌",
+          "gear": "杠铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "掌心向上屈肘提杠，保持上臂靠近躯干。",
+          "steps": [
+            "双脚与髋同宽，反握杠铃垂在腿前。",
+            "手腕保持平直，屈肘举向胸前。",
+            "在顶端稍停，慢慢把杠放回腿前。"
+          ],
+          "avoid": "别向后仰腰或借髋部摆动抬杠。",
+          "character": "小八",
+          "image": "/moves/barbell-curl.webp",
+          "poster": "/posters/barbell-curl.webp",
+          "source": "https://www.strengthlog.com/barbell-curl/"
+        },
+        {
+          "id": "preacher-curl",
+          "name": "牧师凳弯举",
+          "muscle": "肱二头肌",
+          "gear": "曲杆、牧师凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "上臂贴紧斜垫，靠肘关节弯曲拉起曲杆。",
+          "steps": [
+            "调好座高，腋下靠近垫子上缘。",
+            "双手掌心向上握杆，卷向肩膀。",
+            "放慢下落速度，肘伸至舒适范围。"
+          ],
+          "avoid": "不要在底端猛伸肘或让上臂离垫。",
+          "character": "乌萨奇",
+          "image": "/moves/preacher-curl.webp",
+          "poster": "/posters/preacher-curl.webp",
+          "source": "https://www.strengthlog.com/barbell-preacher-curl/"
+        },
+        {
+          "id": "incline-curl",
+          "name": "上斜哑铃弯举",
+          "muscle": "肱二头肌",
+          "gear": "哑铃、上斜凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "肩膀贴凳，肘留在身侧稍后方完成弯举。",
+          "steps": [
+            "背靠斜凳，双脚踩稳，双手持铃下垂。",
+            "掌心转向前，屈肘将铃举向肩膀。",
+            "慢慢放低哑铃，保持肩部稳定。"
+          ],
+          "avoid": "若肩前侧受拉不适，减小后伸幅度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/incline-curl.webp",
+          "poster": "/posters/incline-curl.webp",
+          "source": "https://www.strengthlog.com/incline-dumbbell-curl/"
+        },
+        {
+          "id": "cable-curl",
+          "name": "低位绳索弯举",
+          "muscle": "肱二头肌",
+          "gear": "低位滑轮、直杆",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "收紧上臂前侧，向上拉直杆并控制回送。",
+          "steps": [
+            "面向低位滑轮，反握直杆向后退半步。",
+            "两肘靠近腰侧，把直杆弯举至胸前。",
+            "缓缓伸肘，放低到钢索仍有张力。"
+          ],
+          "avoid": "不要让配重片砸回去或靠后仰借力。",
+          "character": "吉伊卡哇",
+          "image": "/moves/cable-curl.webp",
+          "poster": "/posters/cable-curl.webp",
+          "source": "https://www.strengthlog.com/cable-curl-with-bar/"
+        },
+        {
+          "id": "band-curl",
+          "name": "弹力带弯举",
+          "muscle": "肱二头肌",
+          "gear": "弹力带",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "脚下固定带子，越接近顶端越要稳住肘。",
+          "steps": [
+            "检查带子完好，双脚踩稳中段。",
+            "两手握两端，掌心朝上弯向肩前。",
+            "顶端停住，再抵抗弹力慢慢下放。"
+          ],
+          "avoid": "先确认鞋底压牢，别让带子突然回弹。",
+          "character": "乌萨奇",
+          "image": "/moves/band-curl.webp",
+          "poster": "/posters/band-curl.webp",
+          "source": "https://www.strengthlog.com/resistance-band-curl/"
+        },
+        {
+          "id": "concentration-curl",
+          "name": "哑铃集中弯举",
+          "muscle": "肱二头肌",
+          "gear": "哑铃、稳固座椅",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 45,
+          "cue": "大腿内侧托住上臂，前臂沿弧线抬起。",
+          "steps": [
+            "坐稳分腿，单手握铃，上臂靠大腿内侧。",
+            "掌心朝上屈肘，将哑铃举向同侧肩。",
+            "缓慢放低，一侧完成后换手。"
+          ],
+          "avoid": "别用大腿顶手臂或扭动身体。",
+          "character": "乌萨奇",
+          "image": "/moves/concentration-curl.webp",
+          "poster": "/posters/concentration-curl.webp",
+          "source": "https://www.strengthlog.com/concentration-curl/"
+        },
+        {
+          "id": "wrist-curl",
+          "name": "哑铃腕弯举",
+          "muscle": "前臂屈肌群",
+          "gear": "哑铃、稳固座椅",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "前臂压稳大腿，掌根向上卷起哑铃。",
+          "steps": [
+            "坐稳，掌心朝上，前臂平放在大腿上。",
+            "手腕伸出膝前，轻轻放低哑铃。",
+            "前臂不离腿，屈腕抬高再慢放。"
+          ],
+          "avoid": "手指握牢，别让哑铃滚出掌心。",
+          "character": "吉伊卡哇",
+          "image": "/moves/wrist-curl.webp",
+          "poster": "/posters/wrist-curl.webp",
+          "source": "https://www.strengthlog.com/dumbbell-wrist-curl/"
+        },
+        {
+          "id": "wrist-extension",
+          "name": "哑铃反向腕弯举",
+          "muscle": "前臂伸肌群",
+          "gear": "哑铃、稳固座椅",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "手背向前臂背侧抬起，让腕关节单独运动。",
+          "steps": [
+            "坐稳，正握轻哑铃，前臂贴大腿。",
+            "掌心朝下，手腕悬在膝前。",
+            "抬起手背，短暂停住再缓慢放下。"
+          ],
+          "avoid": "避免抬肘代偿，别硬压到手腕尽头。",
+          "character": "小八",
+          "image": "/moves/wrist-extension.webp",
+          "poster": "/posters/wrist-extension.webp",
+          "source": "https://www.strengthlog.com/dumbbell-wrist-extension/"
+        },
+        {
+          "id": "gripper",
+          "name": "握力器训练",
+          "muscle": "指屈肌群",
+          "gear": "握力器",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 45,
+          "cue": "四指和拇指对握，让两柄平稳靠拢。",
+          "steps": [
+            "选择轻阻力，一柄稳靠掌根。",
+            "四指围住另一柄，逐渐发力捏拢。",
+            "控制弹簧张开，一组后换手。"
+          ],
+          "avoid": "勿让手指接触弹簧，避免突然松手。",
+          "character": "吉伊卡哇",
+          "image": "/moves/gripper.webp",
+          "poster": "/posters/gripper.webp",
+          "source": "https://www.strengthlog.com/gripper/"
+        },
+        {
+          "id": "plate-pinch",
+          "name": "杠铃片捏握",
+          "muscle": "手指屈肌、拇收肌",
+          "gear": "杠铃片",
+          "level": "进阶",
+          "dose": "15 秒",
+          "seconds": 15,
+          "cue": "拇指与四指从两面夹紧薄片并保持。",
+          "steps": [
+            "选轻薄杠铃片，双脚避开落点。",
+            "两手各捏一片，伸髋站直，手臂垂下。",
+            "维持捏力，屈髋屈膝轻放回地面。"
+          ],
+          "avoid": "感觉要滑脱时立即稳放，别硬撑。",
+          "character": "小八",
+          "image": "/moves/plate-pinch.webp",
+          "poster": "/posters/plate-pinch.webp",
+          "source": "https://www.strengthlog.com/plate-pinch/"
+        },
+        {
+          "id": "parallel-dip",
+          "name": "双杠臂屈伸",
+          "muscle": "肱三头肌、胸大肌",
+          "gear": "双杠",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "躯干接近直立，双掌压杠伸肘推起身体。",
+          "steps": [
+            "踩稳踏台握住平行杠，直臂支撑。",
+            "两肘朝后弯，缓缓下降到舒适深度。",
+            "沉肩伸肘推回高位，最后踩稳再下杠。"
+          ],
+          "avoid": "肩前侧不适就停止，不要追求下沉深度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/parallel-dip.webp",
+          "poster": "/posters/parallel-dip.webp",
+          "source": "https://www.strengthlog.com/bar-dip/"
+        },
+        {
+          "id": "bench-dip",
+          "name": "凳上臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "稳固长凳",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "臀部贴近凳边，用手掌向下推凳伸肘。",
+          "steps": [
+            "背对靠墙固定的凳子，双手撑住边缘。",
+            "屈膝踩稳，臀部离凳，肘向后小幅弯曲。",
+            "肩膀保持下沉，伸直双臂回到高位。"
+          ],
+          "avoid": "避免肩膀前顶，肩前侧痛时立即停止。",
+          "character": "乌萨奇",
+          "image": "/moves/bench-dip.webp",
+          "poster": "/posters/bench-dip.webp",
+          "source": "https://www.strengthlog.com/bench-dip/"
+        },
+        {
+          "id": "ez-skullcrusher",
+          "name": "仰卧曲杆臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "曲杆、平凳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "上臂稳定朝上，仅靠伸肘将曲杆推回。",
+          "steps": [
+            "仰卧平凳，双手窄握轻曲杆举至肩上。",
+            "两肘保持间距，慢慢屈肘落向头后。",
+            "收紧上臂后侧，伸肘将杆举回高位。"
+          ],
+          "avoid": "使用轻重量，确保杆的路径避开脸部。",
+          "character": "吉伊卡哇",
+          "image": "/moves/ez-skullcrusher.webp",
+          "poster": "/posters/ez-skullcrusher.webp",
+          "source": "https://www.strengthlog.com/lying-triceps-extension-ez-bar/"
+        },
+        {
+          "id": "cable-overhead",
+          "name": "绳索过顶臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "低位滑轮、绳把",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "肘部靠近头侧，伸肘将绳把推向头顶。",
+          "steps": [
+            "背向低位滑轮，前后脚站稳，握住绳把。",
+            "双手移到脑后，上臂向上，收紧腹部。",
+            "保持上臂位置，伸肘上推后慢慢屈肘。"
+          ],
+          "avoid": "避免挺腰迎合重量，回程别突然松绳。",
+          "character": "吉伊卡哇",
+          "image": "/moves/cable-overhead.webp",
+          "poster": "/posters/cable-overhead.webp",
+          "source": "https://www.strengthlog.com/overhead-cable-triceps-extension/"
+        },
+        {
+          "id": "narrow-bench",
+          "name": "窄握杠铃卧推",
+          "muscle": "肱三头肌、胸大肌",
+          "gear": "杠铃、卧推架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 35,
+          "cue": "双肘贴近身体，用上臂后侧把杠铃推起。",
+          "steps": [
+            "设好保护杆，仰卧，握距约与肩同宽。",
+            "手腕叠在肘上方，缓慢降杠到胸前。",
+            "呼气推回肩上方，稳定后再挂杠。"
+          ],
+          "avoid": "握距别窄到手腕折弯，使用保护架或保护员。",
+          "character": "乌萨奇",
+          "image": "/moves/narrow-bench.webp",
+          "poster": "/posters/narrow-bench.webp",
+          "source": "https://www.muscleandstrength.com/exercises/close-grip-bench-press.html"
+        },
+        {
+          "id": "dead-hang",
+          "name": "单杠悬垂",
+          "muscle": "前臂屈肌群",
+          "gear": "单杠、稳固踏台",
+          "level": "进阶",
+          "dose": "10 秒",
+          "seconds": 10,
+          "cue": "手指环住单杠，持续握紧稳住身体。",
+          "steps": [
+            "用稳固踏台接近单杠，双手全握。",
+            "逐渐移开脚部支撑，手臂伸直自然呼吸。",
+            "在握力减弱前踩回踏台，再放手。"
+          ],
+          "avoid": "避免跳上跳下，肩部不适立即恢复脚部支撑。",
+          "character": "小八",
+          "image": "/moves/dead-hang.webp",
+          "poster": "/posters/dead-hang.webp",
+          "source": "https://health.clevelandclinic.org/how-to-improve-grip-strength"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "dumbbell-curl",
+          "name": "哑铃弯举",
+          "muscle": "肱二头肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "上臂保持不动，收紧上臂前侧，把哑铃弯举起来。",
+          "steps": [
+            "双手各握一只哑铃，掌心朝前，手腕平直。",
+            "手肘靠近身体，呼气屈肘，将哑铃举向肩部。",
+            "停一下，吸气缓慢下放，回到身侧。"
+          ],
+          "avoid": "别前后摆动身体，也别把手腕向内卷。",
+          "character": "吉伊卡哇",
+          "image": "/moves/dumbbell-curl.webp",
+          "poster": "/posters/dumbbell-curl.webp",
+          "source": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/biceps-curl/vid-20084675"
+        },
+        {
+          "id": "hammer-curl",
+          "name": "哑铃锤式弯举",
+          "muscle": "肱肌、肱桡肌",
+          "gear": "哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "拇指朝上，肘贴身带动前臂弯起。",
+          "steps": [
+            "站稳并持铃，双手掌心相对。",
+            "保持掌心相对，屈肘把哑铃举向肩前。",
+            "保持握法不变，缓慢伸肘还原。"
+          ],
+          "avoid": "别用手腕勾起重量，肩膀保持下沉。",
+          "character": "小八",
+          "image": "/moves/hammer-curl.webp",
+          "poster": "/posters/hammer-curl.webp",
+          "source": "https://www.strengthlog.com/hammer-curl/"
+        },
+        {
+          "id": "reverse-curl",
+          "name": "哑铃反向弯举",
+          "muscle": "肱桡肌、肱肌",
+          "gear": "哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "手背领着哑铃上抬，手腕和前臂成一直线。",
+          "steps": [
+            "双手正握哑铃，掌心朝后垂于腿前。",
+            "上臂靠近躯干，屈肘把铃弯向胸口。",
+            "保持掌心朝下，控制重量回到腿前。"
+          ],
+          "avoid": "重量过大容易折腕，先换轻哑铃。",
+          "character": "乌萨奇",
+          "image": "/moves/reverse-curl.webp",
+          "poster": "/posters/reverse-curl.webp",
+          "source": "https://www.strengthlog.com/reverse-dumbbell-curl/"
+        },
+        {
+          "id": "zottman-curl",
+          "name": "佐特曼弯举",
+          "muscle": "肱二头肌、肱桡肌",
+          "gear": "哑铃",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "掌心朝上举起，顶端旋前再控制下落。",
+          "steps": [
+            "站稳，双手掌心朝前持哑铃。",
+            "屈肘举至肩前，在顶端将掌心转向下。",
+            "正握慢放至腿前，再转回掌心朝前。"
+          ],
+          "avoid": "用前臂缓慢转向，别突然扭腕。",
+          "character": "乌萨奇",
+          "image": "/moves/zottman-curl.webp",
+          "poster": "/posters/zottman-curl.webp",
+          "source": "https://www.strengthlog.com/zottman-curl/"
+        },
+        {
+          "id": "overhead-extension",
+          "name": "哑铃颈后臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "两肘朝前，伸肘将单铃从脑后推向头顶。",
+          "steps": [
+            "双手托牢固定式哑铃上端，举过头顶。",
+            "上臂靠近耳侧，缓缓屈肘放至脑后。",
+            "收紧腹部，向上伸肘还原。"
+          ],
+          "avoid": "别让两肘过度外张，注意哑铃别碰头。",
+          "character": "乌萨奇",
+          "image": "/moves/overhead-extension.webp",
+          "poster": "/posters/overhead-extension.webp",
+          "source": "https://www.strengthlog.com/dumbbell-standing-triceps-extension/"
+        },
+        {
+          "id": "triceps-kickback",
+          "name": "哑铃俯身臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "上臂沿躯干固定，前臂向后伸到接近直线。",
+          "steps": [
+            "微屈膝，髋部向后折，双手持轻铃。",
+            "上臂贴身抬起，前臂自然下垂。",
+            "伸肘向后推铃，稍停后放回屈肘位。"
+          ],
+          "avoid": "别甩动上臂或靠抬高肩膀带动哑铃。",
+          "character": "乌萨奇",
+          "image": "/moves/triceps-kickback.webp",
+          "poster": "/posters/triceps-kickback.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/"
+        },
+        {
+          "id": "floor-extension",
+          "name": "哑铃仰卧臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "上臂朝上固定，肱三头肌发力伸肘。",
+          "steps": [
+            "仰卧屈膝，两手掌心相对持铃举高。",
+            "保持肘间距，屈肘把铃放到耳朵两侧。",
+            "接近地面前停住，再伸肘抬铃。"
+          ],
+          "avoid": "保持哑铃在头部外侧，别碰脸或砸地。",
+          "character": "吉伊卡哇",
+          "image": "/moves/floor-extension.webp",
+          "poster": "/posters/floor-extension.webp",
+          "source": "https://www.strengthlog.com/dumbbell-lying-triceps-extension/"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "kneeling-push-up",
+          "name": "窄距跪姿俯卧撑",
+          "muscle": "肱三头肌、胸大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "双肘贴近身体，用上臂后侧发力推起上身。",
+          "steps": [
+            "膝盖着地，双手略窄于肩，肩、髋、膝成直线。",
+            "肘尖朝后，缓慢屈肘，让胸口靠近地面。",
+            "手掌推地，伸肘带动胸和髋一起抬起。"
+          ],
+          "avoid": "双手不必紧贴，手腕不舒服时停止动作。",
+          "character": "乌萨奇",
+          "image": "/moves/kneeling-push-up.webp",
+          "poster": "/posters/kneeling-push-up.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/13/bent-knee-push-up/"
+        },
+        {
+          "id": "tiger-bend",
+          "name": "跪姿自重臂屈伸",
+          "muscle": "肱三头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 25,
+          "cue": "掌根持续推地，靠伸肘抬起上身。",
+          "steps": [
+            "双膝跪地，双掌与肩同宽朝前放。",
+            "前臂着地，身体前移让双肘承重。",
+            "伸肘撑起，再缓缓弯肘放低前臂。"
+          ],
+          "avoid": "别用臀部后坐代替伸肘，避免肘外张。",
+          "character": "乌萨奇",
+          "image": "/moves/tiger-bend.webp",
+          "poster": "/posters/tiger-bend.webp",
+          "source": "https://weighttraining.guide/exercises/kneeling-bodyweight-triceps-extension/"
+        },
+        {
+          "id": "self-curl",
+          "name": "自阻力弯举",
+          "muscle": "肱二头肌、肱肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 10 秒",
+          "seconds": 20,
+          "cue": "一手用力向上弯，另一手抵住手腕不动。",
+          "steps": [
+            "上臂贴身，屈肘稍过直角，掌心向上。",
+            "用另一手握住手腕，逐渐施加向下阻力。",
+            "保持肘角度不变，正常呼吸，再换手。"
+          ],
+          "avoid": "不要突然下压或用最大力对抗。",
+          "character": "乌萨奇",
+          "image": "/moves/self-curl.webp",
+          "poster": "/posters/self-curl.webp",
+          "source": "https://us.physitrack.com/home-exercise-video/isometric-elbow-flexion"
+        },
+        {
+          "id": "diamond-push-up",
+          "name": "钻石俯卧撑",
+          "muscle": "肱三头肌、胸大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 25,
+          "cue": "双肘向后，掌根下压，用肱三头肌把身体推起。",
+          "steps": [
+            "高位平板，胸下两手的拇指食指靠近成菱形。",
+            "收紧腹臀，双肘贴近身体，屈臂下降。",
+            "呼气，身体整体推回起点。"
+          ],
+          "avoid": "手腕不适就停，不必强行让指尖接触。",
+          "character": "吉伊卡哇",
+          "image": "/moves/diamond-push-up.webp",
+          "poster": "/posters/diamond-push-up.webp",
+          "source": "https://www.acefitness.org/certifiednewsarticle/3008/ace-study-identifies-best-triceps-exercises/"
+        }
+      ]
+    },
+    "核心": {
+      "有器械": [
+        {
+          "id": "cable-crunch",
+          "name": "跪姿绳索卷腹",
+          "muscle": "腹直肌",
+          "gear": "绳索机、双头绳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "腹部卷起，让下肋靠近骨盆，绳随身体动。",
+          "steps": [
+            "面向高位滑轮跪下，绳头握在耳旁。",
+            "固定髋部，呼气收腹，将胸口卷向膝盖。",
+            "腹部紧缩时停一拍，再缓慢展开上身。"
+          ],
+          "avoid": "不要靠手臂下拉，臀部别向后坐到脚跟。",
+          "character": "吉伊卡哇",
+          "image": "/moves/cable-crunch.webp",
+          "poster": "/posters/cable-crunch.webp",
+          "source": "https://www.strengthlog.com/cable-crunch/"
+        },
+        {
+          "id": "wood-chop",
+          "name": "绳索高位伐木",
+          "muscle": "腹斜肌、腹直肌",
+          "gear": "绳索机、单手柄",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "胸廓带动手柄斜向下转，腹斜肌控制回程。",
+          "steps": [
+            "侧对高位滑轮，双手握柄举在近侧肩上。",
+            "屈膝转身，双手沿斜线移向对侧髋旁。",
+            "转动时脚跟随转，缓慢还原，换侧。"
+          ],
+          "avoid": "手臂保持微屈，别固定双脚强扭腰部。",
+          "character": "小八",
+          "image": "/moves/wood-chop.webp",
+          "poster": "/posters/wood-chop.webp",
+          "source": "https://www.muscleandstrength.com/exercises/wood-chop.html"
+        },
+        {
+          "id": "pallof",
+          "name": "帕洛夫抗旋推",
+          "muscle": "腹斜肌、腹横肌",
+          "gear": "绳索机、单手柄",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "用腹部抵住侧向拉力，让胸口始终朝前。",
+          "steps": [
+            "滑轮调到胸高，侧身站稳，双手握柄。",
+            "把柄收至胸前，向正前方伸直手臂。",
+            "停住一拍，沿原路收回，再转身换侧。"
+          ],
+          "avoid": "如果身体被拉向器械，先减轻配重。",
+          "character": "乌萨奇",
+          "image": "/moves/pallof.webp",
+          "poster": "/posters/pallof.webp",
+          "source": "https://www.strengthlog.com/pallof-press/"
+        },
+        {
+          "id": "ab-wheel",
+          "name": "跪姿健腹轮",
+          "muscle": "腹直肌、腹斜肌",
+          "gear": "健腹轮",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "腹部持续绷紧，让胸廓和骨盆保持稳定。",
+          "steps": [
+            "双膝着地，双手握轮，轮位于肩下。",
+            "轻收臀部，把轮缓缓向前推一小段。",
+            "在腰背能稳住时停下，收腹拉轮回膝前。"
+          ],
+          "avoid": "别追求滚远，腰开始下塌前就回收。",
+          "character": "吉伊卡哇",
+          "image": "/moves/ab-wheel.webp",
+          "poster": "/posters/ab-wheel.webp",
+          "source": "https://www.strengthlog.com/kneeling-ab-wheel-roll-out/"
+        },
+        {
+          "id": "hanging-knee",
+          "name": "悬垂举膝",
+          "muscle": "腹直肌、髋屈肌群",
+          "gear": "单杠",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "屈髋抬膝后轻卷骨盆，腹部带动尾骨上提。",
+          "steps": [
+            "双手正握单杠，肩膀下沉，身体停稳。",
+            "双膝弯曲抬向胸口，顶部略微卷腹。",
+            "控制双腿下落，停止摆动再做下一次。"
+          ],
+          "avoid": "别借前后摆动甩腿，握力不足时先下杠。",
+          "character": "小八",
+          "image": "/moves/hanging-knee.webp",
+          "poster": "/posters/hanging-knee.webp",
+          "source": "https://www.muscleandstrength.com/exercises/hanging-knee-raise.html"
+        },
+        {
+          "id": "straight-leg-hang",
+          "name": "悬垂举腿",
+          "muscle": "腹直肌、髋屈肌",
+          "gear": "单杠",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "腹部收紧，骨盆轻轻向后卷，带动双腿前抬。",
+          "steps": [
+            "双手握紧单杠，肩部稳定，躯干静止。",
+            "膝微屈，双腿一起向前抬至可控高度。",
+            "缓慢放下，等身体不再晃动后重复。"
+          ],
+          "avoid": "别靠前后摆荡借力，握不稳就安全下杠。",
+          "character": "乌萨奇",
+          "image": "/moves/straight-leg-hang.webp",
+          "poster": "/posters/straight-leg-hang.webp",
+          "source": "https://www.strengthlog.com/hanging-leg-raise/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "db-twist",
+          "name": "哑铃俄罗斯转体",
+          "muscle": "腹斜肌、腹直肌",
+          "gear": "单只哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "胸口和哑铃一起转动，让腹斜肌控制方向。",
+          "steps": [
+            "坐姿屈膝，双脚踩地，双手在胸前抱铃。",
+            "背部挺直略后倾，向一侧小幅转动胸廓。",
+            "慢慢转回中央，另一侧重复。"
+          ],
+          "avoid": "不要只甩手臂，也别弓背让铃去碰地。",
+          "character": "小八",
+          "image": "/moves/db-twist.webp",
+          "poster": "/posters/db-twist.webp",
+          "source": "https://www.puregym.com/exercises/abs/russian-twists/"
+        },
+        {
+          "id": "db-side-bend",
+          "name": "哑铃体侧屈",
+          "muscle": "腹斜肌、腰方肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "向持铃侧轻弯，再靠对侧腰腹拉回直立。",
+          "steps": [
+            "一手持铃垂在体侧，两脚与髋同宽。",
+            "骨盆不动，哑铃沿大腿外侧缓缓下滑。",
+            "对侧腰腹收紧，回到中立位后换手。"
+          ],
+          "avoid": "动作幅度宜小，别向前弯腰或转动肩膀。",
+          "character": "吉伊卡哇",
+          "image": "/moves/db-side-bend.webp",
+          "poster": "/posters/db-side-bend.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-side-bends.html"
+        },
+        {
+          "id": "suitcase",
+          "name": "单侧哑铃行走",
+          "muscle": "腹斜肌、腰方肌、前臂肌群",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "每侧 20 秒",
+          "seconds": 40,
+          "cue": "腰腹抵抗单侧重量，让两肩保持等高。",
+          "steps": [
+            "单手提铃站直，手臂自然贴近体侧。",
+            "目视前方，用均匀小步沿平地前行。",
+            "站稳屈髋放下哑铃，换手走同样时间。"
+          ],
+          "avoid": "别向一侧歪身或耸肩，提前清空行走路线。",
+          "character": "乌萨奇",
+          "image": "/moves/suitcase.webp",
+          "poster": "/posters/suitcase.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/358/suitcase-carry/"
+        },
+        {
+          "id": "db-drag",
+          "name": "平板支撑拖哑铃",
+          "muscle": "腹斜肌、腹横肌、肩部肌群",
+          "gear": "单只哑铃",
+          "level": "进阶",
+          "dose": "每侧 5 次",
+          "seconds": 40,
+          "cue": "支撑手推地，腰腹抗旋转，骨盆朝下。",
+          "steps": [
+            "高位平板，双脚分开，铃放左手后方。",
+            "右手穿过胸下，把哑铃拖到身体右侧。",
+            "右手撑稳，换左手将铃拖回。"
+          ],
+          "avoid": "选不易滚动的轻哑铃，别让髋部来回摆动。",
+          "character": "小八",
+          "image": "/moves/db-drag.webp",
+          "poster": "/posters/db-drag.webp",
+          "source": "https://sweat.com/exercises/plank-drag"
+        },
+        {
+          "id": "db-crunch",
+          "name": "哑铃卷腹",
+          "muscle": "腹直肌",
+          "gear": "单只哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "腹部缩短带起肩胛，哑铃随胸口移动。",
+          "steps": [
+            "仰卧屈膝踩地，双手抱稳轻哑铃贴胸。",
+            "呼气卷起肩胛，保持下背贴地。",
+            "顶部停一拍，慢慢放下肩和头。"
+          ],
+          "avoid": "哑铃别压颈部或移向脸部，先从轻重量开始。",
+          "character": "乌萨奇",
+          "image": "/moves/db-crunch.webp",
+          "poster": "/posters/db-crunch.webp",
+          "source": "https://www.youtube.com/watch?v=GnOtkztXWQs"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "plank",
+          "name": "前臂平板支撑",
+          "muscle": "腹直肌、腹斜肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "前臂推地，收紧腹部和臀部，稳住腰和骨盆。",
+          "steps": [
+            "俯卧，肘在肩膀正下方，前臂贴地，脚尖撑地。",
+            "抬起身体，头、髋、脚跟保持一条直线。",
+            "均匀呼吸，保持姿势，结束时轻轻落膝。"
+          ],
+          "avoid": "一旦腰部下沉或臀部翘起，就先落膝休息。",
+          "character": "吉伊卡哇",
+          "image": "/moves/plank.webp",
+          "poster": "/posters/plank.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/"
+        },
+        {
+          "id": "sit-up",
+          "name": "仰卧起坐",
+          "muscle": "腹直肌、髋屈肌群",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "先用腹部卷起上背，再屈髋抬起躯干。",
+          "steps": [
+            "仰卧屈膝踩地，双臂交叉放在胸前。",
+            "呼气，肩胛先离地，慢慢起身坐起。",
+            "从下背开始，控制身体逐渐躺回地面。"
+          ],
+          "avoid": "别用手拉头颈，腰部不适时停止。",
+          "character": "乌萨奇",
+          "image": "/moves/sit-up.webp",
+          "poster": "/posters/sit-up.webp",
+          "source": "https://www.strengthlog.com/sit-up/"
+        },
+        {
+          "id": "crunch",
+          "name": "仰卧卷腹",
+          "muscle": "腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "想象胸骨向骨盆靠近，用腹部卷起上背。",
+          "steps": [
+            "仰卧屈膝踩地，双手交叉放在胸前。",
+            "呼气，收紧腹部，让肩胛稍微离地。",
+            "保持下背贴地，吸气慢慢放下肩膀。"
+          ],
+          "avoid": "下巴和胸口留出空隙，别靠点头起身。",
+          "character": "吉伊卡哇",
+          "image": "/moves/crunch.webp",
+          "poster": "/posters/crunch.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/"
+        },
+        {
+          "id": "reverse-crunch",
+          "name": "反向卷腹",
+          "muscle": "腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "腹部把骨盆卷向肋骨，让尾骨稍微离地。",
+          "steps": [
+            "仰卧，手放体侧，抬腿至髋膝约成直角。",
+            "呼气收腹，双膝靠近胸口，轻抬臀部。",
+            "缓慢放回骨盆，双腿回到起始角度。"
+          ],
+          "avoid": "膝盖角度尽量不变，别借摆腿冲起臀部。",
+          "character": "乌萨奇",
+          "image": "/moves/reverse-crunch.webp",
+          "poster": "/posters/reverse-crunch.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/"
+        },
+        {
+          "id": "bicycle",
+          "name": "自行车卷腹",
+          "muscle": "腹斜肌、腹直肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "腹部卷起，转动胸廓靠近对侧弯曲的膝。",
+          "steps": [
+            "仰卧，手指轻扶耳后，抬双腿屈膝。",
+            "左肩靠近右膝，左腿向前伸展。",
+            "慢慢换边，右肩转向左膝并伸右腿。"
+          ],
+          "avoid": "不要用手拉头，伸腿时下背保持贴地。",
+          "character": "吉伊卡哇",
+          "image": "/moves/bicycle.webp",
+          "poster": "/posters/bicycle.webp",
+          "source": "https://www.strengthlog.com/bicycle-crunch/"
+        },
+        {
+          "id": "dead-bug",
+          "name": "死虫式",
+          "muscle": "腹横肌、腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 5 次",
+          "seconds": 50,
+          "cue": "收住下肋，用腹部抵消手脚伸远的拉力。",
+          "steps": [
+            "仰卧，双臂指向上方，髋膝各弯约直角。",
+            "呼气，右臂伸向头顶，左腿向前伸远。",
+            "腰背贴地，手脚收回，再换对侧。"
+          ],
+          "avoid": "若腰部拱起，就缩短手臂和腿伸出的距离。",
+          "character": "小八",
+          "image": "/moves/dead-bug.webp",
+          "poster": "/posters/dead-bug.webp",
+          "source": "https://www.hss.edu/health-library/move-better/core-strengthening-exercises"
+        },
+        {
+          "id": "bird-dog",
+          "name": "鸟狗式",
+          "muscle": "腹斜肌、竖脊肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 5 次",
+          "seconds": 50,
+          "cue": "腰腹稳住躯干，对侧手脚分别向远处伸。",
+          "steps": [
+            "四点支撑，手腕在肩下，双膝在髋下。",
+            "右手前伸，同时左腿后伸至接近水平。",
+            "保持肩髋平稳，停一拍后收回换边。"
+          ],
+          "avoid": "别追求抬高，注意骨盆不要侧翻。",
+          "character": "吉伊卡哇",
+          "image": "/moves/bird-dog.webp",
+          "poster": "/posters/bird-dog.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/14/bird-dog/"
+        },
+        {
+          "id": "side-plank",
+          "name": "侧平板支撑",
+          "muscle": "腹斜肌、腰方肌、臀中肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 15 秒",
+          "seconds": 30,
+          "cue": "下侧腰腹发力，把骨盆抬离地面并稳住。",
+          "steps": [
+            "侧卧，肘在肩下，双腿伸直，脚前后错开。",
+            "前臂推地，抬髋至头、髋和脚成直线。",
+            "均匀呼吸保持，缓慢落髋，再换侧。"
+          ],
+          "avoid": "别让支撑肩耸向耳朵，也别向前翻身。",
+          "character": "小八",
+          "image": "/moves/side-plank.webp",
+          "poster": "/posters/side-plank.webp",
+          "source": "https://www.strengthlog.com/side-plank/"
+        },
+        {
+          "id": "shoulder-tap",
+          "name": "平板支撑交替触肩",
+          "muscle": "腹斜肌、腹横肌、三角肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "支撑手推稳地面，用腰腹抵抗身体转动。",
+          "steps": [
+            "双手撑在肩下，双脚分开成高位平板。",
+            "身体保持成线，右手轻触左肩。",
+            "右手放回撑稳，换左手触右肩。"
+          ],
+          "avoid": "臀部若左右摇摆，可加宽脚距并放慢。",
+          "character": "乌萨奇",
+          "image": "/moves/shoulder-tap.webp",
+          "poster": "/posters/shoulder-tap.webp",
+          "source": "https://www.strengthlog.com/plank-with-shoulder-taps/"
+        },
+        {
+          "id": "hollow",
+          "name": "仰卧空心保持",
+          "muscle": "腹直肌、腹横肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "15 秒",
+          "seconds": 15,
+          "cue": "腹部向内收紧，让下背始终压住地面。",
+          "steps": [
+            "仰卧，收下肋，轻轻抬起肩胛和双腿。",
+            "双腿并拢向前伸，手臂向头顶延伸。",
+            "保持腰背贴地，正常呼吸，缓慢放松。"
+          ],
+          "avoid": "腰部若离地就屈膝，或把双手移到体侧。",
+          "character": "乌萨奇",
+          "image": "/moves/hollow.webp",
+          "poster": "/posters/hollow.webp",
+          "source": "https://www.strengthlog.com/hollow-hold/"
+        },
+        {
+          "id": "v-up",
+          "name": "两头起",
+          "muscle": "腹直肌、髋屈肌群",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "收腹并屈髋，让上身和双腿同时离地。",
+          "steps": [
+            "仰卧，双腿并拢，手臂向头顶伸展。",
+            "呼气抬起躯干和双腿，双手伸向小腿。",
+            "在身体呈V形时短停，再控制落回。"
+          ],
+          "avoid": "别甩臂借力，双手不必强求碰到脚尖。",
+          "character": "吉伊卡哇",
+          "image": "/moves/v-up.webp",
+          "poster": "/posters/v-up.webp",
+          "source": "https://www.strengthlog.com/jackknife-sit-up/"
+        },
+        {
+          "id": "heel-touch",
+          "name": "仰卧交替触踝",
+          "muscle": "腹斜肌、腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 40,
+          "cue": "卷起肩胛后交替侧屈，用同侧腰腹缩短距离。",
+          "steps": [
+            "仰卧屈膝，双脚踩地，手臂伸向脚跟。",
+            "肩胛微抬，向右侧弯，右手摸向右脚跟。",
+            "回到中间，保持上背微抬，再换左侧。"
+          ],
+          "avoid": "尽量保持骨盆不动，摸不到脚跟也没关系。",
+          "character": "小八",
+          "image": "/moves/heel-touch.webp",
+          "poster": "/posters/heel-touch.webp",
+          "source": "https://www.muscleandstrength.com/exercises/lying-heel-touches.html"
+        },
+        {
+          "id": "leg-raise",
+          "name": "仰卧举腿",
+          "muscle": "腹直肌、髋屈肌群",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "腹部压稳腰背，控制双腿抬起与下落。",
+          "steps": [
+            "仰卧，手臂放体侧，双腿并拢微屈。",
+            "腹部收紧，双腿一起抬到接近竖直。",
+            "慢慢下放，在腰背将要离地前再次抬腿。"
+          ],
+          "avoid": "别靠摆腿借力，腰背难稳时可多弯一点膝。",
+          "character": "乌萨奇",
+          "image": "/moves/leg-raise.webp",
+          "poster": "/posters/leg-raise.webp",
+          "source": "https://www.strengthlog.com/lying-leg-raise/"
+        },
+        {
+          "id": "up-down-plank",
+          "name": "平板交替撑起",
+          "muscle": "腹横肌、肱三头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 4 次",
+          "seconds": 35,
+          "cue": "收紧腹臀，手掌依次推地，抵抗身体旋转。",
+          "steps": [
+            "从前臂平板开始，双脚略分开。",
+            "一手撑在肩下，再用另一手撑起身体。",
+            "依次落回前臂，每次交替领撑手。"
+          ],
+          "avoid": "肘和手掌落在肩下，别让骨盆左右摇。",
+          "character": "小八",
+          "image": "/moves/up-down-plank.webp",
+          "poster": "/posters/up-down-plank.webp",
+          "source": "https://www.strengthlog.com/plank-to-push-up/"
+        },
+        {
+          "id": "core-twist",
+          "name": "徒手俄罗斯转体",
+          "muscle": "腹斜肌、腹直肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 30,
+          "cue": "腹部稳住身体，用胸廓转动带双手向侧方移。",
+          "steps": [
+            "屈膝坐地，双脚踩实，双手在胸前相握。",
+            "背部平直，身体微后倾，向一侧转动。",
+            "停住回正，再小幅转向另一侧。"
+          ],
+          "avoid": "双手跟随胸口移动，不甩手硬扭腰。",
+          "character": "吉伊卡哇",
+          "image": "/moves/core-twist.webp",
+          "poster": "/posters/core-twist.webp",
+          "source": "https://www.strengthlog.com/core-twist/"
+        },
+        {
+          "id": "side-dip",
+          "name": "侧平板提髋",
+          "muscle": "腹斜肌、臀中肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "下侧前臂撑地，用靠地一侧的腰腹把髋提起。",
+          "steps": [
+            "侧卧，肘在肩下，双脚叠放或前后错开。",
+            "抬髋成侧平板，再小幅降低骨盆。",
+            "侧腹发力提髋至身体成线，完成后换边。"
+          ],
+          "avoid": "肩膀远离耳朵，胸口不要朝地板旋转。",
+          "character": "乌萨奇",
+          "image": "/moves/side-dip.webp",
+          "poster": "/posters/side-dip.webp",
+          "source": "https://www.healthline.com/health/side-plank"
+        },
+        {
+          "id": "scissor-kicks",
+          "name": "仰卧剪刀腿",
+          "muscle": "腹直肌、髋屈肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "收紧下腹稳定骨盆，双腿在空中交替上下摆。",
+          "steps": [
+            "仰卧，双手置于身侧，双腿抬起。",
+            "保持膝微屈，一腿向下伸，另一腿上抬。",
+            "交替上下摆动，结束时屈膝落脚。"
+          ],
+          "avoid": "如果腰部离地，就把腿抬高或缩小幅度。",
+          "character": "小八",
+          "image": "/moves/scissor-kicks.webp",
+          "poster": "/posters/scissor-kicks.webp",
+          "source": "https://www.healthline.com/health/scissor-kicks"
+        },
+        {
+          "id": "crossbody-climber",
+          "name": "交叉登山式",
+          "muscle": "腹斜肌、髋屈肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 30,
+          "cue": "腹斜肌带动转体，把膝盖往对侧手肘方向收。",
+          "steps": [
+            "双手在肩下撑地，双脚向后伸直。",
+            "抬起一膝，向对侧肘部方向缓慢靠近。",
+            "伸腿还原成高位平板，左右交替。"
+          ],
+          "avoid": "肩膀保持在手掌上方，不勉强用膝碰肘。",
+          "character": "吉伊卡哇",
+          "image": "/moves/crossbody-climber.webp",
+          "poster": "/posters/crossbody-climber.webp",
+          "source": "https://www.healthline.com/health/fitness-exercise/oblique-workout"
+        }
+      ]
+    },
+    "臀部": {
+      "有器械": [
+        {
+          "id": "cable-kickback",
+          "name": "绳索后踢腿",
+          "muscle": "臀大肌",
+          "gear": "绳索机、脚踝带",
+          "level": "进阶",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "骨盆朝前，用臀部带动大腿向后伸。",
+          "steps": [
+            "脚踝带接低位滑轮，扶稳机架，身体稍前倾。",
+            "支撑腿微屈，保持骨盆不动，另一腿向后伸。",
+            "缓慢收回，做完一侧再停稳换边。"
+          ],
+          "avoid": "腿不必抬高，避免挺腰或转胯借力。",
+          "character": "乌萨奇",
+          "image": "/moves/cable-kickback.webp",
+          "poster": "/posters/cable-kickback.webp",
+          "source": "https://www.shape.com/fitness/tips/emily-skye-glute-kickback-tutorial"
+        },
+        {
+          "id": "deadlift",
+          "name": "杠铃传统硬拉",
+          "muscle": "臀大肌、腘绳肌、股四头肌",
+          "gear": "杠铃",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "脚掌蹬地，保持杠贴腿，用臀部把髋向前送。",
+          "steps": [
+            "杠在脚掌中部上方，屈髋屈膝握杠。",
+            "收紧腹背，手臂伸直，杠贴腿拉起。",
+            "站直后先屈髋，杠过膝再屈膝放稳。"
+          ],
+          "avoid": "先拉紧杠再起身，别弓腰猛拽或向后仰。",
+          "character": "吉伊卡哇",
+          "image": "/moves/deadlift.webp",
+          "poster": "/posters/deadlift.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/"
+        },
+        {
+          "id": "sumo-deadlift",
+          "name": "杠铃相扑硬拉",
+          "muscle": "臀大肌、内收肌群、股四头肌",
+          "gear": "杠铃",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "双脚向下蹬、膝朝脚尖，臀部前送站直。",
+          "steps": [
+            "双脚宽站略外旋，杠对准脚掌中部。",
+            "屈髋屈膝，两膝之间握杠，腹背收紧。",
+            "沿小腿拉杠站直，原路慢放至地面。"
+          ],
+          "avoid": "站距以能保持双脚踩实、膝盖稳定为限。",
+          "character": "小八",
+          "image": "/moves/sumo-deadlift.webp",
+          "poster": "/posters/sumo-deadlift.webp",
+          "source": "https://www.strengthlog.com/sumo-deadlift/"
+        },
+        {
+          "id": "romanian-deadlift",
+          "name": "杠铃罗马尼亚硬拉",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "杠铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "臀部向后移拉长大腿后侧，再收臀伸髋。",
+          "steps": [
+            "站立，双手握杠贴住大腿，双膝略弯。",
+            "膝角度基本不变，屈髋让杠贴腿下滑。",
+            "大腿后侧拉紧时，脚踩地，髋前送站起。"
+          ],
+          "avoid": "不必让杠碰地，腰背开始变圆就停。",
+          "character": "吉伊卡哇",
+          "image": "/moves/romanian-deadlift.webp",
+          "poster": "/posters/romanian-deadlift.webp",
+          "source": "https://www.strengthlog.com/romanian-deadlift/"
+        },
+        {
+          "id": "hip-thrust",
+          "name": "杠铃臀推",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "杠铃、稳固长凳、护垫",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "脚掌压地，臀部发力把杠铃向上推。",
+          "steps": [
+            "肩胛下缘靠凳，带护垫的杠放在髋褶。",
+            "扶稳杠，屈膝踩地，抬髋至小腿近垂直。",
+            "肩、髋、膝成线时停顿，控制髋部下落。"
+          ],
+          "avoid": "收住下肋，别用腰后仰把杠顶得更高。",
+          "character": "乌萨奇",
+          "image": "/moves/hip-thrust.webp",
+          "poster": "/posters/hip-thrust.webp",
+          "source": "https://www.strengthlog.com/hip-thrust/"
+        },
+        {
+          "id": "swing",
+          "name": "壶铃摆动",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "壶铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "快速伸髋带动壶铃前摆，双臂顺势跟随。",
+          "steps": [
+            "铃放身前，屈髋握柄，向后拉入胯下。",
+            "用力蹬地伸髋，让壶铃摆到胸口高度。",
+            "铃落近胯时屈髋后摆，末次放回身前。"
+          ],
+          "avoid": "先练好屈髋，别用肩硬抬铃或在顶端挺腰。",
+          "character": "小八",
+          "image": "/moves/swing.webp",
+          "poster": "/posters/swing.webp",
+          "source": "https://www.strengthlog.com/kettlebell-swing/"
+        },
+        {
+          "id": "good-morning",
+          "name": "杠铃早安式",
+          "muscle": "臀大肌、腘绳肌、竖脊肌",
+          "gear": "杠铃、深蹲架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "髋向后折，大腿后侧绷紧后收臀站起。",
+          "steps": [
+            "调好保护杆，上背承托轻杠出架站稳。",
+            "双膝微屈，背部平直，向后推髋俯身。",
+            "到可控角度就伸髋回正，做完回架。"
+          ],
+          "avoid": "先用空杆练习，杠放上背，别压颈椎。",
+          "character": "吉伊卡哇",
+          "image": "/moves/good-morning.webp",
+          "poster": "/posters/good-morning.webp",
+          "source": "https://www.muscleandstrength.com/exercises/good-mornings.html"
+        },
+        {
+          "id": "hip-abduction",
+          "name": "坐姿髋外展",
+          "muscle": "臀中肌、臀小肌",
+          "gear": "髋外展机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "臀部外侧带动大腿，把两块腿垫向外推。",
+          "steps": [
+            "膝外侧贴垫，背部靠稳，双手握把。",
+            "骨盆保持不动，双腿慢慢分开。",
+            "外侧收紧时停顿，再控制双腿合回。"
+          ],
+          "avoid": "别前后摇摆躯干，也别让配重突然落下。",
+          "character": "小八",
+          "image": "/moves/hip-abduction.webp",
+          "poster": "/posters/hip-abduction.webp",
+          "source": "https://www.strengthlog.com/hip-abduction-machine/"
+        },
+        {
+          "id": "pull-through",
+          "name": "绳索胯下拉",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "绳索机、双头绳",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "双臂自然伸直，靠臀部伸髋带动绳索。",
+          "steps": [
+            "背对低位滑轮，从腿间握绳向前站稳。",
+            "微屈膝，髋向后推，让绳索从胯下回滑。",
+            "双脚压地，臀部发力回到直立。"
+          ],
+          "avoid": "别屈肘把绳拉起，身体站直就停止伸髋。",
+          "character": "乌萨奇",
+          "image": "/moves/pull-through.webp",
+          "poster": "/posters/pull-through.webp",
+          "source": "https://www.strengthlog.com/cable-pull-through/"
+        },
+        {
+          "id": "glute-machine",
+          "name": "器械臀推",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "臀推机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "脚掌踩实，臀部发力抬髋，到躯干与大腿成线。",
+          "steps": [
+            "肩背靠垫，按器械说明将固定带系在髋部。",
+            "脚踩稳踏板，收紧腹部向上伸髋。",
+            "顶端停顿，再缓慢屈髋放下。"
+          ],
+          "avoid": "固定带不能压肚子，顶端别后仰挤腰。",
+          "character": "乌萨奇",
+          "image": "/moves/glute-machine.webp",
+          "poster": "/posters/glute-machine.webp",
+          "source": "https://www.strengthlog.com/hip-thrust-variations/"
+        },
+        {
+          "id": "single-hip-thrust",
+          "name": "单腿臀推",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "训练凳",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 45,
+          "cue": "单脚向下蹬地，靠同侧臀肌伸髋。",
+          "steps": [
+            "上背抵住固定凳边，双膝弯曲。",
+            "一脚踩稳，另一腿屈膝抬离地面。",
+            "抬髋至躯干平直，再缓慢下降，换侧。"
+          ],
+          "avoid": "骨盆两侧一样高，别用腰去顶。",
+          "character": "小八",
+          "image": "/moves/single-hip-thrust.webp",
+          "poster": "/posters/single-hip-thrust.webp",
+          "source": "https://www.strengthlog.com/one-legged-hip-thrust/"
+        },
+        {
+          "id": "standing-band-abduction",
+          "name": "站姿弹力带髋外展",
+          "muscle": "臀中肌、臀小肌",
+          "gear": "环形弹力带",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 45,
+          "cue": "支撑腿稳住骨盆，另一侧臀部发力向外抬腿。",
+          "steps": [
+            "环带套在膝盖上方，扶稳固定物。",
+            "保持脚尖朝前，一腿向侧面平缓打开。",
+            "缓慢收回，保持弹力带有张力，再换腿。"
+          ],
+          "avoid": "不要侧倾身体或转动脚尖代偿。",
+          "character": "吉伊卡哇",
+          "image": "/moves/standing-band-abduction.webp",
+          "poster": "/posters/standing-band-abduction.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/155/standing-hip-abduction/"
+        },
+        {
+          "id": "trap-bar",
+          "name": "六角杠硬拉",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "六角杠",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 35,
+          "cue": "双脚推地，同时伸髋伸膝，把杠平稳带起。",
+          "steps": [
+            "站进六角杠中央，屈髋屈膝握稳高把。",
+            "收紧躯干，维持背部平直，蹬地站起。",
+            "向后坐髋，再屈膝将重量稳稳放地。"
+          ],
+          "avoid": "从轻重量熟悉动作，起身不猛拽或后仰。",
+          "character": "乌萨奇",
+          "image": "/moves/trap-bar.webp",
+          "poster": "/posters/trap-bar.webp",
+          "source": "https://www.strengthlog.com/trap-bar-deadlift-with-high-handles/"
+        },
+        {
+          "id": "band-walk",
+          "name": "弹力带侧走",
+          "muscle": "臀中肌、臀大肌",
+          "gear": "环形弹力带",
+          "level": "入门",
+          "dose": "每侧 8 步",
+          "seconds": 35,
+          "cue": "支撑腿稳住髋，另一腿向外推开弹力带。",
+          "steps": [
+            "环带套在膝盖上方，双脚分开微蹲。",
+            "向一侧迈小步，后脚跟进，保持带子绷紧。",
+            "上身保持平稳，完成一侧再反向。"
+          ],
+          "avoid": "跟进时不要并脚，注意双膝别内扣。",
+          "character": "吉伊卡哇",
+          "image": "/moves/band-walk.webp",
+          "poster": "/posters/band-walk.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/290/walking-abduction/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "dumbbell-rdl",
+          "name": "哑铃罗马尼亚硬拉",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "髋向后推，感觉大腿后侧拉紧，再收臀站起。",
+          "steps": [
+            "双脚与髋同宽，膝微屈，双手持哑铃放在腿前。",
+            "背部保持平直，向后推髋，哑铃贴腿下移。",
+            "大腿后侧有拉伸感时，双脚蹬地，伸髋站起。"
+          ],
+          "avoid": "哑铃不必碰地，别弓背下探或在顶端后仰。",
+          "character": "小八",
+          "image": "/moves/dumbbell-rdl.webp",
+          "poster": "/posters/dumbbell-rdl.webp",
+          "source": "https://www.acefitness.org/continuing-education/prosource/january-2016/5767/ace-technique-series-romanian-deadlift/"
+        },
+        {
+          "id": "db-bridge",
+          "name": "哑铃臀桥",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "脚跟和前脚掌一起压地，收紧臀部抬髋。",
+          "steps": [
+            "仰卧屈膝，哑铃横放在髋褶，双手扶稳。",
+            "呼气抬髋，到肩、髋和膝基本成线。",
+            "顶部稍停，保持哑铃平稳，慢慢落髋。"
+          ],
+          "avoid": "哑铃别压腹部，避免肋骨上翻、腰部拱起。",
+          "character": "乌萨奇",
+          "image": "/moves/db-bridge.webp",
+          "poster": "/posters/db-bridge.webp",
+          "source": "https://www.puregym.com/exercises/glutes/glute-bridge/dumbbell-glute-bridges/"
+        },
+        {
+          "id": "db-one-deadlift",
+          "name": "哑铃单腿硬拉",
+          "muscle": "臀大肌、腘绳肌、臀中肌",
+          "gear": "单只哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "站立腿臀部向后移，再压地伸髋拉回。",
+          "steps": [
+            "左脚站稳微屈膝，右手持铃垂于身前。",
+            "左髋后移俯身，右腿向后伸，铃靠左腿。",
+            "双髋朝地，收臀站起，做完换侧。"
+          ],
+          "avoid": "保持骨盆平稳，后脚尖别向外转。",
+          "character": "小八",
+          "image": "/moves/db-one-deadlift.webp",
+          "poster": "/posters/db-one-deadlift.webp",
+          "source": "https://www.strengthlog.com/single-leg-romanian-deadlift/"
+        },
+        {
+          "id": "db-sumo",
+          "name": "哑铃相扑深蹲",
+          "muscle": "臀大肌、内收肌群、股四头肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "宽站距下，双腿推地，臀部和大腿内侧发力。",
+          "steps": [
+            "双脚宽站，脚尖略外展，铃垂在腿间。",
+            "膝朝脚尖，髋向下坐，哑铃竖直下降。",
+            "脚掌踩稳，伸膝伸髋，回到站立位。"
+          ],
+          "avoid": "别为了蹲得更低而让脚掌内侧离地。",
+          "character": "吉伊卡哇",
+          "image": "/moves/db-sumo.webp",
+          "poster": "/posters/db-sumo.webp",
+          "source": "https://weighttraining.guide/exercises/dumbbell-sumo-squat/"
+        },
+        {
+          "id": "db-reverse",
+          "name": "哑铃后撤弓步",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "前脚全掌承重，前腿臀部用力拉回身体。",
+          "steps": [
+            "双手持铃，站稳后向后撤出一脚。",
+            "后脚跟抬起，屈膝下沉，躯干稍前倾。",
+            "前脚向下蹬地，后脚收回，再换边。"
+          ],
+          "avoid": "后撤时留出左右间距，别让前膝内扣。",
+          "character": "小八",
+          "image": "/moves/db-reverse.webp",
+          "poster": "/posters/db-reverse.webp",
+          "source": "https://www.strengthlog.com/reverse-dumbbell-lunge/"
+        },
+        {
+          "id": "db-curtsy",
+          "name": "哑铃交叉后弓步",
+          "muscle": "臀大肌、臀中肌、股四头肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "前腿臀部稳住骨盆，推地回到站姿。",
+          "steps": [
+            "双手持轻铃，一脚向另一脚斜后方退。",
+            "前膝对准脚尖，两膝缓慢弯曲下沉。",
+            "前脚压地站起，收回后脚，再换腿。"
+          ],
+          "avoid": "交叉幅度宜小，膝或髋感到扭转就停止。",
+          "character": "乌萨奇",
+          "image": "/moves/db-curtsy.webp",
+          "poster": "/posters/db-curtsy.webp",
+          "source": "https://www.strengthlog.com/curtsy-lunge/"
+        },
+        {
+          "id": "db-deadlift",
+          "name": "双哑铃硬拉",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "双脚均匀推地，髋膝一起伸直，哑铃贴近腿侧。",
+          "steps": [
+            "双脚与髋同宽，双手在身体两侧握铃。",
+            "臀向后下方坐，膝盖同步弯曲，背部平直。",
+            "降到能控制的位置，再蹬地站起。"
+          ],
+          "avoid": "背部开始弯曲就减小幅度，不必追求触地。",
+          "character": "小八",
+          "image": "/moves/db-deadlift.webp",
+          "poster": "/posters/db-deadlift.webp",
+          "source": "https://www.muscleandstrength.com/node/3923"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "glute-bridge",
+          "name": "臀桥",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "脚跟压地，收紧臀部，带动骨盆向上抬。",
+          "steps": [
+            "仰卧屈膝，双脚与髋同宽，脚掌踩实。",
+            "轻收小腹，呼气抬髋，直到肩、髋、膝成直线。",
+            "顶端稍停，吸气慢慢放下臀部。"
+          ],
+          "avoid": "抬到肩、髋、膝成直线即可，别再拱腰往上顶。",
+          "character": "吉伊卡哇",
+          "image": "/moves/glute-bridge.webp",
+          "poster": "/posters/glute-bridge.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/49/glute-bridge/"
+        },
+        {
+          "id": "single-bridge",
+          "name": "单腿臀桥",
+          "muscle": "臀大肌、腘绳肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "踩地一侧的臀部发力，保持左右髋等高。",
+          "steps": [
+            "仰卧屈膝，伸直一腿并抬离地面。",
+            "另一脚踩实抬臀，让肩、髋、膝成线。",
+            "顶端停一拍，慢慢放下，做完换侧。"
+          ],
+          "avoid": "别靠悬空腿上甩借力，也别让骨盆倾斜。",
+          "character": "吉伊卡哇",
+          "image": "/moves/single-bridge.webp",
+          "poster": "/posters/single-bridge.webp",
+          "source": "https://www.puregym.com/exercises/glutes/glute-bridge/single-leg-glute-bridges/"
+        },
+        {
+          "id": "donkey",
+          "name": "跪姿后踢腿",
+          "muscle": "臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "臀部收紧，膝盖维持弯曲，脚掌向上送。",
+          "steps": [
+            "手在肩下，膝在髋下，四点支撑。",
+            "一侧膝盖弯成直角，大腿向后上方抬。",
+            "到躯干附近高度就停，慢慢放下换腿。"
+          ],
+          "avoid": "腰部别往下塌，保持左右髋朝向地面。",
+          "character": "吉伊卡哇",
+          "image": "/moves/donkey.webp",
+          "poster": "/posters/donkey.webp",
+          "source": "https://www.puregym.com/exercises/glutes/glute-kickbacks/donkey-kicks/"
+        },
+        {
+          "id": "hydrant",
+          "name": "跪姿侧抬腿",
+          "muscle": "臀中肌、臀小肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "臀外侧带动大腿向旁打开，躯干不动。",
+          "steps": [
+            "双手和双膝撑地，腹部轻轻收紧。",
+            "一侧腿保持屈膝，将膝盖向外侧抬起。",
+            "到骨盆仍稳定的位置停顿，收回换边。"
+          ],
+          "avoid": "别把重心全倒向支撑侧，也别扭腰抬腿。",
+          "character": "乌萨奇",
+          "image": "/moves/hydrant.webp",
+          "poster": "/posters/hydrant.webp",
+          "source": "https://www.healthline.com/health/exercise-fitness/fire-hydrant-exercise"
+        },
+        {
+          "id": "clamshell",
+          "name": "侧卧蚌式开合",
+          "muscle": "臀中肌、髋外旋肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "两脚相贴，用上侧臀部把膝盖向外打开。",
+          "steps": [
+            "侧卧，髋膝微屈，双腿叠放，脚跟并拢。",
+            "保持脚跟相贴，上侧膝慢慢抬起。",
+            "上侧髋不向后翻，缓缓合膝后换边。"
+          ],
+          "avoid": "膝盖开多大取决于骨盆能否保持竖直。",
+          "character": "小八",
+          "image": "/moves/clamshell.webp",
+          "poster": "/posters/clamshell.webp",
+          "source": "https://www.southtees.nhs.uk/resources/the-clam/"
+        },
+        {
+          "id": "side-abduction",
+          "name": "侧卧抬上腿",
+          "muscle": "臀中肌、臀小肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "上腿脚跟向远处伸，臀外侧带动腿上抬。",
+          "steps": [
+            "侧卧，双髋叠齐，上侧腿与躯干成线。",
+            "膝盖伸直，脚尖朝前，小幅抬起上腿。",
+            "稳住片刻，慢慢放下，换一侧做。"
+          ],
+          "avoid": "不要把腿抬到腰侧挤紧或脚尖翻向上。",
+          "character": "小八",
+          "image": "/moves/side-abduction.webp",
+          "poster": "/posters/side-abduction.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/38/side-lying-hip-abduction/"
+        },
+        {
+          "id": "frog-pump",
+          "name": "蛙式臀桥",
+          "muscle": "臀大肌、髋外旋肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "脚外缘轻压地面，夹紧臀部把髋抬起。",
+          "steps": [
+            "仰卧，脚掌相对，膝盖自然向两侧打开。",
+            "收紧腹部，保持双脚相贴，抬高臀部。",
+            "顶部收臀短停，缓缓把骨盆放回地面。"
+          ],
+          "avoid": "别用手压膝盖，髋不舒服就减小外展角度。",
+          "character": "乌萨奇",
+          "image": "/moves/frog-pump.webp",
+          "poster": "/posters/frog-pump.webp",
+          "source": "https://bretcontreras.com/frog-pumps-a-highly-effective-bodyweight-glute-activation-drill/"
+        },
+        {
+          "id": "skater-squat",
+          "name": "滑冰式单腿蹲",
+          "muscle": "臀大肌、臀中肌、股四头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 4 次",
+          "seconds": 50,
+          "cue": "站立腿的臀部先向后坐，再蹬地伸髋。",
+          "steps": [
+            "单脚站立，另一膝弯曲，双臂前伸。",
+            "支撑腿屈膝，悬空腿的膝盖向后下方沉。",
+            "在后膝碰地前站起，做完换腿。"
+          ],
+          "avoid": "保持前膝对准脚尖，别让后膝砸向地面。",
+          "character": "吉伊卡哇",
+          "image": "/moves/skater-squat.webp",
+          "poster": "/posters/skater-squat.webp",
+          "source": "https://kernwerk.com/en/exercises/carry-squat/skater-squat"
+        },
+        {
+          "id": "backward-lunge",
+          "name": "后撤弓步蹲",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "重心留在前脚，臀部发力伸髋回正。",
+          "steps": [
+            "站稳，单脚向后撤一步，脚跟抬起。",
+            "屈膝下沉，前脚全脚掌着地。",
+            "前脚向下推地，后脚收回，换边。"
+          ],
+          "avoid": "后膝别砸地，保持骨盆正对前方。",
+          "character": "小八",
+          "image": "/moves/backward-lunge.webp",
+          "poster": "/posters/backward-lunge.webp",
+          "source": "https://www.strengthlog.com/reverse-body-weight-lunges/"
+        }
+      ]
+    },
+    "腿部": {
+      "有器械": [
+        {
+          "id": "smith-squat",
+          "name": "史密斯深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "史密斯机",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "脚掌踩实，臀腿一起发力，将杠铃向上推起。",
+          "steps": [
+            "调好安全挡，杠杆放在上背，站稳后解锁。",
+            "收紧腹部，屈髋屈膝，蹲到能稳住的位置。",
+            "呼气蹬地站起，最后一次站稳后挂好杠杆。"
+          ],
+          "avoid": "杠杆别压在颈椎上，先用空杆熟悉解锁和回挂。",
+          "character": "乌萨奇",
+          "image": "/moves/smith-squat.webp",
+          "poster": "/posters/smith-squat.webp",
+          "source": "https://www.muscleandstrength.com/exercises/smith-machine-squat.html"
+        },
+        {
+          "id": "barbell-squat",
+          "name": "杠铃背蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "杠铃、深蹲架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "用全脚掌蹬地，让肩和髋一起升高。",
+          "steps": [
+            "设好保护杆，上背承杠，站起出架。",
+            "站稳收腹，屈髋屈膝蹲到可控深度。",
+            "膝盖对准脚尖，蹬起站直，做完回架。"
+          ],
+          "avoid": "别让杠铃压在颈椎上，初练先用空杆。",
+          "character": "乌萨奇",
+          "image": "/moves/barbell-squat.webp",
+          "poster": "/posters/barbell-squat.webp",
+          "source": "https://www.strengthlog.com/squat/"
+        },
+        {
+          "id": "front-squat",
+          "name": "杠铃前蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "杠铃、深蹲架",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 30,
+          "cue": "双肘抬起，躯干立稳，大腿前侧推地。",
+          "steps": [
+            "设好保护杆，用两肩前侧托杠出架。",
+            "手指扶杠，肘尖朝前，屈膝下蹲。",
+            "脚跟不抬，伸膝伸髋站稳，再回架。"
+          ],
+          "avoid": "重量应落在肩上，别用手腕托住整根杠。",
+          "character": "吉伊卡哇",
+          "image": "/moves/front-squat.webp",
+          "poster": "/posters/front-squat.webp",
+          "source": "https://www.strengthlog.com/front-squat/"
+        },
+        {
+          "id": "hack-squat",
+          "name": "哈克深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "哈克深蹲机",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "脚掌均匀压住踏板，大腿发力推起滑架。",
+          "steps": [
+            "背贴靠垫，双肩顶稳肩垫再解锁。",
+            "屈膝下滑，膝盖沿脚尖方向移动。",
+            "蹬板回到腿近伸直，结束时锁好。"
+          ],
+          "avoid": "髋部若开始离开靠垫，就减小下蹲幅度。",
+          "character": "小八",
+          "image": "/moves/hack-squat.webp",
+          "poster": "/posters/hack-squat.webp",
+          "source": "https://www.strengthlog.com/hack-squat-machine/"
+        },
+        {
+          "id": "leg-press",
+          "name": "斜板腿举",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "斜板腿举机",
+          "level": "进阶",
+          "dose": "8 次",
+          "seconds": 40,
+          "cue": "双腿一起推开踏板，保持骨盆贴稳靠背。",
+          "steps": [
+            "调好限位，双脚踩稳，顶起踏板解锁。",
+            "缓缓屈膝，让踏板接近身体。",
+            "蹬至双膝接近伸直，做完挂好安全钩。"
+          ],
+          "avoid": "别用手推膝盖，也别在顶端猛地锁膝。",
+          "character": "小八",
+          "image": "/moves/leg-press.webp",
+          "poster": "/posters/leg-press.webp",
+          "source": "https://www.strengthlog.com/leg-press/"
+        },
+        {
+          "id": "leg-extension",
+          "name": "坐姿腿屈伸",
+          "muscle": "股四头肌",
+          "gear": "腿屈伸机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "大腿前侧收紧，带动小腿向前上方抬。",
+          "steps": [
+            "膝盖对准转轴，滚垫压在脚踝上方。",
+            "后背贴稳，伸膝抬起滚垫，稍停。",
+            "慢慢弯膝放回，直到小腿接近竖直。"
+          ],
+          "avoid": "别用惯性甩腿，臀部始终贴住坐垫。",
+          "character": "乌萨奇",
+          "image": "/moves/leg-extension.webp",
+          "poster": "/posters/leg-extension.webp",
+          "source": "https://www.strengthlog.com/leg-extension/"
+        },
+        {
+          "id": "leg-curl",
+          "name": "俯卧腿弯举",
+          "muscle": "腘绳肌",
+          "gear": "俯卧腿弯举机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "用大腿后侧把脚跟拉向臀部。",
+          "steps": [
+            "俯卧，膝对准转轴，滚垫贴脚踝上方。",
+            "髋部贴垫，屈膝将滚垫向上卷。",
+            "顶端稍停，再缓慢伸膝还原。"
+          ],
+          "avoid": "避免抬髋挺腰来增加弯举高度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/leg-curl.webp",
+          "poster": "/posters/leg-curl.webp",
+          "source": "https://www.muscleandstrength.com/exercises/leg-curl.html"
+        },
+        {
+          "id": "hip-adduction",
+          "name": "坐姿髋内收",
+          "muscle": "大腿内收肌群",
+          "gear": "髋内收机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "大腿内侧主动夹拢两块腿垫。",
+          "steps": [
+            "调好舒适的张角，大腿内侧贴垫。",
+            "坐直扶稳，双腿向中间合拢。",
+            "停一下，再慢慢打开到起始位置。"
+          ],
+          "avoid": "别借配重猛拉双腿向外分开。",
+          "character": "小八",
+          "image": "/moves/hip-adduction.webp",
+          "poster": "/posters/hip-adduction.webp",
+          "source": "https://www.puregym.com/exercises/legs/inner-outer-thigh/seated-hip-adduction/"
+        },
+        {
+          "id": "calf-seated",
+          "name": "坐姿提踵",
+          "muscle": "比目鱼肌",
+          "gear": "坐姿提踵机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "前脚掌压踏板，让小腿后侧下段收紧。",
+          "steps": [
+            "前脚掌踩踏板，大腿近膝处抵住压垫。",
+            "提起脚跟解锁，再缓慢下放脚跟。",
+            "脚跟抬至高处稍停，做完锁好挡杆。"
+          ],
+          "avoid": "脚踝上下移动，不要向内或向外翻。",
+          "character": "乌萨奇",
+          "image": "/moves/calf-seated.webp",
+          "poster": "/posters/calf-seated.webp",
+          "source": "https://www.muscleandstrength.com/exercises/seated-calf-raise.html"
+        },
+        {
+          "id": "step-up",
+          "name": "负重登台阶",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "稳固踏箱、一对哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "台上那条腿主动蹬直，带动身体上移。",
+          "steps": [
+            "双手持铃垂于身侧，一脚踩实矮箱。",
+            "身体微前倾，踩箱脚发力登上箱顶。",
+            "另一脚先缓慢落地，做完换侧。"
+          ],
+          "avoid": "后脚别用力蹬地跳上去，踏箱须防滑。",
+          "character": "吉伊卡哇",
+          "image": "/moves/step-up.webp",
+          "poster": "/posters/step-up.webp",
+          "source": "https://www.strengthlog.com/step-up/"
+        },
+        {
+          "id": "bulgarian-squat",
+          "name": "保加利亚分腿蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "稳固矮凳",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "重心留在前脚，靠前腿臀肌和大腿蹬起。",
+          "steps": [
+            "背向矮凳站立，一只脚的脚背搭凳。",
+            "前脚踩稳，弯曲双膝让后膝靠近地面。",
+            "前脚蹬地回到站姿，换腿重复。"
+          ],
+          "avoid": "两脚横向留点距离，防止左右摇晃。",
+          "character": "乌萨奇",
+          "image": "/moves/bulgarian-squat.webp",
+          "poster": "/posters/bulgarian-squat.webp",
+          "source": "https://www.strengthlog.com/bulgarian-split-squat/"
+        },
+        {
+          "id": "chair-squat",
+          "name": "椅子坐站",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "稳固座椅",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 35,
+          "cue": "上身从髋部微倾，双脚蹬地离开椅面。",
+          "steps": [
+            "稳固椅靠墙，坐在椅面前半部。",
+            "双脚踩地，身体稍前倾，缓慢站起。",
+            "臀部向后找椅面，控制坐下。"
+          ],
+          "avoid": "别靠惯性后倒，必要时用手扶稳。",
+          "character": "吉伊卡哇",
+          "image": "/moves/chair-squat.webp",
+          "poster": "/posters/chair-squat.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+        },
+        {
+          "id": "jump-box",
+          "name": "跳箱",
+          "muscle": "臀大肌、股四头肌",
+          "gear": "跳箱",
+          "level": "进阶",
+          "dose": "4 次",
+          "seconds": 30,
+          "cue": "屈髋蓄力，摆臂蹬地，双脚轻落在箱面。",
+          "steps": [
+            "选低而稳、防滑的跳箱，双脚分开站稳。",
+            "小幅下蹲，向前上方跳，双脚落在箱上。",
+            "屈膝缓冲，站稳后逐脚走下。"
+          ],
+          "avoid": "全脚掌落稳再站直，不从箱上直接跳下。",
+          "character": "小八",
+          "image": "/moves/jump-box.webp",
+          "poster": "/posters/jump-box.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/115/box-jumps/"
+        },
+        {
+          "id": "bodyweight-step-up",
+          "name": "徒手登阶",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "低台阶",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 45,
+          "cue": "台阶上的脚压实，臀腿发力把身体带上去。",
+          "steps": [
+            "面向稳固低台阶，先放上一只脚。",
+            "伸直支撑腿，另一脚跟上台阶。",
+            "后上台阶的脚先下，缓慢落地，换侧。"
+          ],
+          "avoid": "站立膝避免内扣，后脚少借力。",
+          "character": "乌萨奇",
+          "image": "/moves/bodyweight-step-up.webp",
+          "poster": "/posters/bodyweight-step-up.webp",
+          "source": "https://www.strengthlog.com/step-up/"
+        },
+        {
+          "id": "seated-leg-curl",
+          "name": "坐姿腿弯举",
+          "muscle": "腘绳肌",
+          "gear": "坐姿腿弯举机",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 35,
+          "cue": "大腿贴稳坐垫，靠大腿后侧把滚垫勾向后。",
+          "steps": [
+            "膝对准转轴，调节压腿垫和小腿后垫。",
+            "扶稳手柄，双膝弯曲，脚跟向下后方勾。",
+            "停一拍，缓慢伸膝回到起始处。"
+          ],
+          "avoid": "不要抬臀借力，也别松腿让配重砸下。",
+          "character": "吉伊卡哇",
+          "image": "/moves/seated-leg-curl.webp",
+          "poster": "/posters/seated-leg-curl.webp",
+          "source": "https://www.strengthlog.com/seated-leg-curl/"
+        },
+        {
+          "id": "ball-leg-curl",
+          "name": "健身球腿弯举",
+          "muscle": "腘绳肌、臀大肌",
+          "gear": "健身球",
+          "level": "进阶",
+          "dose": "6 次",
+          "seconds": 35,
+          "cue": "脚跟压球，收紧大腿后侧，把球滚向臀部。",
+          "steps": [
+            "仰卧，脚跟放在球上，双臂撑地。",
+            "抬髋稳住身体，屈膝将球拉近。",
+            "保持骨盆平稳，慢慢伸腿将球推远。"
+          ],
+          "avoid": "球容易滚动，先练稳双脚支撑再屈膝。",
+          "character": "乌萨奇",
+          "image": "/moves/ball-leg-curl.webp",
+          "poster": "/posters/ball-leg-curl.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/59/stability-ball-hamstring-curl/"
+        }
+      ],
+      "仅有哑铃": [
+        {
+          "id": "goblet-squat",
+          "name": "哑铃高脚杯深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "单只哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "哑铃贴近胸口，脚掌蹬地，臀腿配合站起。",
+          "steps": [
+            "双脚约与肩同宽，双手将哑铃竖抱在胸前。",
+            "髋向后下方坐，膝盖朝向脚尖。",
+            "脚跟保持着地，呼气伸髋伸膝，回到站姿。"
+          ],
+          "avoid": "双肘靠近身体，别让哑铃把上身坠向前方。",
+          "character": "小八",
+          "image": "/moves/goblet-squat.webp",
+          "poster": "/posters/goblet-squat.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/"
+        },
+        {
+          "id": "db-lunge",
+          "name": "哑铃前弓步",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "前腿先缓冲，再蹬地把身体送回起点。",
+          "steps": [
+            "手持哑铃垂于两侧，向前迈一步。",
+            "前脚站稳，屈膝让后膝缓缓下沉。",
+            "前脚掌和脚跟一起压地，退回换腿。"
+          ],
+          "avoid": "前膝顺着脚尖移动，别向内倒。",
+          "character": "吉伊卡哇",
+          "image": "/moves/db-lunge.webp",
+          "poster": "/posters/db-lunge.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-lunge.html"
+        },
+        {
+          "id": "db-side-lunge",
+          "name": "哑铃侧弓步",
+          "muscle": "股四头肌、内收肌群",
+          "gear": "单只哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "侧跨腿的臀部向后坐，蹬地回到中间。",
+          "steps": [
+            "双手在胸前抱铃，一脚向侧面跨出。",
+            "跨出腿屈膝，另一腿伸直，双脚踩实。",
+            "跨出脚用力推开地面，收腿换边。"
+          ],
+          "avoid": "保持胸口向前，别转身或掀起脚跟。",
+          "character": "小八",
+          "image": "/moves/db-side-lunge.webp",
+          "poster": "/posters/db-side-lunge.webp",
+          "source": "https://exercises.virtuagym.com/exercise/dumbbells-goblet-lateral-lunge-alternating/"
+        },
+        {
+          "id": "db-squat",
+          "name": "双哑铃深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "8 次",
+          "seconds": 30,
+          "cue": "双脚均匀蹬地，让哑铃沿腿外侧升降。",
+          "steps": [
+            "双手各持一铃，双脚约与肩同宽。",
+            "收腹，屈髋屈膝，双臂垂在腿两侧。",
+            "呼气，膝髋一起伸展回到站姿。"
+          ],
+          "avoid": "别为了让哑铃碰地而含胸弓背。",
+          "character": "小八",
+          "image": "/moves/db-squat.webp",
+          "poster": "/posters/db-squat.webp",
+          "source": "https://www.strengthlog.com/dumbbell-squat/"
+        },
+        {
+          "id": "db-calf-raise",
+          "name": "哑铃站姿提踵",
+          "muscle": "腓肠肌、比目鱼肌",
+          "gear": "一对哑铃",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 40,
+          "cue": "前脚掌均匀压地，往上抬起两侧脚跟。",
+          "steps": [
+            "双手持铃自然下垂，双脚与髋同宽。",
+            "保持躯干直立，脚跟缓缓抬高。",
+            "顶端停一拍，再控制脚跟落地。"
+          ],
+          "avoid": "别弹跳借力，也别让重心滚向小趾。",
+          "character": "吉伊卡哇",
+          "image": "/moves/db-calf-raise.webp",
+          "poster": "/posters/db-calf-raise.webp",
+          "source": "https://www.muscleandfitness.com/exercise/workouts/leg-exercises/standing-dumbbell-calf-raise/"
+        },
+        {
+          "id": "db-split-squat",
+          "name": "哑铃分腿蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "一对哑铃",
+          "level": "进阶",
+          "dose": "每侧 6 次",
+          "seconds": 60,
+          "cue": "前腿承担主要重量，向下推地起身。",
+          "steps": [
+            "双手持铃，前后分腿，后脚跟抬起。",
+            "双脚位置不变，垂直下沉至后膝近地。",
+            "伸展双腿站起，同侧做完再换脚。"
+          ],
+          "avoid": "前后脚别站成一条线，保持左右间距。",
+          "character": "乌萨奇",
+          "image": "/moves/db-split-squat.webp",
+          "poster": "/posters/db-split-squat.webp",
+          "source": "https://www.muscleandstrength.com/exercises/dumbbell-split-squat"
+        }
+      ],
+      "无器械": [
+        {
+          "id": "squat",
+          "name": "徒手深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "全脚掌压地，大腿前侧和臀部一起发力站起。",
+          "steps": [
+            "双脚约与肩同宽，脚尖略朝外。",
+            "像坐椅子一样向后下方蹲，双膝跟随脚尖。",
+            "保持脚掌贴地，呼气蹬地，伸直髋膝。"
+          ],
+          "avoid": "如果脚跟抬起或腰背开始弯曲，就蹲浅一点。",
+          "character": "乌萨奇",
+          "image": "/moves/squat.webp",
+          "poster": "/posters/squat.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+        },
+        {
+          "id": "wall-sit",
+          "name": "靠墙静蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手、墙面",
+          "level": "入门",
+          "dose": "20 秒",
+          "seconds": 20,
+          "cue": "脚掌踩稳，用大腿前侧维持下蹲高度。",
+          "steps": [
+            "上背和臀靠墙，双脚向前移一小步。",
+            "沿墙下滑到舒适角度，膝盖对准脚尖。",
+            "自然呼吸保持，结束时蹬地沿墙站起。"
+          ],
+          "avoid": "别用手撑膝盖，双膝不适时提高蹲姿。",
+          "character": "乌萨奇",
+          "image": "/moves/wall-sit.webp",
+          "poster": "/posters/wall-sit.webp",
+          "source": "https://www.uhliverpool.nhs.uk/patients-and-visitors/patient-leaflets/patellofemoral-pain"
+        },
+        {
+          "id": "pistol",
+          "name": "手枪深蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 3 次",
+          "seconds": 40,
+          "cue": "支撑脚踩稳，伸膝伸髋把身体推起来。",
+          "steps": [
+            "单腿站稳，另一腿前伸，双臂向前。",
+            "缓慢屈膝下蹲，前伸腿保持悬空。",
+            "到能平衡的深度就蹬起，再换腿。"
+          ],
+          "avoid": "如果支撑脚跟翘起，先缩短下蹲幅度。",
+          "character": "吉伊卡哇",
+          "image": "/moves/pistol.webp",
+          "poster": "/posters/pistol.webp",
+          "source": "https://www.strengthlog.com/pistol-squat/"
+        },
+        {
+          "id": "jump-squat",
+          "name": "深蹲跳",
+          "muscle": "股四头肌、臀大肌、小腿",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 30,
+          "cue": "臀腿快速蹬伸，脚踝接力向上起跳。",
+          "steps": [
+            "双脚与肩同宽，屈髋屈膝做半蹲。",
+            "双臂配合摆动，垂直跳离地面。",
+            "前脚掌先着地，屈髋屈膝缓冲后站稳。"
+          ],
+          "avoid": "跳低一点也可以，别直着双膝落地。",
+          "character": "小八",
+          "image": "/moves/jump-squat.webp",
+          "poster": "/posters/jump-squat.webp",
+          "source": "https://www.strengthlog.com/jump-squat/"
+        },
+        {
+          "id": "cos-squat",
+          "name": "哥萨克深蹲",
+          "muscle": "内收肌群、股四头肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 5 次",
+          "seconds": 50,
+          "cue": "弯曲侧蹬地起身，另一侧大腿内侧伸展。",
+          "steps": [
+            "双脚宽站，手臂前伸以保持平衡。",
+            "髋向一侧下沉，伸直腿的脚尖可上翘。",
+            "屈膝侧全脚掌压地，推回中间换侧。"
+          ],
+          "avoid": "不要硬压到底，弯曲腿的脚跟须踩实。",
+          "character": "乌萨奇",
+          "image": "/moves/cos-squat.webp",
+          "poster": "/posters/cos-squat.webp",
+          "source": "https://www.strengthlog.com/cossack-squat/"
+        },
+        {
+          "id": "side-adduction",
+          "name": "侧卧抬下腿",
+          "muscle": "大腿内收肌群",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "用下侧大腿内侧发力，把直腿向上抬。",
+          "steps": [
+            "侧卧，下腿伸直，上腿屈膝踩在身前。",
+            "保持骨盆竖直，下腿小幅离地。",
+            "停顿后慢放，做完翻身换侧。"
+          ],
+          "avoid": "别转动躯干或把脚尖转向天花板。",
+          "character": "吉伊卡哇",
+          "image": "/moves/side-adduction.webp",
+          "poster": "/posters/side-adduction.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/39/side-lying-hip-adduction/"
+        },
+        {
+          "id": "ham-walk",
+          "name": "臀桥走步",
+          "muscle": "腘绳肌、臀大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "5 次",
+          "seconds": 40,
+          "cue": "脚跟向下压，用大腿后侧控制来回走步。",
+          "steps": [
+            "仰卧屈膝，抬髋到肩、髋和膝成线。",
+            "脚跟交替向前挪小步，膝盖留点弯度。",
+            "再用小步走回起点，缓慢放下臀部。"
+          ],
+          "avoid": "骨盆下坠前就往回走，别硬把腿伸直。",
+          "character": "小八",
+          "image": "/moves/ham-walk.webp",
+          "poster": "/posters/ham-walk.webp",
+          "source": "https://us.physitrack.com/home-exercise-video/hamstring-walkout"
+        },
+        {
+          "id": "single-calf",
+          "name": "单腿提踵",
+          "muscle": "腓肠肌、比目鱼肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 8 次",
+          "seconds": 60,
+          "cue": "用支撑脚前脚掌压地，单侧小腿抬起脚跟。",
+          "steps": [
+            "一脚离地，另一脚站稳，可指尖扶墙。",
+            "保持膝盖近伸直，慢慢抬起脚跟。",
+            "在最高处停一下，再慢放，换脚做。"
+          ],
+          "avoid": "脚跟要竖直升降，避免脚踝向外歪。",
+          "character": "乌萨奇",
+          "image": "/moves/single-calf.webp",
+          "poster": "/posters/single-calf.webp",
+          "source": "https://www.cuh.nhs.uk/patient-information/knee-exercises/"
+        },
+        {
+          "id": "forward-lunge",
+          "name": "前弓步蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "前脚踩实，伸直前腿把身体推回原位。",
+          "steps": [
+            "站直，单脚向前迈出一步。",
+            "前脚全掌踩稳，屈膝让后膝下沉。",
+            "前脚蹬地回到站姿，换腿练习。"
+          ],
+          "avoid": "双脚保留横向间距，前膝顺着脚尖。",
+          "character": "乌萨奇",
+          "image": "/moves/forward-lunge.webp",
+          "poster": "/posters/forward-lunge.webp",
+          "source": "https://www.acefitness.org/resources/pros/expert-articles/5818/5-lunge-variations-you-need-to-try/"
+        },
+        {
+          "id": "side-lunge",
+          "name": "侧弓步蹲",
+          "muscle": "内收肌群、股四头肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "迈出侧的臀部向后坐，再蹬地推回中间。",
+          "steps": [
+            "双脚平行站好，向一侧迈出较大一步。",
+            "迈出侧屈膝坐髋，另一腿自然伸直。",
+            "两脚掌保持着地，推回站姿再换边。"
+          ],
+          "avoid": "膝盖顺着脚尖，别为了蹲深而脚跟离地。",
+          "character": "吉伊卡哇",
+          "image": "/moves/side-lunge.webp",
+          "poster": "/posters/side-lunge.webp",
+          "source": "https://www.acefitness.org/resources/everyone/exercise-library/50/side-lunge/"
+        },
+        {
+          "id": "jump-lunge",
+          "name": "交替弓步跳",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手",
+          "level": "进阶",
+          "dose": "每侧 4 次",
+          "seconds": 25,
+          "cue": "两脚蹬地向上跳，换腿后屈髋屈膝缓冲。",
+          "steps": [
+            "双脚前后错开，屈膝形成弓步。",
+            "向上小跳，空中前后交换双脚。",
+            "前脚踩实，稳住后再跳下一次。"
+          ],
+          "avoid": "先能稳定完成弓步蹲，落地不稳就停止。",
+          "character": "小八",
+          "image": "/moves/jump-lunge.webp",
+          "poster": "/posters/jump-lunge.webp",
+          "source": "https://www.strengthlog.com/hip-exercises/"
+        },
+        {
+          "id": "sumo-squat",
+          "name": "徒手相扑深蹲",
+          "muscle": "内收肌群、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "10 次",
+          "seconds": 30,
+          "cue": "两脚向下踩，感受大腿内侧与臀部一起用力。",
+          "steps": [
+            "站距略宽于肩，脚尖适度外转。",
+            "屈髋屈膝下坐，膝与脚尖同向。",
+            "全脚掌压地，呼气站直。"
+          ],
+          "avoid": "按髋部舒适度选站距，不强行外撇。",
+          "character": "乌萨奇",
+          "image": "/moves/sumo-squat.webp",
+          "poster": "/posters/sumo-squat.webp",
+          "source": "https://www.verywellfit.com/how-to-do-sumo-squats-4847240"
+        },
+        {
+          "id": "standing-calf",
+          "name": "双脚站姿提踵",
+          "muscle": "腓肠肌、比目鱼肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "12 次",
+          "seconds": 35,
+          "cue": "前脚掌均匀压地，收缩小腿抬起脚跟。",
+          "steps": [
+            "双脚与髋同宽站立，需要时扶墙。",
+            "身体竖直，双脚跟一起缓慢抬起。",
+            "顶端暂停，再有控制地回落。"
+          ],
+          "avoid": "脚踝别向外翻，避免弹震借力。",
+          "character": "小八",
+          "image": "/moves/standing-calf.webp",
+          "poster": "/posters/standing-calf.webp",
+          "source": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+        },
+        {
+          "id": "split-squat",
+          "name": "原地分腿蹲",
+          "muscle": "股四头肌、臀大肌",
+          "gear": "徒手",
+          "level": "入门",
+          "dose": "每侧 6 次",
+          "seconds": 40,
+          "cue": "以前脚为主发力，屈伸双膝让身体上下移动。",
+          "steps": [
+            "双脚前后分开，后脚跟离地。",
+            "保持两脚位置，屈膝垂直下沉。",
+            "前脚踩实站起，做完一侧再换腿。"
+          ],
+          "avoid": "步距以稳定为准，别让后膝撞地。",
+          "character": "吉伊卡哇",
+          "image": "/moves/split-squat.webp",
+          "poster": "/posters/split-squat.webp",
+          "source": "https://www.acefitness.org/resources/everyone/blog/5032/try-this-fat-burning-leg-workout/"
+        }
+      ]
+    }
+  }
+}
