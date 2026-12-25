@@ -1,0 +1,49 @@
+.workout .toolbar{border-bottom:none}
+.workout .toolbar>span{color:var(--sub);font-size:15px;font-weight:500}
+.workout progress{height:4px;width:calc(100% - 44px);margin:auto;flex:none}
+.practice{display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;justify-content:safe space-evenly;text-align:center;gap:12px;padding:16px 20px}
+.practice>*{flex:none}
+.practice h2{font-size:clamp(24px,7.4vw,34px)}
+.show-video{flex-direction:column;color:var(--blue);font-size:15px;gap:0}
+.work-art{display:block;border-radius:25px;overflow:hidden}
+.work-art img{width:min(65vw,35dvh,295px);aspect-ratio:4/3}
+.watch{display:flex;gap:6px;min-height:40px;align-items:center;font-weight:500}
+.practice p{font-size:17px;line-height:1.55;text-wrap:balance;color:var(--ink);max-width:22em;margin-top:-9px}
+.target{display:flex;flex-direction:column;align-items:center;padding-bottom:8px}
+.target>span{font-size:16px;color:var(--sub)}
+.time,.reps{font-size:min(22vw,11.7dvh,94px);font-variant-numeric:tabular-nums;font-weight:630;line-height:1.16;letter-spacing:-.045em}
+.time time{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+.reps{display:flex;align-items:baseline;gap:10px}
+.reps span:first-child:not(:nth-last-child(2)),.reps span:last-child{font-size:.37em;letter-spacing:0}
+.controls{border:0;padding:4px 22px calc(22px + var(--bottom))}
+.controls p{text-align:center;font-size:15px;margin-bottom:14px}
+.controls .icon{width:60px;height:60px}
+.controls .primary{min-height:60px;font-size:18px}
+.digits{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:500;padding:22px 0}
+.digits input{width:80px;font-size:34px;font-weight:600;text-align:center;background:var(--fill);border-radius:16px;height:70px}
+.duration{overflow:auto}
+.duration .options{margin:0 18px 23px;grid-template-columns:repeat(4,1fr)}
+.duration p{font-size:14px;text-align:center;padding-bottom:12px}
+@media(max-height:700px){
+ .practice{gap:6px;padding:10px 18px}
+ .work-art img{width:min(55vw,29dvh)}
+ .practice p{font-size:15px;margin-top:0}
+ .practice h2{font-size:24px}
+ .target{padding:0}
+ .controls p{margin-bottom:8px}
+ .controls{padding:4px 16px calc(12px + var(--bottom))}
+ .controls .primary{min-height:52px}
+ .controls .icon{width:52px;height:52px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .workout{width:100%}
+ .practice{display:grid;grid-template-columns:40% auto;gap:4px 12px;justify-items:center;padding:6px 18px}
+ .show-video{grid-column:1;grid-row:1 / 4}
+ .work-art img{width:36dvh}
+ .practice h2{font-size:20px}
+ .practice p{font-size:14px}
+ .target>span{font-size:13px}
+ .controls{display:flex;align-items:center;justify-content:center;gap:16px}
+ .controls>div{width:45%}
+ .controls p{margin:0}
+}

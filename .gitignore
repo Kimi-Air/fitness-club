@@ -19,7 +19,7 @@ __pycache__/
 /视频教学/
 /飞鸟教学短片/
 /video/
-/art/manga/
-/art/sets/*.webp
+/art/
+/scripts/cards.mjs
 /image-prompts.json
 /data/*-plan.json
