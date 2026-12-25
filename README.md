@@ -1,6 +1,6 @@
 # 吉伊卡哇健身部
 
-[打开健身部](https://kimi-air.github.io/fitness-club/) · [动作清单](public/exercises.json) · [教学参考](SOURCES.md) · [交互设计](DESIGN.md)
+[打开健身部](https://kimi-air.github.io/fitness-club/) · [逐项复核](https://kimi-air.github.io/fitness-club/review.html) · [动作清单](public/exercises.json) · [教学参考](SOURCES.md) · [交互设计](DESIGN.md)
 
 面向手机的中文健身网页。包含 46 个有氧动作和 210 个无氧动作，可按训练部位、器械、难度和别名筛选。每个动作都有一张教学图、三步讲解和一支带普通话男声的 10 秒竖屏视频。
 
@@ -11,6 +11,12 @@
 - 收藏和当天的完成记录保存在当前浏览器。切换设备或网址后，记录不会自动同步。
 
 视频按需加载。网页版保留 1080 × 1920 分辨率、每秒 30 帧以及原始中文音轨。三维模型和器械接触经过简化，颜色用于提示发力位置，单侧动作有时只展示一侧。倒计时表示视频播放进度。请结合动作详情和教学参考练习。
+
+## 对照动作示范
+
+[逐项复核页](https://kimi-air.github.io/fitness-club/review.html#db-squat)可以搜索动作、筛选部位和器械。对照同一时间的画面后，点「播放中文示范」查看完整过程。页面也列出了身体支撑、手部接触、主要发力区域和四段口令。
+
+哑铃飞鸟、徒手深蹲和单臂地雷管推举使用已确认的 Blender 样片。其余 253 个动作沿用这版成年男性人体网格，按动作分别计算关节运动、器械位置和支撑点，用 WebGL 渲染。两个渲染器的光照、衣料和阴影会有差异。复核结合逐帧轨迹数据与关键画面，未由持证教练逐项鉴定。
 
 ## 本地开发
 
@@ -34,7 +40,7 @@ npm run dev
 
 `main` 保存应用源码和网页资源。GitHub Pages 从 `gh-pages` 分支的根目录提供静态站点。项目使用相对路径，可在项目子目录下访问。
 
-1. 运行 `npm run build:pages` 生成 `dist-pages`，始终使用网页视频副本。
+1. 运行 `npm run build:pages` 生成 `dist-pages`，始终使用网页视频副本。视频链接包含按文件内容生成的版本号，更新后可避开旧缓存。
 2. 运行 `node scripts/deploy-pages.mjs --check` 核对插图、教学图、视频和总体积。
 3. 把修改提交并推送到 `main` 后，运行 `npm run deploy` 构建并更新 `origin` 的 `gh-pages` 分支。发布脚本使用独立的 Git 暂存区，不会切换本地分支。
 

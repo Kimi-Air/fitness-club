@@ -1,6 +1,7 @@
 import { defineConfig, type Plugin } from 'vite'
 import { constants, copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { createHash } from 'node:crypto'
 import react from '@vitejs/plugin-react'
 
 const catalog = readFileSync('./public/exercises.json', 'utf8')
@@ -40,10 +41,24 @@ function demonstrations(pages: boolean, useMasters: boolean): Plugin {
 export default defineConfig(({ mode }) => {
   const pages = mode === 'pages'
   const useMasters = !pages && existsSync('视频教学/视频索引.json')
+  // Keep shared URLs stable for unchanged demonstrations while invalidating
+  // cached copies of the particular clips that were replaced on Pages.
+  const revisions: Record<string, string> = {}
+  if (pages) {
+    const groups = JSON.parse(catalog) as Record<string, Record<string, Record<string, { id:string }[]>>>
+    for (const parts of Object.values(groups)) {
+      for (const gear of Object.values(parts)) {
+        for (const { id } of Object.values(gear).flat()) {
+          if (!/^[a-z0-9-]+$/.test(id)) throw new Error('无效视频编号')
+          revisions[id] = createHash('sha256').update(readFileSync(join('web-videos', id + '.mp4'))).digest('hex').slice(0, 12)
+        }
+      }
+    }
+  }
   return {
     plugins: [react(), demonstrations(pages, useMasters)],
     base: './',
     build: { outDir: pages ? 'dist-pages' : 'dist' },
-    define: { __EXERCISES__: catalog, __USE_MASTERS__: JSON.stringify(useMasters) },
+    define: { __EXERCISES__: catalog, __USE_MASTERS__: JSON.stringify(useMasters), __VIDEO_REVISIONS__: JSON.stringify(revisions) },
   }
 })

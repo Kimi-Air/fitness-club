@@ -4,6 +4,7 @@ import { media, tint, type Actions, type Move } from './catalog'
 import { Modal, Picture, Favorite } from './ui'
 
 declare const __USE_MASTERS__: boolean
+declare const __VIDEO_REVISIONS__: Record<string, string>
 
 function Poster({move, close}:{move:Move;close:()=>void}) {
   const src=media(move.poster)
@@ -21,9 +22,10 @@ export function Demonstration({move, close}:{move:Move;close:()=>void}) {
   const [failed,setFailed]=useState(false)
   const offline=location.protocol==='file:'
   const filename=move.name+'-成年男性3D示范-中文讲解.mp4'
+  const revision=__VIDEO_REVISIONS__[move.id]
   const src=offline
     ? (__USE_MASTERS__ ? './视频教学/'+move.type+'/'+move.body+'/'+filename : './web-videos/'+move.id+'.mp4')
-    : './videos/'+move.id+'.mp4'
+    : './videos/'+move.id+'.mp4'+(revision?'?v='+revision:'')
   useLayoutEffect(()=>{
     const video=player.current!
     // Playback begins in the same user gesture that opened the dialog.

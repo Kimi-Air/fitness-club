@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
@@ -11,8 +12,17 @@ const catalog = JSON.parse(readFileSync(join(site, 'exercises.json'), 'utf8'))
 const ids = Object.values(catalog).flatMap(groups => Object.values(groups)
   .flatMap(gear => Object.values(gear).flat().map(move => move.id)))
 assert.equal(new Set(ids).size, 256)
-for (const path of ['.nojekyll', 'index.html', 'hero.webp', 'countryside.webp']) {
+for (const path of ['.nojekyll', 'index.html', 'review.html', 'hero.webp', 'countryside.webp']) {
   assert(statSync(join(site, path)).isFile())
+}
+// The review page and the main player must open the very same video revision.
+const review = readFileSync(join(site, 'review.html'), 'utf8')
+const bundle = readdirSync(join(site, 'assets')).filter(file => file.endsWith('.js'))
+  .map(file => readFileSync(join(site, 'assets', file), 'utf8')).join('\n')
+for (const id of ids) {
+  const revision = createHash('sha256').update(readFileSync(join(site, 'videos', id + '.mp4'))).digest('hex').slice(0, 12)
+  assert(review.includes(`"./videos/${id}.mp4?v=${revision}"`), `复核页视频版本不一致 ${id}`)
+  assert(bundle.includes(revision), `播放器视频版本不一致 ${id}`)
 }
 for (const [folder, extension] of [['videos', 'mp4'], ['moves', 'webp'], ['posters', 'webp']]) {
   assert.deepEqual(readdirSync(join(site, folder)).sort(), ids.map(id => id + '.' + extension).sort())
