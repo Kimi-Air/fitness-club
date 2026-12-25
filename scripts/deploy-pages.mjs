@@ -52,7 +52,10 @@ try {
   if (previous && git('rev-parse', previous + '^{tree}') === tree) {
     console.log('远程页面已是当前版本')
   } else {
-    const commit = git('commit-tree', tree, '-p', previous || parent, '-m', '发布健身部网页 ' + parent.slice(0,8))
+    // Link this build to the source revision too. Git can then reuse the MP4
+    // blobs already pushed to main even though the site uses a different path.
+    const parents = previous && previous !== parent ? ['-p', previous, '-p', parent] : ['-p', parent]
+    const commit = git('commit-tree', tree, ...parents, '-m', '发布健身部网页 ' + parent.slice(0,8))
     git('push', 'origin', commit + ':refs/heads/gh-pages')
     console.log('已发布', commit)
   }
