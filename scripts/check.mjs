@@ -14,7 +14,6 @@ for(const key of ['id','name']){
   assert.ok(values.every(Boolean),'Empty exercise '+key)
   assert.equal(new Set(values).size,moves.length,'Duplicate exercise '+key)
 }
-const mediaPaths=['/hero.webp','/countryside.webp']
 const samples=new Map()
 for (const m of moves) {
   const source=new URL(m.source)
@@ -23,7 +22,6 @@ for (const m of moves) {
   assert.ok(m.cue&&m.muscle&&m.avoid&&m.seconds>0,m.name)
   const poster='/posters/'+m.id+'.webp'
   assert.equal(m.image,'/moves/'+m.id+'.webp',m.name)
-  mediaPaths.push(m.image,poster)
   // Read headers one file at a time, without decoding a gallery of full-size images.
   const art=await sharp('public'+m.image).metadata()
   assert.ok(art.width>0&&art.height>0,m.name+' illustration')
@@ -57,6 +55,8 @@ async function check(engine){
     const visible=sel=>p.locator(sel).waitFor({state:'visible'})
     const snap=async name=>{
       await p.evaluate(async()=>{
+        // Let the browser choose the matching <picture> source after resizing.
+        await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))
         await document.fonts.ready
         await Promise.all([...document.images].filter(i=>{
           const r=i.getBoundingClientRect()
@@ -146,8 +146,12 @@ async function check(engine){
     await click('查看徒手深蹲')
     await snap('detail-390')
     await click('收藏徒手深蹲')
-    await click('查看教学图')
-    await snap('poster');await click('关闭教学图')
+    assert.equal(await p.locator('.poster,.details img[src*="/posters/"]').count(),0)
+    assert.equal(await p.locator('.lesson-note p').innerText(),moves.find(m=>m.id==='squat').avoid)
+    await visible('.details video')
+    await click('放大视频')
+    await snap('expanded-lesson')
+    await click('缩小视频')
     await close()
     await snap('progress')
     await p.reload()

@@ -9,12 +9,10 @@ const data = (path, mime) => 'data:' + mime + ';base64,' + readFileSync(asset(pa
 const dist = path => readFileSync(join(root, 'dist', path), 'utf8')
 
 const media = { '/countryside.webp': data('countryside.webp', 'image/webp'), '/hero.webp': data('hero.webp', 'image/webp') }
-for (const folder of ['moves', 'posters']) {
-  for (const file of readdirSync(asset(folder), { recursive: true }).sort()) {
-    if (!/\.webp$/i.test(file)) continue
-    const path = folder + '/' + file.replaceAll(sep, '/')
-    media['/' + path] = data(path, 'image/webp')
-  }
+for (const file of readdirSync(asset('moves'), { recursive: true }).sort()) {
+  if (!/\.webp$/i.test(file)) continue
+  const path = 'moves/' + file.replaceAll(sep, '/')
+  media['/' + path] = data(path, 'image/webp')
 }
 
 // Vite writes one entry script in the head. Run it after #root exists, with

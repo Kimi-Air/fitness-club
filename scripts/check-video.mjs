@@ -54,10 +54,10 @@ async function checkHttp(url) {
 }
 
 async function checkLayout(page) {
-  const errors = await page.locator('.demo-player').evaluate(dialog => {
+  const errors = await page.locator('.mini-player').evaluate(dialog => {
     const errors = []
     if (dialog.scrollWidth > dialog.clientWidth || dialog.scrollHeight > dialog.clientHeight) errors.push('overflow')
-    const targets = [...dialog.querySelectorAll('video, button, a')]
+    const targets = [...dialog.querySelectorAll('button, a')]
     for (const target of targets) {
       const r = target.getBoundingClientRect()
       if (r.x < 0 || r.y < 0 || r.right > innerWidth || r.bottom > innerHeight ||
@@ -88,8 +88,7 @@ async function checkPlayback(browser, url) {
     for (const { id, name, file, filename, route, width, height } of samples) {
       await page.setViewportSize({ width, height })
       await button('查看' + name).tap()
-      await button('播放中文示范').tap()
-      const video = page.locator('.demo-screen video')
+      const video = page.locator('.details .mini-player video')
       await video.waitFor()
       await page.waitForFunction(() => {
         const v = document.querySelector('video')
@@ -102,7 +101,28 @@ async function checkPlayback(browser, url) {
       }))
       assert.ok(!state.error, JSON.stringify(state))
       assert.equal(state.src, offline ? file.href : url + route)
-      assert.ok(state.controls && state.inline && !state.muted)
+      assert.ok(!state.controls && state.inline && state.muted)
+      assert.equal(await page.locator('dialog[open]').count(),1)
+      assert.equal(await page.locator('.poster,.demo-player,.details img[src*="posters"]').count(),0)
+      assert.ok(await video.evaluate(v=>v.loop&&v.clientWidth<innerWidth/2))
+      await checkLayout(page)
+      await button('暂停示范').tap()
+      await page.waitForFunction(()=>document.querySelector('video').paused)
+      await button('播放中文示范').tap()
+      await page.waitForFunction(()=>!document.querySelector('video').paused)
+      await button('从头听中文讲解').tap()
+      await page.waitForFunction(()=>{
+        const v=document.querySelector('video')
+        return !v.paused&&!v.seeking&&!v.muted&&!v.loop&&v.currentTime>.1&&v.currentTime<2
+      })
+      await button('静音').tap()
+      await page.waitForFunction(()=>document.querySelector('video').muted)
+      await page.screenshot({path:fileURLToPath(new URL('qa/mini-'+mode+'-'+id+'.png',root))})
+      const element = await video.elementHandle()
+      await button('放大视频').tap()
+      assert.equal(await page.locator('dialog[open]').count(),1)
+      assert.ok(await element.evaluate(v=>v.controls && v.isConnected && !v.paused))
+      await page.locator('.mini-tools').scrollIntoViewIfNeeded()
       assert.deepEqual([state.width, state.height], [1080, 1920])
       assert.ok(Math.abs(state.duration - 10) < .1)
       if (state.audioBytes !== undefined) assert.ok(state.audioBytes > 0)
@@ -124,24 +144,24 @@ async function checkPlayback(browser, url) {
         const v = document.querySelector('video')
         return !v.seeking && v.currentTime >= 7.9
       })
-      await button('重播').tap()
+      await button('缩小视频').tap()
+      assert.ok(await element.evaluate(v=>v.isConnected && !v.controls && v.paused && v.currentTime>=7.9))
+      await button('从头听中文讲解').tap()
       await page.waitForFunction(() => {
         const v = document.querySelector('video')
         return !v.paused && !v.seeking && v.currentTime > .25 && v.currentTime < 2
       })
-      const element = await video.elementHandle()
       if (width === 320) {
         await page.setViewportSize({ width: height, height: width })
+        await page.locator('.mini-player').evaluate(el=>el.scrollIntoView({block:'center'}))
         await checkLayout(page)
-        await button('关闭视频').tap()
+        await button('返回').tap()
       } else {
         await page.keyboard.press('Escape')
       }
       await video.waitFor({ state: 'detached' })
       assert.ok(await element.evaluate(v => v.paused))
       await element.dispose()
-      await button('播放中文示范').waitFor()
-      await button('返回').tap()
       await page.locator('.details').waitFor({ state: 'detached' })
       console.log(mode, name, width + '×' + height, 'playback, layout, seek, replay and close passed')
     }

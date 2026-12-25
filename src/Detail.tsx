@@ -1,31 +1,26 @@
 import { useLayoutEffect, useRef, useState } from 'react'
-import { Check, ChevronLeft, Download, ExternalLink, Image, Play, Plus, RotateCcw, X } from 'lucide-react'
-import { media, tint, type Actions, type Move } from './catalog'
+import { Check, ChevronLeft, Download, Dumbbell, ExternalLink, Heart, Lightbulb, Maximize2, Minimize2, Play, Plus, RotateCcw, Sparkles, Volume2, VolumeX, X } from 'lucide-react'
+import { tint, type Actions, type Move } from './catalog'
 import { Modal, Picture, Favorite } from './ui'
 
 declare const __USE_MASTERS__: boolean
 declare const __VIDEO_REVISIONS__: Record<string, string>
 
-function Poster({move, close}:{move:Move;close:()=>void}) {
-  const src=media(move.poster)
-  return <Modal className="poster" label={move.name+'教学图'} close={close}>
-    <section><img src={src} alt={move.name+'教学图。'+move.cue} />
-      <footer><button className="icon" aria-label="关闭教学图" onClick={close}><X size={22}/></button>
-        <a className="save" href={src} download={move.name+'-教学图.webp'}><Download size={17}/>保存教学图</a>
-      </footer>
-    </section>
-  </Modal>
-}
-
-export function Demonstration({move, close}:{move:Move;close:()=>void}) {
-  const player=useRef<HTMLVideoElement>(null)
-  const [failed,setFailed]=useState(false)
+function videoFile(move:Move) {
   const offline=location.protocol==='file:'
   const filename=move.name+'-成年男性3D示范-中文讲解.mp4'
   const revision=__VIDEO_REVISIONS__[move.id]
   const src=offline
     ? (__USE_MASTERS__ ? './视频教学/'+move.type+'/'+move.body+'/'+filename : './web-videos/'+move.id+'.mp4')
     : './videos/'+move.id+'.mp4'+(revision?'?v='+revision:'')
+  return {src,filename}
+}
+
+export function Demonstration({move, close}:{move:Move;close:()=>void}) {
+  const player=useRef<HTMLVideoElement>(null)
+  const [failed,setFailed]=useState(false)
+  const offline=location.protocol==='file:'
+  const {src,filename}=videoFile(move)
   useLayoutEffect(()=>{
     const video=player.current!
     // Playback begins in the same user gesture that opened the dialog.
@@ -58,37 +53,120 @@ export function Demonstration({move, close}:{move:Move;close:()=>void}) {
   </Modal>
 }
 
+// Keep the same video element and playback position when showing the full frame.
+function Illustration({move}:{move:Move}) {
+  const {src,filename}=videoFile(move)
+  const player=useRef<HTMLVideoElement>(null)
+  const [expanded,setExpanded]=useState(false)
+  const [muted,setMuted]=useState(true)
+  const [paused,setPaused]=useState(true)
+  const [failed,setFailed]=useState(false)
+  const progress=useRef<HTMLDivElement>(null)
+
+  useLayoutEffect(()=>{
+    const video=player.current!
+    video.muted=true
+    void video.play().catch(()=>setPaused(true))
+    return ()=>video.pause()
+  },[])
+  function play(video:HTMLVideoElement) {
+    if(video.ended)video.currentTime=0
+    void video.play().catch(()=>setPaused(true))
+  }
+  function togglePlay(){
+    const video=player.current!
+    if(video.paused)play(video)
+    else video.pause()
+  }
+  function toggleSound(){
+    const video=player.current!
+    video.muted=!video.muted
+    if(!video.muted){
+      // Start the spoken instructions at the first cue, even mid-loop.
+      video.currentTime=0
+      play(video)
+    }
+  }
+  function retry(){
+    const video=player.current!
+    setFailed(false)
+    video.load()
+    play(video)
+  }
+  return <div className={'lesson-media'+(expanded?' expanded':'')}>
+    <div className="lesson-art"><Picture move={move} eager/></div>
+    <div className="mini-player">
+      <div className="mini-frame">
+        <video ref={player} src={src} aria-label={move.name+'动作示范，中文讲解'}
+          playsInline muted={muted} loop={muted} autoPlay controls={expanded}
+          onPlay={()=>setPaused(false)} onPause={()=>setPaused(true)}
+          onVolumeChange={e=>setMuted(e.currentTarget.muted)}
+          onTimeUpdate={e=>{
+            const video=e.currentTarget
+            if(progress.current&&video.duration)progress.current.style.transform='scaleX('+video.currentTime/video.duration+')'
+          }}
+          onError={()=>setFailed(true)}/>
+        {failed?<button className="mini-retry" onClick={retry}>
+          <RotateCcw size={22}/>加载失败，重试
+        </button>:!expanded&&<button className="mini-toggle" onClick={togglePlay}
+          aria-label={paused?'播放中文示范':'暂停示范'}>
+          {paused&&<span><Play fill="currentColor" size={19}/></span>}
+        </button>}
+        {!expanded&&<div className="mini-progress" ref={progress}/>}
+      </div>
+      <div className="mini-tools">
+        <button className="mini-sound" disabled={failed} onClick={toggleSound}
+          aria-label={muted?'从头听中文讲解':'静音'}>
+          {muted?<VolumeX size={17}/>:<Volume2 size={17}/>}{muted?'听讲解':'静音'}
+        </button>
+        {expanded&&<a href={src} download={filename} aria-label="下载视频"><Download size={16}/>下载</a>}
+        <button className="mini-size" aria-expanded={expanded} aria-label={expanded?'缩小视频':'放大视频'}
+          onClick={()=>setExpanded(!expanded)}>
+          {expanded?<Minimize2 size={17}/>:<Maximize2 size={17}/>}
+        </button>
+      </div>
+    </div>
+  </div>
+}
+
 export function Detail({move:m, actions:a, close}:{move:Move;actions:Actions;close:()=>void}) {
-  const [poster,setPoster]=useState(false)
-  const [demo,setDemo]=useState(false)
   const planned=a.plan.includes(m.id)
   const finished=a.done.includes(m.id)
+  const gear=m.gear==='徒手'||m.gear===m.name?'':' · '+m.gear
+  const dose=m.dose.replace(/^每侧 (.+)$/, '$1/侧')
   return <Modal className="details" label={m.name+'教学'} close={close}>
-    <section className="panel">
+    <section className="panel" style={{backgroundColor:tint(m.id)}}>
       <header className="toolbar">
-        <button className="icon" aria-label="返回" onClick={close}><ChevronLeft size={28}/></button>
-        <h2>{m.name}</h2><Favorite move={m} actions={a}/>
+        <button className="icon" aria-label="返回" onClick={close}><ChevronLeft size={25}/></button>
+        <div className="lesson-brand"><Dumbbell size={20} fill="#ffda70"/>吉伊卡哇健身部</div>
+        <Favorite move={m} actions={a}/>
       </header>
       <div className="scroller detail-body">
-        <div className="visual">
-          <button className="large-art" style={{background:tint(m.id)}} aria-label="打开完整教学图" onClick={()=>setPoster(true)}>
-            <Picture move={m} eager/>
-          </button>
-          <button className="demo-open" aria-label="播放中文示范" onClick={()=>setDemo(true)}>
-            <Play size={15} fill="currentColor"/>播放中文示范<span>10 秒</span>
-          </button>
+        <div className="lesson-hero">
+          <h2>{m.name}</h2>
+          <div className="facts"><span>{m.type}</span><span>{m.body}</span><span>{m.equipment}</span></div>
+          <Illustration move={m}/>
         </div>
-        <div className="facts">{m.type} · {m.body} · {m.gear==='徒手'?'无器械':m.gear} · {m.level}</div>
-        <section className="cue"><h3>发力要点</h3><strong>{m.muscle}</strong><p>{m.cue}</p></section>
-        <section className="steps"><h3>动作分解</h3>
-          <ol>{m.steps.map((s,i)=><li key={s}><span aria-hidden="true">{i+1}</span>{s}</li>)}</ol>
-          <p>{m.avoid}</p>
-        </section>
-        <div className="resources">
-          <button className="link" onClick={()=>setPoster(true)}><Image size={18}/>查看教学图</button>
-          <a className="link source-link" href={m.source} target="_blank" rel="noopener noreferrer">教学参考<ExternalLink size={15}/></a>
+        <div className="lesson-paper">
+          <section className="cue">
+            <h3><Sparkles size={20} fill="#ffda70"/><span>发力重点</span><strong>{m.muscle}</strong></h3>
+            <p>{m.cue}</p>
+          </section>
+          <section className="steps">
+            <div className="step-title">
+              <h3><span>动作分解</span></h3>
+              <span>{m.level}{gear} · 每组 <b>{dose}</b></span>
+            </div>
+            <ol>{m.steps.map((step,i)=><li key={i}><b aria-hidden="true">{i+1}</b><span>{step}</span></li>)}</ol>
+          </section>
+          <aside className="lesson-note">
+            <h3><Lightbulb size={17} fill="#ffd6a5"/>易错提醒</h3><p>{m.avoid}</p>
+          </aside>
+          <div className="lesson-foot">
+            <small><Heart size={12} fill="#ff929a"/>{m.character}的动作仅作示意，练习时请量力而行</small>
+            <a className="source-link" href={m.source} target="_blank" rel="noopener noreferrer">教学参考<ExternalLink size={13}/></a>
+          </div>
         </div>
-        <small>角色插画仅作示意，请结合分解步骤核对姿势。感到疼痛请停止练习。</small>
       </div>
       <footer className="bar">
         <button className="secondary" aria-label={planned?'移出今日训练':'加入今日训练'}
@@ -100,7 +178,5 @@ export function Detail({move:m, actions:a, close}:{move:Move;actions:Actions;clo
         </button>
       </footer>
     </section>
-    {poster&&<Poster move={m} close={()=>setPoster(false)}/>}
-    {demo&&<Demonstration move={m} close={()=>setDemo(false)}/>}
   </Modal>
 }

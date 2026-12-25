@@ -69,15 +69,16 @@ for(const engine of [chromium,webkit]){
   await shot('move')
   await p.locator('.source-link').scrollIntoViewIfNeeded()
   await shot('move-source')
-  await click('查看教学图')
-  await p.locator('.poster img').evaluate(img=>img.decode())
-  await shot('new-poster')
-  const download=p.waitForEvent('download')
-  await p.getByText('保存教学图').click()
-  const saved=await download
-  assert.equal(saved.suggestedFilename(),bench.name+'-教学图.webp')
-  assert.ok(readFileSync(await saved.path()).equals(readFileSync('public'+bench.poster)))
-  await click('关闭教学图')
+  assert.equal(await p.locator('.details .steps li').count(),3)
+  assert.equal(await p.locator('.lesson-note p').innerText(),bench.avoid)
+  assert.equal(await p.locator('.details .cue strong').innerText(),bench.muscle)
+  await p.locator('.lesson-art img').click()
+  assert.equal(await p.locator('dialog[open]').count(),1)
+  assert.equal(await p.locator('.details .mini-player video').count(),1)
+  assert.equal(requests.filter(s=>s.includes('/posters/')).length,0)
+  await click('放大视频')
+  await shot('inline-player')
+  await click('缩小视频')
   await click('返回')
   await click('清空搜索')
   await click('筛选')
@@ -90,6 +91,6 @@ for(const engine of [chromium,webkit]){
     assert.ok(ok,'filters overflow at '+width)
   }
   assert.deepEqual(errors,[])
-  console.log(engine.name(),'9 equipment options, difficulty, 13 queries, source, download and filter widths passed')
+  console.log(engine.name(),'9 equipment options, difficulty, 13 queries, source, inline video and filter widths passed')
  }finally{await browser.close()}
 }
